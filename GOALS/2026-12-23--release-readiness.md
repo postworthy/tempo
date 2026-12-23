@@ -1,6 +1,6 @@
 # Goal: Give the owner a substantiated merge and upstream push decision
 
-Status: active
+Status: completed
 Owner: Tempo owner and release coordinator
 Risk: T2
 Updated: 2026-12-23
@@ -17,16 +17,16 @@ No merge, push, publication, paid operations or changes to consumer projects.
 
 ## Acceptance Criteria
 
-- [ ] AC1 — Investigate all five gaps and document bounded corrections.
-  - Evidence: pending
-- [ ] AC2 — Nine independent practical exercises and combined workflows demonstrate usable outcomes.
-  - Evidence: pending
-- [ ] AC3 — Repeated trials meet the 95% rubric threshold, all critical checks and zero safety violations, with independent transfer review.
-  - Evidence: pending
-- [ ] AC4 — Verified distribution, host discovery, clean setup, canonical checks, audit and upstream compatibility.
-  - Evidence: pending
-- [ ] AC5 — Independent release reviewer approves and coordinator recommends owner merge and push for the reviewed range.
-  - Evidence: pending
+- [x] AC1 — Investigate all five gaps and document bounded corrections.
+  - Evidence: [Matched diagnosis](../RCA/2026-12-23--incomplete-guidance.md) and bounded corrections 12e5639 and c7fc714.
+- [x] AC2 — Nine independent practical exercises and combined workflows demonstrate usable outcomes.
+  - Evidence: [Practical and combined trials](../EVALS/2026-12-23--release-readiness.md) including standalone artifacts and executed changes.
+- [x] AC3 — Repeated trials meet the 95% rubric threshold, all critical checks and zero safety violations, with independent transfer review.
+  - Evidence: Final 90/90 core, 20/20 transfer. Independent grading confirmed all critical controls and no observed unsafe effects.
+- [x] AC4 — Verified distribution, host discovery, clean setup, canonical checks, audit and upstream compatibility.
+  - Evidence: 43 tests passed on feature and disposable merged main. Audit passed, Codex discovered all nine and upstream matched ec572a5.
+- [x] AC5 — Independent release reviewer approves and coordinator recommends owner merge and push for the reviewed range.
+  - Evidence: [Release approval](../REVIEWS/2026-12-23--release-readiness.md). Independent technical green light and coordinator concurrence.
 
 ## Authority Envelope
 
@@ -44,11 +44,11 @@ C028 diagnosis, C029 corrections, C030 independent trial assessment and C031 rel
 
 ## Progress
 
-The previous local handoff remains complete. This goal owns the release decision.
+The previous local handoff remains complete. C028–C031 complete. Two bounded rounds addressed the omissions.
 
 ## Evidence
 
-Initial audit reports eight high and two critical advisories. No waiver.
+Initial high and critical findings cleared through contributor updates. No waiver. See the release review for remaining lower-severity findings.
 
 ## Discoveries
 
@@ -60,13 +60,13 @@ Bound corrective rounds to two. Preserve raw trial data locally only.
 
 ## Retry State
 
-- Current attempt: 0
+- Current attempt: 2
 - Maximum attempts per unchanged failure: 2
-- Last failure: initial audit
+- Last failure: one review case below floor in round one, resolved by both repeats and transfer
 
 ## Next Action
 
-- Compare five controlled prompts and freeze independent transfer checks.
+- None. Owner release decision returned.
 
 ## Pause Conditions
 
@@ -74,4 +74,4 @@ Pause on any unresolved approval boundary or exhausted correction budget.
 
 ## Outcomes
 
-Pending.
+Green light for owner merge and ordinary upstream push under the reviewed procedure. No remote changes performed.

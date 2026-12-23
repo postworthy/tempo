@@ -1,11 +1,11 @@
 ## Current milestone
 
-The [release goal](GOALS/2026-12-23--release-readiness.md) extends the completed redesign at 7bb04a0. The owner requested qualification for their own merge and upstream push.
+Release qualification complete. [Independent review](REVIEWS/2026-12-23--release-readiness.md) recommends owner merge and ordinary upstream push.
 
-## Changes and next step
+## What changed and what is next
 
-Compare short and ordinary responses, address confirmed gaps, and challenge the frozen skills independently.
+Nine independently installable skills passed practical and transfer checks. Contributor dependencies meet the release audit gate. See the [results](EVALS/2026-12-23--release-readiness.md). The owner controls merge and push. No agent development step remains.
 
 ## Risks and follow-ups
 
-Initial contributor audit failed with high and critical advisories. No merge, publish or push by agents.
+Recheck main and upstream at release. Two moderate and one low contributor advisory remain. The trials used a single host and small synthetic cases. Continue measuring other environments separately.
