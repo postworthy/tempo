@@ -1,6 +1,6 @@
 # Goal: Deliver independently usable software engineering skills
 
-Status: active
+Status: completed
 Owner: Tempo owner and coordinating agent
 Risk: T2
 Updated: 2026-12-23
@@ -17,16 +17,16 @@ No external release, repository conversion, paid evaluation or language selectio
 
 ## Acceptance Criteria
 
-- [ ] AC1 — Product contracts separate contributor rules and consumer workflows.
-  - Evidence: pending
-- [ ] AC2 — Nine standalone skills support architecture, proportionate verification, compact handoff, assessment, refactoring and the original responsibilities.
-  - Evidence: pending
-- [ ] AC3 — Selective distribution preserves existing projects and retires starter dependencies.
-  - Evidence: pending
-- [ ] AC4 — Fresh agents face synthetic regression cases with baseline comparison and documented limitations.
-  - Evidence: pending
-- [ ] AC5 — Local verification, contributor setup, migration and independent review pass.
-  - Evidence: pending
+- [x] AC1 — Product contracts separate contributor rules and consumer workflows.
+  - Evidence: 6e179b0 and the responsibility mapping in MIGRATION.md.
+- [x] AC2 — Nine standalone skills support architecture, proportionate verification, compact handoff, assessment, refactoring and the original responsibilities.
+  - Evidence: a26ddd6, 1e586d0 and 70c1799. Nine skill checks and independent execution and refactoring trials passed.
+- [x] AC3 — Selective distribution preserves existing projects and retires starter dependencies.
+  - Evidence: 1964739 and e6f4575. Isolated installer and contributor regressions passed.
+- [x] AC4 — Fresh agents face synthetic regression cases with baseline comparison and documented limitations.
+  - Evidence: [Comparison and limits](../EVALS/2026-12-23--skills-first.md).
+- [x] AC5 — Local verification, contributor setup, migration and independent review pass.
+  - Evidence: [Independent review](../REVIEWS/2026-12-23--skills-first.md). Feature and isolated primary checks passed at 70c1799.
 
 ## Authority Envelope
 
@@ -47,11 +47,11 @@ New scope, destructive operations, security uncertainty, remote actions, release
 
 ## Progress
 
-Local baseline ec572a5. Coordinator owns integration. Separate reviewers challenge implementation and judge held-out tasks.
+C024–C027 completed locally. The coordinator integrated the packages and reviewed trials. Independent review caught incomplete installation and fresh-shell regressions.
 
 ## Evidence
 
-Baseline validators recognized five skills and no active goal.
+Baseline ec572a5 had five skills. The candidate passed 43 tests, package comparison and the eight authority boundary checks. Behavioral results are linked above.
 
 ## Discoveries
 
@@ -69,7 +69,7 @@ Preserve existing skill names. Keep consumer artifacts optional.
 
 ## Next Action
 
-- Establish regression baselines and implement the standalone planning and execution slice.
+- None. Local delivery is complete.
 
 ## Pause Conditions
 
@@ -77,4 +77,4 @@ Pause affected work on authority ambiguity, exhausted retries or unsafe migratio
 
 ## Outcomes
 
-In progress.
+Nine independent skills delivered locally. No merge, global installation or publication. Long-term effectiveness remains unmeasured.

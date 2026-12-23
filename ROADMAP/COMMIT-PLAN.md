@@ -4,7 +4,7 @@ This plan decomposes work into atomic commits. Update as commits land.
 
 ## Current Next Commit
 
-C024–C027 follow [the approved redesign](../PROPOSALS/2026-12-23--skills-first.md).
+None pending. C024–C027 completed locally under [the approved redesign](../PROPOSALS/2026-12-23--skills-first.md).
 
 ### C024
 
