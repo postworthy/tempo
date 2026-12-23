@@ -7,9 +7,8 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "noEmit": false,
-    "outDir": "dist",
+    "noEmit": true,
     "types": ["node", "vitest/globals"]
   },
-  "include": ["src", "test", "vitest.config.ts", "eslint.config.mjs"]
+  "include": ["test", "vitest.config.ts", "eslint.config.mjs"]
 }
