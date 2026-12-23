@@ -1,4 +1,4 @@
 interface:
   display_name: 'Tempo Plan Goal'
-  short_description: 'Create an approved resumable execution goal'
-  default_prompt: 'Use $tempo-plan-goal to turn this approved outcome into a resumable living goal.'
+  short_description: 'Plan a bounded and resumable software outcome'
+  default_prompt: 'Use $tempo-plan-goal to plan this outcome with acceptance checks and a safe first step.'

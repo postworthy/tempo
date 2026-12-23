@@ -1,36 +1,42 @@
 ---
 name: tempo-perform-rca
-description: Investigate and document a Tempo root-cause analysis after a requested change or fix failed, regressed, or repeatedly produced the wrong result. Use when the user says a fix did not work, the same failure returned, observed output contradicts the implementation claim, or another corrective attempt requires evidence first; do not use for an ordinary first-pass bug diagnosis with no prior failed change.
+description: Investigate a failed correction, recurring regression or contradicted verification claim. Use when a user reports that a previous fix failed or the same failure returned, before attempting another fix. Skip first-pass diagnosis of an unrelated new defect.
 ---
 
-# Tempo Perform RCA
+# Diagnose a failed correction
 
-Establish why the prior request and implementation diverged before attempting
-another fix.
+Stop corrective attempts on the affected path. Follow project instructions
+and preserve the failing evidence, unrelated work and any known good state.
+This investigation grants no new authority to modify, disclose or deploy.
 
-## Workflow
+## Find the earliest divergence
 
-1. Stop corrective implementation and preserve the failure evidence.
-2. Read the original request, approved scope, implementation diff, verification
-   claim, and observed output.
-3. Reproduce the symptom with the smallest reliable procedure.
-4. Separate facts from hypotheses and collect evidence that can falsify each
-   likely cause.
-5. Identify the root cause at the process, contract, implementation, or
-   verification layer. Do not stop at the visible symptom.
-6. Create `RCA/YYYY-MM-DD--short-title.md` from `RCA/TEMPLATE.md` with symptom,
-   reproduction, evidence, root cause, corrective action, and preventive control.
-7. Define a narrower corrective proposal or next action and its regression test.
-8. Update the active goal, `STATUS.md`, and `DECISIONS.md` when their owned state
-   changes.
-9. Resume implementation only after the RCA supports a corrective action within
-   current authority.
+1. Compare the user's required outcome, prior approach, delivered candidate,
+   verification claim and actual behavior. Identify the affected environment
+   and inputs. Keep private data and credentials out of shared records.
+2. Reproduce the symptom with the smallest safe local procedure. Inspect
+   existing evidence first. Never replay a consequential action to diagnose
+   it. Reconcile ambiguous effects before considering any retry. Obtain
+   explicit approval for high-risk, destructive, paid, external or production
+   actions. Resolve security, privacy and compatibility uncertainty first.
+3. Separate observations from hypotheses. Consider intent, architecture,
+   implementation, data, environment, execution order, verification and
+   process. Identify a prediction that distinguishes the leading causes.
+   Change one condition at a time. Use [causal-analysis.md](references/causal-analysis.md)
+   for competing explanations or intermittent behavior.
+4. Explain the causal mechanism and why the prior verification missed it.
+   If evidence is insufficient, report what remains unknown and the next
+   discriminating observation. Do not guess or repeat the fix.
 
-Read [causal-analysis.md](references/causal-analysis.md) when reproduction is
-intermittent, several causes are plausible, or the earlier verification passed.
+## Record and prevent
 
-## Completion
+Use the project's incident or issue record when applicable and authorized.
+Otherwise report the symptom, candidate, reproduction or limitation, evidence,
+cause and confidence, verification gap, targeted correction, recovery path
+and preventive control in the response. Update any affected handoff within
+scope. Distinguish service recovery from correction and demonstrated reliability.
 
-Finish only when reproduction is documented, root cause is supported by
-evidence, the original verification gap is explained, and the preventive control
-would catch the same class of failure.
+Resume implementation only with supported cause and existing authority.
+Verify that the regression catches the original failure and passes after
+correction. Exercise the original workflow and required project gates.
+State what remains unverified.

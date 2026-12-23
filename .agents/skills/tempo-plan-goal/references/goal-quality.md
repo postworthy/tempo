@@ -1,35 +1,31 @@
-# Goal Quality Checklist
+# Challenge a plan before implementation
 
-Use this checklist for a goal that spans multiple commits, sessions, or risk
-boundaries.
+## Try to satisfy the letter while missing the outcome
 
-## Outcome and Evidence
+A prompt to “continue the conversation” might be satisfied by a history
+link. Ask a user to close the application, reopen the same thread, follow
+up on an earlier response and separately approve a revision. Check that an
+unrelated user cannot read it. Include only interfaces the product supports.
 
-- Describe the end state independently of the proposed implementation.
-- Give every criterion a stable ID and an observable evidence source.
-- Do not use “code exists,” “tests added,” or “looks correct” as sole product
-  evidence.
-- Keep final integration, migration, and clean-environment behavior explicit.
+## Make improvement falsifiable
 
-## Decomposition
+For a proposed consolidation, trace an ordinary change before and after.
+For example, changing a validation rule should require one policy edit across
+three clients. Identify intentional differences and independent tests that
+must survive. A smaller line count alone cannot establish this. Agree on
+the material threshold and what to do when savings fall short.
 
-- Make each unit independently reviewable and verifiable.
-- Put dependency-enabling work before consumers.
-- Identify one thin end-to-end slice early.
-- Separate high-risk policy or compatibility changes from routine implementation.
-- Record deliberate deferrals as non-goals rather than letting them disappear.
+## Order evidence by the decision it informs
 
-## Resumption
+A long hardware check may be mandatory for activation. Determine whether
+a local fixture can establish feasibility before reserving that hardware.
+Estimate scarce resource costs and identify what invalidates an earlier
+result. If preparatory work grows without testing a product assumption,
+revisit the sequence before adding another harness.
 
-- Keep completed work immutable unless evidence invalidates it.
-- Record discoveries that change assumptions.
-- Point to commands or artifacts rather than summarizing success vaguely.
-- Maintain exactly one next action; rewrite it after every checkpoint.
-- Treat host-native loop state as an adapter, never as the only durable state.
+## Test the handoff
 
-## Completion
-
-- Require final evidence for every criterion.
-- Require canonical verification and documentation agreement.
-- Reject completion if follow-up work is required to make the outcome usable.
-- Change status to `completed` only after the repository validator passes.
+Can a reader tell which revision and workflow are current, which prior
+milestone this replaces, what is deferred, who can authorize the next step,
+how to undo it and what evidence closes it? A link into private evidence
+may require a sanitized summary. Never copy sensitive data into a shared plan.
