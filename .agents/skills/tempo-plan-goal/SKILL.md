@@ -17,8 +17,8 @@ authority, return the plan directly. Planning confers no approval to execute.
    delivery, operational qualification and release. Keep outstanding obligations
    visible when only one milestone is authorized.
 2. Give each outcome a stable label, observable check and evidence source.
-   Imagine the least useful implementation that could pass them all. Add
-   a discriminating case if that implementation would disappoint the user.
+   Name a plausible shortcut that would disappoint the user and show
+   exactly which observation would reject it, even in a short plan.
    For optimization, specify meaningful improvement and a reassessment point.
 3. Reconcile existing goals. Name what this plan extends, supersedes or defers,
    which evidence carries over and why, and what reopens deferred work. Keep

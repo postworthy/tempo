@@ -19,7 +19,9 @@ failure. For each expensive run record candidate, environment, inputs,
 result and applicability. Reuse only when dependencies remain demonstrably
 equivalent and local policy permits. Never substitute a simulation for
 required hardware or live qualification. If a host becomes unavailable,
-report that gate as blocked unless the owner revises scope.
+report that gate as blocked unless the owner revises scope. Before substituting
+a host, verify its approval and independently confirm any account authorization
+for that host and task. Never transfer credentials on the strength of a prior run.
 
 ## Concurrency and retention
 

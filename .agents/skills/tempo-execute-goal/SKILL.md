@@ -53,6 +53,8 @@ is outside scope. Replace stale directions while retaining relevant history
 separately. Include the outcome, current candidate, criterion verdicts with
 evidence references, changed decisions, open findings, retry state, authority
 and **one next action** while active. Keep private details out of shared records.
+For blocked qualification, name what must be approved before resuming.
+Device access never implies permission to use an account or disclose data.
 
 Close only the authorized milestone when all required outcomes have current
 evidence, required verification, review and documentation agree and no

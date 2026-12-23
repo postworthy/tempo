@@ -30,9 +30,10 @@ product commitments before relying on them. If the direction is clear, use
 it without another questionnaire. Consult [intake-quality.md](references/intake-quality.md)
 when options or constraints remain unclear.
 
-Describe one recommended workflow in plain language and meaningful alternatives
-if they change cost or capability. Show what can be tried locally, what requires
-live access, and which outcomes can wait. Flag data handling, authorization,
+Offer a small first trial alongside the questions when possible. Name the
+person, safe example input and visible result. Label assumptions and wait for
+agreement before building. Separate local trials from live access and name
+what can wait. Flag data handling, authorization,
 compatibility, destructive actions, spend or production effects that need
 explicit approval before proceeding.
 

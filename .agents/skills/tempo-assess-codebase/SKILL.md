@@ -45,6 +45,8 @@ For uncertain duplication or competing priorities, use the
 
 Lead with the most consequential finding. Rank findings by demonstrated impact,
 frequency, repair risk and confidence. Cite precise paths, symbols or revisions.
+When evidence is missing, rank investigations instead. Explain which risk
+to check first and what observation would change that priority.
 For each, explain the failure or maintenance cost, counterevidence, smallest
 useful intervention, and an observable check for improvement. Separate
 observations from hypotheses and state which paths remain unverified.

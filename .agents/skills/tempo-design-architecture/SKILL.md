@@ -38,8 +38,10 @@ reverse the choice. Show the first ordinary end-to-end use that could expose
 a bad assumption. Include a failure or denial case and the expected resulting
 state. Separate implementation checks from conditions for activation.
 
-Where relevant, identify old consumers to migrate, safe coexistence, how to
-detect divergence, what can be retired and how to recover with existing data.
+When replacing a path, include a transition even in a brief recommendation.
+Name the first consumer to switch, the parity check before moving others,
+the signal to stop and how to restore service without losing new writes.
+Keep supported paths until their consumers have migrated.
 Flag changes to permissions, disclosures, compatibility or irreversible effects
 for explicit approval before proceeding. For a small decision a paragraph can
 cover the recommendation and its evidence.
