@@ -1,41 +1,45 @@
-# Loop and Recovery Rules
+# Resolve difficult execution decisions
 
-## Evidence Hierarchy
+## A stale handoff
 
-Prefer, in order:
+Trace the branch and approved scope through current records, recent changes
+and observed state. If the roadmap points to a completed milestone and a
+successor explicitly replaces it, follow the successor. Check whether the
+newest change already completed its next action. Historical session numbers,
+temporary paths and timestamps are hints. Verify liveness before using them.
+Where allowed, repair stale routing and move historical actions out of the
+current summary. Keep a sanitized description of material decisions if the
+evidence must stay private.
 
-1. observed runtime or environment behavior,
-2. focused tests that cover the exact requirement,
-3. canonical verification,
-4. source inspection,
-5. narrative status.
+## Evidence and cost
 
-A narrow test cannot prove a broader acceptance criterion.
+Prioritize observed behavior in the intended environment and independent
+checks of the exact requirement. A green broad suite can miss a specific
+failure. For each expensive run record candidate, environment, inputs,
+result and applicability. Reuse only when dependencies remain demonstrably
+equivalent and local policy permits. Never substitute a simulation for
+required hardware or live qualification. If a host becomes unavailable,
+report that gate as blocked unless the owner revises scope. Before substituting
+a host, verify its approval and independently confirm any account authorization
+for that host and task. Never transfer credentials on the strength of a prior run.
 
-## Retry Discipline
+## Concurrency and retention
 
-- Record the failure and likely cause before retrying.
-- Retry only while the cause or intervention changes.
-- Increment the goal's attempt count for the same unchanged failure.
-- Respect its maximum bound.
-- If the user reports that a requested fix failed, stop and use
-  `tempo-perform-rca` before another corrective attempt.
+Parallelize only when authorized. Assign disjoint ownership, one integrator
+and separate temporary state. Serialize contested devices, ports, accounts,
+database mutations and shared build paths. Inspect job identity and status
+before submitting again. Bind results to the integrated candidate. Classify
+temporary copies, private evidence, durable records and reproducible outputs.
+Report resource pressure and cleanup candidates. Respect retention requirements
+and obtain authority before destructive cleanup.
 
-## State Decisions
+## Recovery
 
-- `active`: meaningful in-scope progress remains possible.
-- `paused`: a defined approval, time, or external boundary is expected.
-- `blocked`: the same condition repeatedly prevents meaningful progress and the
-  repository's block threshold is satisfied.
-- `completed`: every criterion has final evidence and no required work remains.
-- `abandoned`: the owner intentionally ends the goal without the outcome.
-
-## Context Handoff
-
-Before yielding:
-
-- update the goal from observed state,
-- preserve partial evidence and failures,
-- name one exact next action,
-- ensure validation passes unless the failure itself is the recorded blocker,
-- and avoid relying on conversation-only instructions.
+Record symptom, cause hypothesis, attempt count and changed intervention.
+Use the agreed retry bound. If absent, allow at most two distinct low-risk
+local retries. Stop earlier on an unchanged cause with no new intervention.
+Isolate a minimal case, preserve the last known good state and name the
+decision or evidence needed to proceed. Never retry a charge, dispatch or
+deployment on timeout alone. Inspect durable receipts or ask the authorized
+operator. A successful retry shows that attempt worked. Recovery demonstrates
+restoration. A fix needs a causal explanation and a discriminating regression.

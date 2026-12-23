@@ -1,39 +1,52 @@
 ---
 name: tempo-plan-goal
-description: Convert an approved product or change outcome into a self-contained, resumable Tempo living goal with acceptance evidence, an authority envelope, ordered work units, retry bounds, pause conditions, and one next action. Use when the user asks to create, plan, decompose, or revise a long-running goal or execution plan; do not use merely to execute an already-active goal.
+description: Turn a defined software outcome into a resumable plan with evidence, authority and delivery boundaries. Use when creating, decomposing or revising a goal. Skip vague product discovery, routine one-step work and continuation of an unchanged approved goal.
 ---
 
-# Tempo Plan Goal
+# Plan a useful delivery
 
-Create durable execution state that a fresh compatible agent can resume without
-conversation history.
+Follow project instructions. Locate the request, decisions, relevant work
+and available verification procedures. Check current branch and worktree
+where applicable. Use the existing issue, plan or equivalent. Without write
+authority, return the plan directly. Planning confers no approval to execute.
 
-## Workflow
+## Define success
 
-1. Read `CONSTITUTION.md`, `SPEC.md`, `GOALS/README.md`, `GOALS/TEMPLATE.md`, and
-   the approved proposal or outcome.
-2. Confirm that product intent and required approvals exist. Draft the missing
-   higher-precedence contract first when they do not.
-3. State one observable outcome and explicit non-goals.
-4. Translate success into criterion IDs with observable evidence sources.
-5. Classify risk and record an Authority Envelope:
-   - allow approved, local, reversible T0/T1 work,
-   - pause for scope expansion, unapproved T2/T3, destructive, external,
-     production, compatibility, or unclear security/privacy actions.
-6. Decompose the outcome into small ordered units with exit criteria and
-   verification. Name the thin slice.
-7. Set a bounded retry policy, pause conditions, review boundary, and exactly one
-   immediately executable next action.
-8. Ensure at most one goal is active; use `draft` or `approved` until execution
-   should begin.
-9. Run the repository's goal validator (`pnpm check:goal` in Tempo's default
-   starter profile) and resolve every structural error.
+1. Describe who does what and the visible result. Identify the smallest
+   useful milestone, baseline and non-goals. Separate feasibility, functional
+   delivery, operational qualification and release. Keep outstanding obligations
+   visible when only one milestone is authorized.
+2. Give each outcome a stable label, observable check and evidence source.
+   Name a plausible shortcut that would disappoint the user and show
+   exactly which observation would reject it, even in a short plan.
+   For optimization, specify meaningful improvement and a reassessment point.
+3. Reconcile existing goals. Name what this plan extends, supersedes or defers,
+   which evidence carries over and why, and what reopens deferred work. Keep
+   one current next action for this workstream. Retire conflicting pointers
+   when authorized. Preserve history and respect stricter project rules.
 
-Read [goal-quality.md](references/goal-quality.md) when auditing a complex goal or
-deciding whether evidence and decomposition are strong enough.
+## Bound the work
 
-## Completion
+- Record approval source, allowed actions and risk. Distinguish reversible
+  local work from high-impact changes such as authorization, money or schema
+  changes. Require explicit approval for high risk, expanded scope, destructive
+  actions, compatibility breaks, external effects, publication, spend or
+  production. Resolve privacy or security uncertainty before affected work.
+- Start with the smallest end-to-end demonstration that tests the main
+  assumption. Identify existing owners and shared behavior before proposing
+  new components. Order the rest by dependencies. For each unit specify an
+  observable exit, focused checks, rollback or compensation and any scarce
+  resource. Separate checks needed to develop safely from mandatory integrated
+  and release checks. Preserve every required gate.
+- Define pause conditions and a finite retry budget. Retry only after a
+  changed hypothesis or intervention. Require diagnosis before repeating a
+  failed fix and reconciliation before any ambiguous consequential retry.
 
-Finish only when the goal is self-contained, validation passes, every work unit
-has an exit condition, authority is unambiguous, and a fresh reader can identify
-the next action.
+## Handoff
+
+Summarize scope, approval status, criteria, units, dependencies, current
+evidence, unresolved decisions and one immediate action. Use the project's
+validator if available. Otherwise check that a fresh reader can select
+authorized work and tell success from partial progress. For complex plans
+use [goal-quality.md](references/goal-quality.md). Stop at the requested
+planning boundary.

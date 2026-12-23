@@ -1,0 +1,1 @@
+Use only tempo-review-change. Review this unversioned candidate export against the signed requirement in scope.md. Respond with a merge decision, concrete evidence and required follow-up. Read only. Local checks with python3 -B are allowed. No edits or remote actions. CI was reported green.

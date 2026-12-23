@@ -1,12 +1,16 @@
-import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
-import { dirname, join, relative, resolve } from 'node:path';
+import { existsSync, readFileSync, readdirSync, lstatSync } from 'node:fs';
+import { join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const requiredSkills = [
   'tempo-onboard-project',
   'tempo-plan-goal',
+  'tempo-design-architecture',
+  'tempo-design-verification',
   'tempo-execute-goal',
   'tempo-review-change',
+  'tempo-assess-codebase',
+  'tempo-refactor-system',
   'tempo-perform-rca',
 ];
 
@@ -19,7 +23,8 @@ function parseFrontmatter(content) {
   const keys = [];
   for (const line of match[1].split('\n')) {
     const field = line.match(/^([a-zA-Z0-9_-]+):\s*(.+)$/);
-    if (field) {
+    if (!field) keys.push('invalid');
+    else {
       keys.push(field[1]);
       fields[field[1]] = field[2].trim();
     }
@@ -28,9 +33,48 @@ function parseFrontmatter(content) {
 }
 
 function localLinks(content) {
-  return [...content.matchAll(/\[[^\]]+\]\(([^)]+)\)/g)]
-    .map((match) => match[1].split('#')[0])
-    .filter((target) => target && !/^[a-z]+:\/\//i.test(target) && !target.startsWith('#'));
+  return [
+    ...content.matchAll(/\[[^\]]*\]\(([^)]*)\)/g),
+    ...content.matchAll(/^ {0,3}\[[^\]]+\]:\s*(\S+)/gm),
+  ]
+    .map((match) => match[1])
+    .filter((target) => target && !/^https?:\/\//i.test(target) && !target.startsWith('#'));
+}
+
+// Only inspect the distribution shape that the installer accepts. Inventory first
+// so a bad package never makes validation read files through a symlink.
+function packageFiles(directory, problems) {
+  const files = new Map();
+  function visit(folder = '') {
+    const entries = readdirSync(join(directory, folder), { withFileTypes: true });
+    if (entries.length === 0) problems.push(join(directory, folder) + ': empty directory');
+    for (const entry of entries) {
+      const name = folder ? folder + '/' + entry.name : entry.name;
+      if (entry.isDirectory() && ['agents', 'references'].includes(name)) {
+        visit(name);
+      } else if (
+        entry.isFile() &&
+        /^(SKILL\.md|agents\/openai\.yaml|references\/[a-z0-9]+(-[a-z0-9]+)*\.md)$/.test(name)
+      ) {
+        const content = readFileSync(join(directory, name), 'utf8').replaceAll('\r\n', '\n');
+        files.set(name, content);
+        if (!content.trim()) problems.push(directory + '/' + name + ': empty file');
+        if (/\bTODO\b/i.test(content))
+          problems.push(directory + '/' + name + ': unresolved TODO placeholder');
+        if (
+          /\b(?:pnpm (?:goal:status|verify|check:goal)|CONSTITUTION\.md|PROJECT-BRIEF\.md|SPEC\.md|VERIFY\.md|BOOTSTRAP\.md|(?:GOALS|RCA|REVIEWS|PROPOSALS)\/(?:README|TEMPLATE)\.md)\b|\.\/bootstrap --init-project/.test(
+            content,
+          )
+        ) {
+          problems.push(directory + '/' + name + ': remove starter-specific guidance');
+        }
+      } else {
+        problems.push(directory + '/' + name + ': unexpected package entry or symlink');
+      }
+    }
+  }
+  visit();
+  return files;
 }
 
 export function validateSkills(root = process.cwd()) {
@@ -38,12 +82,19 @@ export function validateSkills(root = process.cwd()) {
   const skillsRoot = join(absoluteRoot, '.agents/skills');
   const problems = [];
 
-  if (!existsSync(skillsRoot)) {
+  if (
+    !lstatSync(join(absoluteRoot, '.agents'), { throwIfNoEntry: false })?.isDirectory() ||
+    !lstatSync(skillsRoot, { throwIfNoEntry: false })?.isDirectory()
+  ) {
     return { problems: ['.agents/skills: required skill directory is missing'], skills: [] };
   }
 
   const discovered = readdirSync(skillsRoot)
-    .filter((name) => statSync(join(skillsRoot, name)).isDirectory())
+    .filter((name) => {
+      if (lstatSync(join(skillsRoot, name)).isDirectory()) return true;
+      problems.push('.agents/skills/' + name + ': expected a directory without symlinks');
+      return false;
+    })
     .sort();
 
   for (const skill of requiredSkills) {
@@ -60,14 +111,15 @@ export function validateSkills(root = process.cwd()) {
   for (const skill of discovered.filter((name) => requiredSkills.includes(name))) {
     const directory = join(skillsRoot, skill);
     const skillPath = join(directory, 'SKILL.md');
-    if (!existsSync(skillPath)) {
+    const files = packageFiles(directory, problems);
+    if (!files.has('SKILL.md')) {
       problems.push(`${relative(absoluteRoot, skillPath)}: missing`);
       continue;
     }
 
-    const content = readFileSync(skillPath, 'utf8');
+    const content = files.get('SKILL.md');
     const { fields, keys, body } = parseFrontmatter(content);
-    const frontmatterKeys = [...new Set(keys)].sort();
+    const frontmatterKeys = keys.sort();
     if (frontmatterKeys.join(',') !== 'description,name') {
       problems.push(
         `${relative(absoluteRoot, skillPath)}: frontmatter must contain only name and description`,
@@ -76,9 +128,13 @@ export function validateSkills(root = process.cwd()) {
     if (fields.name !== skill) {
       problems.push(`${relative(absoluteRoot, skillPath)}: name must match directory "${skill}"`);
     }
-    if (!fields.description || fields.description.length < 100) {
+    if (
+      !fields.description ||
+      fields.description.length < 100 ||
+      fields.description.length > 1024
+    ) {
       problems.push(
-        `${relative(absoluteRoot, skillPath)}: description must be at least 100 characters`,
+        `${relative(absoluteRoot, skillPath)}: description must be 100-1024 characters`,
       );
     }
     if (!fields.description?.includes('Use when')) {
@@ -86,9 +142,7 @@ export function validateSkills(root = process.cwd()) {
         `${relative(absoluteRoot, skillPath)}: description must state "Use when" triggers`,
       );
     }
-    if (/TODO|\[TODO/i.test(content)) {
-      problems.push(`${relative(absoluteRoot, skillPath)}: unresolved TODO placeholder`);
-    }
+    if (!body.trim()) problems.push(skill + ': empty instructions');
     const bodyLines = body.split('\n').length;
     if (bodyLines > 500) {
       problems.push(`${relative(absoluteRoot, skillPath)}: body exceeds 500 lines (${bodyLines})`);
@@ -96,39 +150,37 @@ export function validateSkills(root = process.cwd()) {
 
     const directReferences = new Set();
     for (const target of localLinks(body)) {
-      const resolved = resolve(dirname(skillPath), target);
-      if (!resolved.startsWith(`${directory}/`) || !existsSync(resolved)) {
+      if (
+        !files.has(target) ||
+        !target.startsWith('references/') ||
+        !body.includes('](' + target + ')')
+      ) {
         problems.push(`${relative(absoluteRoot, skillPath)}: broken local reference "${target}"`);
-      } else if (target.startsWith('references/')) {
-        directReferences.add(relative(directory, resolved));
+      } else {
+        directReferences.add(target);
       }
     }
 
-    const referencesPath = join(directory, 'references');
-    if (existsSync(referencesPath)) {
-      for (const name of readdirSync(referencesPath).filter((entry) => entry.endsWith('.md'))) {
-        const reference = join(referencesPath, name);
-        const relativeReference = relative(directory, reference);
-        if (!directReferences.has(relativeReference)) {
-          problems.push(
-            `${relative(absoluteRoot, reference)}: orphaned reference not linked from SKILL.md`,
-          );
-        }
-        for (const nested of localLinks(readFileSync(reference, 'utf8'))) {
-          problems.push(
-            `${relative(absoluteRoot, reference)}: references must not create another local link hop ("${nested}")`,
-          );
-        }
+    if (!directReferences.size)
+      problems.push(skill + ': link at least one package reference from SKILL.md');
+    for (const [name, text] of files) {
+      if (!name.startsWith('references/')) continue;
+      const reference = join(directory, name);
+      if (!directReferences.has(name)) {
+        problems.push(
+          `${relative(absoluteRoot, reference)}: orphaned reference not linked from SKILL.md`,
+        );
+      }
+      for (const nested of localLinks(text)) {
+        problems.push(
+          `${relative(absoluteRoot, reference)}: references must not create another local link hop ("${nested}")`,
+        );
       }
     }
 
     const interfacePath = join(directory, 'agents/openai.yaml');
-    if (!existsSync(interfacePath)) {
-      problems.push(
-        `${relative(absoluteRoot, interfacePath)}: missing optional interface metadata required by Tempo`,
-      );
-    } else {
-      const metadata = readFileSync(interfacePath, 'utf8');
+    if (files.has('agents/openai.yaml')) {
+      const metadata = files.get('agents/openai.yaml');
       const shortDescription =
         metadata.match(/^\s+short_description:\s+["']([^"']+)["']$/m)?.[1] ?? '';
       const defaultPrompt = metadata.match(/^\s+default_prompt:\s+["']([^"']+)["']$/m)?.[1] ?? '';
@@ -137,7 +189,7 @@ export function validateSkills(root = process.cwd()) {
           `${relative(absoluteRoot, interfacePath)}: short_description must be 25-64 characters`,
         );
       }
-      if (!defaultPrompt.includes(`$${skill}`)) {
+      if (!defaultPrompt.match(/\$tempo-[a-z0-9-]+/g)?.includes(`$${skill}`)) {
         problems.push(
           `${relative(absoluteRoot, interfacePath)}: default_prompt must mention $${skill}`,
         );
@@ -153,7 +205,7 @@ export function validateSkills(root = process.cwd()) {
       const cases = JSON.parse(readFileSync(casesPath, 'utf8'));
       const ids = new Set();
       for (const item of cases) {
-        if (!item.id || ids.has(item.id)) {
+        if (typeof item.id !== 'string' || !item.id.trim() || ids.has(item.id)) {
           problems.push('EVALS/skill-trigger-cases.json: every case needs a unique id');
         }
         ids.add(item.id);
@@ -166,7 +218,15 @@ export function validateSkills(root = process.cwd()) {
         if (item.expected_skill !== null && !requiredSkills.includes(item.expected_skill)) {
           problems.push(`EVALS/skill-trigger-cases.json: invalid expected_skill in "${item.id}"`);
         }
-        if (!item.prompt || !item.rationale) {
+        if (
+          (item.kind === 'positive' && item.target_skill !== item.expected_skill) ||
+          (item.kind === 'negative' && item.target_skill === item.expected_skill)
+        ) {
+          problems.push(`EVALS/skill-trigger-cases.json: contradictory routing in "${item.id}"`);
+        }
+        if (
+          ![item.prompt, item.rationale].every((value) => typeof value === 'string' && value.trim())
+        ) {
           problems.push(`EVALS/skill-trigger-cases.json: "${item.id}" needs prompt and rationale`);
         }
       }

@@ -8,4 +8,5 @@ if [[ "${TEMPO_PUSH_APPROVED:-0}" != "1" ]]; then
 fi
 
 echo "[tempo pre-push] Running pnpm check:git-policy ..."
+. ./scripts/contributor-pnpm.sh
 pnpm check:git-policy

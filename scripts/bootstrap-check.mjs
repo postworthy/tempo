@@ -1,4 +1,4 @@
-import { execSync } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 
 const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
@@ -35,17 +35,16 @@ if (compareVersions(versionParts(currentNodeVersion), requiredNodeMinimum) < 0) 
 
 let currentPnpmVersion = '';
 try {
-  currentPnpmVersion = execSync('pnpm --version', { encoding: 'utf8' }).trim();
-} catch {
-  problems.push(`pnpm ${requiredPnpmVersion}+ required but not found in PATH.`);
-}
-
-if (currentPnpmVersion) {
-  if (versionParts(currentPnpmVersion)[0] !== versionParts(requiredPnpmVersion)[0]) {
+  currentPnpmVersion = execFileSync('pnpm', ['--version'], { encoding: 'utf8' }).trim();
+  if (!/^\d+\.\d+\.\d+$/.test(currentPnpmVersion)) {
+    problems.push('pnpm --version did not return a stable version.');
+  } else if (versionParts(currentPnpmVersion)[0] !== versionParts(requiredPnpmVersion)[0]) {
     problems.push(
       `pnpm major version mismatch. Required ${requiredPnpmVersion}, found ${currentPnpmVersion}.`,
     );
   }
+} catch {
+  problems.push(`Unable to run pnpm. Install pnpm ${requiredPnpmVersion} and rerun ./bootstrap.`);
 }
 
 if (problems.length > 0) {

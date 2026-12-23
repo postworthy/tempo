@@ -23,4 +23,5 @@ if [[ "${TEMPO_SKIP_HOOK_VERIFY_FAST:-0}" == "1" ]]; then
 fi
 
 echo "[tempo pre-commit] Running pnpm verify:fast ..."
+. ./scripts/contributor-pnpm.sh
 pnpm verify:fast

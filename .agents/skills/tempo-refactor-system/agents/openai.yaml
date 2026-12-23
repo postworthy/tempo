@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Tempo Refactor System'
+  short_description: 'Simplify code and verify preserved behavior'
+  default_prompt: 'Use $tempo-refactor-system to make this approved structural change in reversible steps and measure the improvement.'

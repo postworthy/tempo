@@ -1,8 +1,8 @@
 {
-  "name": "tempo-template",
+  "name": "tempo-skills",
   "version": "0.1.0",
   "private": true,
-  "description": "Clone-and-start template for human + AI collaboration",
+  "description": "Engineering skills for coding agents",
   "license": "MIT",
   "packageManager": "pnpm@9.0.0",
   "engines": {
@@ -12,9 +12,15 @@
     "overrides": {
       "flatted": "3.4.2",
       "picomatch": "4.0.4",
-      "postcss": "8.5.18",
+      "postcss": "8.5.23",
       "rollup": "4.59.0",
-      "vite": "7.3.5"
+      "vite": "7.3.8",
+      "brace-expansion@5": "5.0.12",
+      "nanoid@3": "3.3.18",
+      "source-map-js@1": "1.2.2",
+      "cross-spawn@7": "7.1.1",
+      "@humanfs/node@0.16": "0.16.8",
+      "semver@7": "7.8.6"
     }
   },
   "scripts": {
@@ -28,15 +34,13 @@
     "check:docs": "node scripts/check-docs.mjs",
     "check:git-policy": "node scripts/check-git-policy.mjs",
     "check:goal": "node scripts/validate-goal.mjs",
-    "check:initialized": "node scripts/validate-initialized-state.mjs",
     "check:skills": "node scripts/validate-skills.mjs",
     "goal:status": "node scripts/validate-goal.mjs",
-    "intake:scan": "node scripts/intake-scan.mjs",
     "eval": "node scripts/run-evals.mjs",
     "test": "vitest run",
-    "build": "tsc -p tsconfig.json",
+    "build": "node scripts/build-skills.mjs",
     "verify:fast": "pnpm format:check && pnpm lint && pnpm typecheck",
-    "verify": "pnpm verify:fast && pnpm check:contracts && pnpm check:docs && pnpm check:goal && pnpm check:initialized && pnpm check:skills && pnpm check:git-policy && pnpm test && pnpm eval && pnpm build"
+    "verify": "pnpm verify:fast && pnpm check:contracts && pnpm check:docs && pnpm check:goal && pnpm check:skills && pnpm check:git-policy && pnpm test && pnpm eval && pnpm build"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -46,7 +50,7 @@
     "prettier": "^3.9.6",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.65.0",
-    "vite": "^7.3.5",
-    "vitest": "^4.1.10"
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
   }
 }

@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Tempo Design Architecture'
+  short_description: 'Compare designs and assign clear ownership'
+  default_prompt: 'Use $tempo-design-architecture to recommend the simplest design for this change and show how to test its riskiest assumption.'

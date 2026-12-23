@@ -1,10 +1,10 @@
 # Constitution for Agentic Software Engineering
 
-Version: 2.1
+Version: 2.2
 
-Effective date: 2026-07-24
+Effective date: 2026-12-23
 
-Last updated: 2026-07-24
+Last updated: 2026-12-23
 
 Status: Active
 
@@ -35,6 +35,8 @@ Velocity is valid only when supported by evidence.
 ---
 
 ## Article I — Constitutional Hierarchy
+
+This constitution governs maintenance of Tempo. Installing or using a distributed skill conveys no repository policy, approval or project layout. Follow the receiving project's instructions and preserve its safety boundaries.
 
 Normative keywords are interpreted as:
 

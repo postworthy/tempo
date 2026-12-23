@@ -1,17 +1,16 @@
-import { execFileSync, spawnSync } from 'node:child_process';
-import { createHash } from 'node:crypto';
+import { spawnSync } from 'node:child_process';
 import {
   chmodSync,
-  existsSync,
+  cpSync,
   lstatSync,
-  mkdtempSync,
   mkdirSync,
-  readlinkSync,
+  mkdtempSync,
   readFileSync,
   readdirSync,
+  readlinkSync,
+  realpathSync,
   rmSync,
   symlinkSync,
-  unlinkSync,
   writeFileSync,
 } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -19,179 +18,152 @@ import { join, resolve } from 'node:path';
 
 import { afterEach, describe, expect, it } from 'vitest';
 
-const repositoryRoot = resolve(process.cwd());
-const bootstrap = join(repositoryRoot, 'bootstrap');
+const installer = resolve('scripts/install-portable.sh');
+const source = resolve('.agents/skills');
+const skills = readdirSync(source).sort();
 const workspaces: string[] = [];
 
 function fixture() {
-  const root = mkdtempSync(join(tmpdir(), 'tempo-portable-test-'));
+  const root = mkdtempSync(join(realpathSync(tmpdir()), 'tempo install-'));
   workspaces.push(root);
-  execFileSync('git', ['init', '-b', 'main'], { cwd: root });
-  writeFileSync(join(root, 'app.py'), 'print("keep me")\n');
-  writeFileSync(join(root, 'AGENTS.md'), '# Existing Rules\n\nPreserve this repository.\n');
-
-  const wrappers = join(root, 'command-wrappers');
-  mkdirSync(wrappers);
-  for (const command of ['node', 'pnpm']) {
-    const path = join(wrappers, command);
-    writeFileSync(path, '#!/usr/bin/env bash\nexit 99\n');
-    chmodSync(path, 0o755);
+  const target = join(root, 'skills');
+  const tools = join(root, 'tools');
+  mkdirSync(target);
+  mkdirSync(tools);
+  writeFileSync(join(root, 'AGENTS.md'), '# Project instructions\n');
+  writeFileSync(join(target, 'other'), 'keep');
+  for (const tool of ['git', 'node', 'pnpm', 'curl']) {
+    const file = join(tools, tool);
+    writeFileSync(file, '#!/bin/sh\nexit 99\n');
+    chmodSync(file, 0o755);
   }
-  return { root, wrappers };
-}
-
-function adopt(root: string, wrappers: string) {
-  return spawnSync(
-    bootstrap,
-    ['--mode', 'adopt-existing', '--target', root, '--verify-command', 'python3 -m pytest'],
-    {
-      cwd: repositoryRoot,
+  function run(...args: string[]) {
+    return spawnSync('bash', [installer, '--target', target, ...args], {
+      cwd: root,
       encoding: 'utf8',
-      env: { ...process.env, PATH: `${wrappers}:${process.env.PATH}` },
-    },
-  );
+      env: { ...process.env, PATH: tools + ':' + process.env.PATH },
+    });
+  }
+  return { root, target, tools, run };
 }
 
-function snapshot(root: string) {
-  const entries: string[] = [];
-  const visit = (directory: string, prefix = '') => {
-    for (const name of readdirSync(directory).sort()) {
-      if (!prefix && name === '.git') {
-        continue;
-      }
-      const path = join(directory, name);
-      const relative = prefix ? `${prefix}/${name}` : name;
-      const stat = lstatSync(path);
-      if (stat.isSymbolicLink()) {
-        entries.push(`link ${relative} -> ${readlinkSync(path)}`);
-      } else if (stat.isDirectory()) {
-        entries.push(`dir ${relative}`);
-        visit(path, relative);
-      } else {
-        const hash = createHash('sha256').update(readFileSync(path)).digest('hex');
-        entries.push(`file ${relative} ${hash}`);
-      }
-    }
-  };
-  visit(root);
-  return entries;
+function snapshot(dir: string): string[] {
+  return readdirSync(dir)
+    .sort()
+    .flatMap((name) => {
+      const file = join(dir, name);
+      const info = lstatSync(file);
+      if (info.isSymbolicLink()) return ['link ' + name + ' ' + readlinkSync(file)];
+      if (info.isDirectory())
+        return [name + '/', ...snapshot(file).map((entry) => name + '/' + entry)];
+      return [name + ' ' + readFileSync(file, 'base64')];
+    });
 }
 
 afterEach(() => {
-  for (const workspace of workspaces.splice(0)) {
-    rmSync(workspace, { recursive: true, force: true });
-  }
+  for (const root of workspaces.splice(0)) rmSync(root, { recursive: true, force: true });
 });
 
-describe('portable adopt-existing setup', () => {
-  it('installs stack-neutral Tempo without invoking Node or pnpm', () => {
-    const { root, wrappers } = fixture();
-    const first = adopt(root, wrappers);
-
-    expect(first.status).toBe(0);
-    expect(first.stdout).toContain('Portable Tempo installation complete');
-    expect(readFileSync(join(root, 'app.py'), 'utf8')).toBe('print("keep me")\n');
-    expect(readFileSync(join(root, '.tempo/VERIFY_COMMAND'), 'utf8')).toBe('python3 -m pytest\n');
-    const portableConstitution = readFileSync(join(root, '.tempo/CONSTITUTION.md'), 'utf8');
-    expect(portableConstitution).toContain('Version: 2.1-portable');
-    expect(portableConstitution).not.toMatch(/\b(?:pnpm|Node\.js|TypeScript)\b/);
-    expect(readFileSync(join(root, '.tempo/backups/AGENTS.md.before-tempo'), 'utf8')).toBe(
-      '# Existing Rules\n\nPreserve this repository.\n',
-    );
-
-    const agents = readFileSync(join(root, 'AGENTS.md'), 'utf8');
-    expect(agents).toContain('# Existing Rules');
-    expect(agents.match(/<!-- tempo-kernel:start -->/g)).toHaveLength(1);
-    expect(readdirSync(join(root, '.agents/skills')).sort()).toEqual([
-      'tempo-execute-goal',
-      'tempo-onboard-project',
-      'tempo-perform-rca',
-      'tempo-plan-goal',
-      'tempo-review-change',
-    ]);
-
-    for (const forbidden of [
-      'package.json',
-      'pnpm-lock.yaml',
-      'node_modules',
-      'src',
-      'test',
-      'tsconfig.json',
-    ]) {
-      expect(existsSync(join(root, forbidden))).toBe(false);
-    }
+describe('offline skills-only installation', () => {
+  it.each(skills)('installs %s alone, without project scaffolding', (name) => {
+    const { root, run, target } = fixture();
+    const result = run('--skill', name);
+    expect(result.status, result.stderr).toBe(0);
+    expect(readdirSync(root).sort()).toEqual(['AGENTS.md', 'skills', 'tools']);
+    expect(readFileSync(join(root, 'AGENTS.md'), 'utf8')).toEqual('# Project instructions\n');
+    expect(readdirSync(target).sort()).toEqual(['other', name]);
+    expect(snapshot(join(target, name))).toEqual(snapshot(join(source, name)));
   });
 
-  it('is idempotent and does not duplicate AGENTS routing', () => {
-    const { root, wrappers } = fixture();
-    expect(adopt(root, wrappers).status).toBe(0);
-    const agentsBefore = readFileSync(join(root, 'AGENTS.md'), 'utf8');
-    const manifestBefore = readFileSync(join(root, '.tempo/install-manifest.txt'), 'utf8');
-
-    const second = adopt(root, wrappers);
-
-    expect(second.status).toBe(0);
-    expect(second.stdout).toContain('unchanged AGENTS.md routing');
-    expect(readFileSync(join(root, 'AGENTS.md'), 'utf8')).toBe(agentsBefore);
-    expect(readFileSync(join(root, '.tempo/install-manifest.txt'), 'utf8')).toBe(manifestBefore);
+  it('can add all remaining packages and rerun without changing the installed trees', () => {
+    const { target, run } = fixture();
+    expect(run('--skill', skills[0], '--skill', skills[1]).status).toBe(0);
+    expect(readdirSync(target).sort()).toEqual(['other', ...skills.slice(0, 2)]);
+    expect(run().status).toBe(0);
+    expect(readdirSync(target).sort()).toEqual(['other', ...skills]);
+    const before = snapshot(target);
+    const again = run();
+    expect(again.status).toBe(0);
+    expect(again.stdout.match(/unchanged /g)).toHaveLength(skills.length);
+    expect(snapshot(target)).toEqual(before);
   });
 
-  it('refuses to overwrite a conflicting installed file', () => {
-    const { root, wrappers } = fixture();
-    expect(adopt(root, wrappers).status).toBe(0);
-    writeFileSync(join(root, '.tempo/KERNEL.md'), 'user changed this\n');
-
-    const conflict = adopt(root, wrappers);
-
-    expect(conflict.status).toBe(1);
-    expect(conflict.stdout).toContain('Conflict: existing file differs: .tempo/KERNEL.md');
-    expect(readFileSync(join(root, '.tempo/KERNEL.md'), 'utf8')).toBe('user changed this\n');
-  });
-
-  it('rejects a symlinked AGENTS file without modifying its target', () => {
-    const { root, wrappers } = fixture();
-    const outside = mkdtempSync(join(tmpdir(), 'tempo-portable-outside-'));
-    workspaces.push(outside);
-    const sentinel = join(outside, 'AGENTS.md');
-    writeFileSync(sentinel, '# Outside target\n');
-    unlinkSync(join(root, 'AGENTS.md'));
-    symlinkSync(sentinel, join(root, 'AGENTS.md'));
-    const targetBefore = snapshot(root);
-    const sentinelBefore = readFileSync(sentinel, 'utf8');
-
-    const result = adopt(root, wrappers);
-
-    expect(result.status).toBe(1);
-    expect(result.stdout).toContain('symbolic link');
-    expect(snapshot(root)).toEqual(targetBefore);
-    expect(readFileSync(sentinel, 'utf8')).toBe(sentinelBefore);
-  });
-
-  it('rejects a symlinked managed parent without writing through it', () => {
-    const { root, wrappers } = fixture();
-    const outside = mkdtempSync(join(tmpdir(), 'tempo-portable-parent-'));
-    workspaces.push(outside);
-    symlinkSync(outside, join(root, '.tempo'));
-    const targetBefore = snapshot(root);
-
-    const result = adopt(root, wrappers);
-
-    expect(result.status).toBe(1);
-    expect(result.stdout).toContain('symbolic link');
-    expect(snapshot(root)).toEqual(targetBefore);
-    expect(readdirSync(outside)).toEqual([]);
-  });
-
-  it('preflights a first-install conflict before creating any file', () => {
-    const { root, wrappers } = fixture();
-    mkdirSync(join(root, '.tempo'));
-    writeFileSync(join(root, '.tempo/VERIFY.md'), 'existing verification contract\n');
+  it('rejects old adoption options, missing targets, duplicates, invalid and unknown names', () => {
+    const { root, run } = fixture();
     const before = snapshot(root);
+    for (const args of [
+      ['--verify-command', 'true'],
+      ['--skill', '../tempo-plan-goal'],
+      ['--skill', 'tempo-unknown'],
+      ['--skill', skills[0], '--skill', skills[0]],
+      ['--skill'],
+    ])
+      expect(run(...args).status).toBe(1);
+    expect(spawnSync('bash', [installer, '--target', join(root, 'missing')]).status).toBe(1);
+    expect(snapshot(root)).toEqual(before);
+  });
 
-    const result = adopt(root, wrappers);
+  it('preserves local and legacy files on a late preflight conflict', () => {
+    const { root, target, run } = fixture();
+    const name = skills[skills.length - 1];
+    expect(run('--skill', name).status).toBe(0);
+    const skillPath = join(target, name, 'SKILL.md');
+    writeFileSync(skillPath, readFileSync(skillPath, 'utf8') + '\nlocal edits');
+    mkdirSync(join(root, '.tempo'));
+    writeFileSync(join(root, '.tempo', 'VERIFY_COMMAND'), 'custom-check');
+    const before = snapshot(root);
+    const conflict = run();
+    expect(conflict.status).toBe(1);
+    expect(conflict.stderr).toContain('Conflict:');
+    expect(snapshot(root)).toEqual(before);
+  });
 
-    expect(result.status).toBe(1);
-    expect(result.stdout).toContain('Conflict: existing file differs: .tempo/VERIFY.md');
+  it('refuses links at target, parent, package and leaf paths', () => {
+    const { root, target, run } = fixture();
+    const alias = join(root, 'alias');
+    symlinkSync(root, alias);
+    for (const path of [alias, join(alias, 'skills')]) {
+      expect(spawnSync('bash', [installer, '--target', path]).status).toBe(1);
+    }
+    symlinkSync(join(root, 'absent'), join(target, skills[0]));
+    mkdirSync(join(target, skills[1]));
+    symlinkSync(join(source, skills[1], 'SKILL.md'), join(target, skills[1], 'SKILL.md'));
+    const before = snapshot(root);
+    for (const name of skills.slice(0, 2)) expect(run('--skill', name).status).toBe(1);
+    expect(snapshot(root)).toEqual(before);
+  });
+
+  it('rejects links and stray source assets before distributing them', () => {
+    const { root, target } = fixture();
+    const script = join(root, 'scripts/install-portable.sh');
+    const pkg = join(root, '.agents/skills', skills[0]);
+    cpSync(installer, script);
+    cpSync(join(source, skills[0]), pkg, { recursive: true });
+    const args = [script, '--target', target, '--skill', skills[0]];
+    const before = snapshot(target);
+    expect(spawnSync('bash', [script, '--target', target]).status).toBe(1);
+    writeFileSync(join(pkg, '.secret'), 'fixture');
+    expect(spawnSync('bash', args).status).toBe(1);
+    rmSync(join(pkg, '.secret'));
+    const orphan = join(pkg, 'references', 'orphan.md');
+    writeFileSync(orphan, 'unrelated notes');
+    expect(spawnSync('bash', args).status).toBe(1);
+    rmSync(orphan);
+    symlinkSync(join(root, 'AGENTS.md'), join(pkg, 'references', 'stray.md'));
+    expect(spawnSync('bash', args).status).toBe(1);
+    rmSync(join(pkg, 'references'), { recursive: true });
+    expect(spawnSync('bash', args).status).toBe(1);
+    expect(snapshot(target)).toEqual(before);
+  });
+
+  it('rolls back only newly created packages if copying fails', () => {
+    const { root, tools, run } = fixture();
+    expect(run('--skill', skills[0]).status).toBe(0);
+    const stub = join(tools, 'cp');
+    writeFileSync(stub, '#!/bin/sh\nexit 1\n');
+    chmodSync(stub, 0o755);
+    const before = snapshot(root);
+    expect(run().status).toBe(1);
     expect(snapshot(root)).toEqual(before);
   });
 });

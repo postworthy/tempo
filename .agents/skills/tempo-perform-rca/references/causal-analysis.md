@@ -1,39 +1,28 @@
-# Causal Analysis Guide
+# Challenge the diagnosis
 
-## Compare Four States
+## Separate competing explanations
 
-1. Requested outcome and acceptance criteria.
-2. Approved implementation approach.
-3. Actual code or configuration delivered.
-4. Observed runtime result.
+If a user loses a newer selection when a slow response arrives, compare
+an isolated request with two requests completed in reverse order. Record
+the visible state and persisted value separately. This can distinguish
+UI replacement from stale writes. A test that always waits for the first
+request cannot expose the race.
 
-Locate the earliest divergence. A later exception message may be only the
-downstream symptom.
+For intermittent failures, preserve timestamps, environment, candidate,
+workload and resource contention. Compare successful and failed trials.
+Use deterministic ordering or controlled fault injection in an isolated
+fixture where authorized. Avoid rerunning an expensive suite when a
+smaller observation can distinguish the causes.
 
-## Evidence Practices
+## Explain why it escaped
 
-- Preserve exact reproduction inputs and outputs.
-- Change one variable at a time.
-- Prefer minimal reproductions over broad reruns.
-- Check environment, versions, state, and test doubles when verification passed
-  but reality failed.
-- Name uncertainty; do not present correlation as cause.
+- Did the original criterion allow an unusable result?
+- Did the test bypass a real entry point or assume a particular environment?
+- Did implementation and test share a faulty assumption?
+- Did competing jobs mutate the same state?
+- Did a successful retry or recovery hide the initial failure?
 
-## Root-Cause Quality
-
-A useful root cause explains:
-
-- why the symptom occurred,
-- why the prior implementation allowed it,
-- why verification failed to detect it,
-- and what control prevents recurrence.
-
-“Bad input,” “coding error,” and “test gap” are categories, not sufficient root
-causes.
-
-## Corrective Action
-
-- Fix the earliest controllable cause.
-- Add a regression check at the missing boundary.
-- Avoid expanding scope to unrelated cleanup.
-- Verify both the original reproduction and the canonical gate.
+A passing retry shows one attempt worked. Recovery shows state was restored.
+A correction needs evidence linking the failure to a cause and a regression
+that would reject the prior behavior. Reliability requires representative
+repeated observations against a defined target.

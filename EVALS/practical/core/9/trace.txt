@@ -1,0 +1,5 @@
+09:01 A received j7
+09:01 spool accepted j7 ticket 12
+09:01 A ack timeout
+09:02 B received j7 retry
+09:02 spool accepted j7 ticket 13

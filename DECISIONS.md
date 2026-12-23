@@ -295,3 +295,17 @@ Execute one local no-fast-forward merge and one push of `main` to `origin`.
 This approval does not authorize tags, releases, deployments, other branches,
 remotes, or later publication actions. Verify merged `main` before pushing and
 confirm the remote ref afterward.
+
+## 2026-12-23 - Skills are the distribution unit
+
+The owner explicitly approved a skills-only product, an adversarial team and local implementation. Constitution 2.2 clarifies that repository governance covers maintainers. Supersede prior product decisions requiring a starter, portable governance installation or universal goal syntax. Prior revisions retain those interfaces. New packages carry their own procedures and respect receiving project policies.
+
+Both field studies documented sequencing interventions, late discovery of duplicated responsibilities and stale handoffs. Add design and assessment capabilities. Keep coordination and progress checks inside execution until independent demand justifies another trigger. Compare decisions on synthetic tasks, with no source project data distributed.
+
+## 2026-12-23 - Owner release decision boundary
+
+The owner requested a green light for their own merge and upstream push. The independent technical review and coordinator recommend the no-fast-forward merge of the reviewed redesign into main and ordinary push of verified main to origin under the [release procedure](REVIEWS/2026-12-23--release-readiness.md). The owner retains the go/no-go decision. Only set TEMPO_PUSH_APPROVED=1 on the single push command after explicit owner approval, a matching tree, passing gates and an unchanged upstream. This record authorizes no automated remote action. Retain the earlier release for rollback.
+
+## 2026-12-23 - Owner approved merge and upstream push
+
+After the independent review and release recommendation, the owner instructed the agent to “merge and push upstream”. This supersedes the earlier execution hold for this release only. Merge reviewed tip `8e3eb4b` plus this approval record and the corresponding review update into `main` with a merge commit. Push verified `main` to `origin/main` from base `ec572a5` without force. No other refs or publication actions are authorized.

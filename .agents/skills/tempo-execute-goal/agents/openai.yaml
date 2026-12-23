@@ -1,4 +1,4 @@
 interface:
   display_name: 'Tempo Execute Goal'
-  short_description: 'Execute and checkpoint an active Tempo goal'
+  short_description: 'Resume and verify authorized software work'
   default_prompt: 'Use $tempo-execute-goal to continue the active goal to evidence-backed completion.'

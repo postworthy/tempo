@@ -1,26 +1,18 @@
-export interface EvaluationFailure {
-  scenario: string;
-  message: string;
-}
-
-export interface EvaluationResult {
-  passed: boolean;
-  summary: {
-    scenarios: number;
-    scenarios_passed: number;
-    assertions: number;
-    failures: number;
-  };
-  measures: Record<string, number>;
-  failures: EvaluationFailure[];
-}
-
 export function validateScenarioSchema(document: unknown): string[];
-export function evaluateTextAssertions(
-  root: string,
-  assertions: Array<{ path: string; includes?: string[]; excludes?: string[] }>,
-): string[];
-export function runEvaluations(
-  root?: string,
-  options?: { runCommands?: boolean },
-): EvaluationResult;
+export function runEvaluations(root?: string): {
+  passed: boolean;
+  failures: string[];
+  fixture_count: number;
+  authority_cases: number;
+  agent_trials_run: number;
+};
+export function gradeTrial(
+  item: { id: string; expected_skill: string | null; checks: string[] },
+  trial: unknown,
+): {
+  sample: string;
+  scenario: string;
+  routing_matches: boolean;
+  meets_rubric: boolean;
+  missed: string[];
+};

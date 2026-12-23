@@ -1,13 +1,12 @@
 {
-  "name": "pre-modernization-tempo",
-  "commit": "6590d1a12c083b926eccec7c254d03f4d2491f26",
-  "agents_lines": 238,
-  "focused_skills": 0,
-  "goal_validator": false,
-  "portable_adoption": false,
-  "structural_contract_validation": false,
-  "evidence": [
-    "git show 6590d1a:AGENTS.md | wc -l => 238",
-    "git show 6590d1a:package.json contains no check:goal or check:skills"
-  ]
+  "commit": "ec572a5172442ccdac502982b075c0cb95006ebd",
+  "variants": ["no skills", "five original skills", "candidate"],
+  "skills": [
+    "tempo-onboard-project",
+    "tempo-plan-goal",
+    "tempo-execute-goal",
+    "tempo-review-change",
+    "tempo-perform-rca"
+  ],
+  "evidence": "git ls-tree --name-only ec572a5:.agents/skills"
 }

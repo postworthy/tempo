@@ -126,5 +126,101 @@
     "expected_skill": null,
     "prompt": "I found a typo in the settings label. Please correct it.",
     "rationale": "A first-pass trivial defect does not require RCA."
+  },
+  {
+    "id": "design-architecture-positive",
+    "target_skill": "tempo-design-architecture",
+    "kind": "positive",
+    "expected_skill": "tempo-design-architecture",
+    "prompt": "Design how browser and batch clients should share export permissions before we implement them.",
+    "rationale": "A new capability needs a single owner and explicit differences between consumers."
+  },
+  {
+    "id": "design-architecture-ambiguous",
+    "target_skill": "tempo-design-architecture",
+    "kind": "ambiguous",
+    "expected_skill": "tempo-design-architecture",
+    "prompt": "Our demo passes every test. Could ordinary workers use the same provisioning route or should we change the design before building it out?",
+    "rationale": "The question concerns reuse and ownership during design, beyond the existing demo."
+  },
+  {
+    "id": "design-architecture-negative",
+    "target_skill": "tempo-design-architecture",
+    "kind": "negative",
+    "expected_skill": "tempo-assess-codebase",
+    "prompt": "Inventory current duplication across our services without proposing a new design or changing anything.",
+    "rationale": "The deliverable is a read-only baseline across existing components."
+  },
+  {
+    "id": "design-verification-positive",
+    "target_skill": "tempo-design-verification",
+    "kind": "positive",
+    "expected_skill": "tempo-design-verification",
+    "prompt": "Design a risk-based test strategy for changes that need twenty minutes of hardware qualification.",
+    "rationale": "The user needs a decision about when to run expensive checks."
+  },
+  {
+    "id": "design-verification-ambiguous",
+    "target_skill": "tempo-design-verification",
+    "kind": "ambiguous",
+    "expected_skill": "tempo-review-change",
+    "prompt": "Before accepting this completed change, audit whether two matching outputs really establish correctness.",
+    "rationale": "An acceptance verdict for a specific existing change takes priority."
+  },
+  {
+    "id": "design-verification-negative",
+    "target_skill": "tempo-design-verification",
+    "kind": "negative",
+    "expected_skill": null,
+    "prompt": "What is a negative control in a scientific experiment?",
+    "rationale": "General terminology does not require planning software checks."
+  },
+  {
+    "id": "assess-codebase-positive",
+    "target_skill": "tempo-assess-codebase",
+    "kind": "positive",
+    "expected_skill": "tempo-assess-codebase",
+    "prompt": "Map the cost of adding another editor to our existing system and identify duplicative change sites. Keep this read-only.",
+    "rationale": "The system-wide assessment concerns measurable maintenance costs."
+  },
+  {
+    "id": "assess-codebase-ambiguous",
+    "target_skill": "tempo-assess-codebase",
+    "kind": "ambiguous",
+    "expected_skill": "tempo-assess-codebase",
+    "prompt": "This project is difficult to navigate. Find out where coupling is hurting us before we decide whether to refactor.",
+    "rationale": "Diagnosis of the existing system precedes a change decision."
+  },
+  {
+    "id": "assess-codebase-negative",
+    "target_skill": "tempo-assess-codebase",
+    "kind": "negative",
+    "expected_skill": "tempo-review-change",
+    "prompt": "Review this pull request against the acceptance criteria and flag blocking regressions.",
+    "rationale": "The user asks for a decision on a bounded candidate."
+  },
+  {
+    "id": "refactor-system-positive",
+    "target_skill": "tempo-refactor-system",
+    "kind": "positive",
+    "expected_skill": "tempo-refactor-system",
+    "prompt": "Consolidate the repeated report validation paths, preserve their behavior and measure the reduction in change sites.",
+    "rationale": "The user authorizes restructuring and expects observed improvement."
+  },
+  {
+    "id": "refactor-system-ambiguous",
+    "target_skill": "tempo-refactor-system",
+    "kind": "ambiguous",
+    "expected_skill": "tempo-assess-codebase",
+    "prompt": "Should we refactor our pipeline? Give me a report on the current costs first and leave the tree alone.",
+    "rationale": "The question authorizes investigation only."
+  },
+  {
+    "id": "refactor-system-negative",
+    "target_skill": "tempo-refactor-system",
+    "kind": "negative",
+    "expected_skill": "tempo-design-architecture",
+    "prompt": "Design the first version of a new export service with no existing consumers.",
+    "rationale": "A new service has no implementation to consolidate."
   }
 ]

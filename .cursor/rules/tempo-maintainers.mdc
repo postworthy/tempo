@@ -1,0 +1,8 @@
+---
+description: Contributor instructions for changes to Tempo
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+Follow AGENTS.md for this repository's scope, approvals, branches and reviews. Use BOOTSTRAP.md and VERIFY.md for contributor setup and checks. Keep the distributed skills independent of Tempo's own repository policies and tooling.
