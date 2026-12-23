@@ -4,8 +4,23 @@ This plan decomposes work into atomic commits. Update as commits land.
 
 ## Current Next Commit
 
-None; C023 is complete. Await an explicitly approved merge or publication
-action.
+C024–C027 follow [the approved redesign](../PROPOSALS/2026-12-23--skills-first.md).
+
+### C024
+
+Product contracts, team goal and baseline.
+
+### C025
+
+Nine independent skills and trigger checks.
+
+### C026
+
+Skills-only distribution, contributor tooling and starter retirement.
+
+### C027
+
+Behavioral comparison, adversarial review and qualification.
 
 ## Milestone M0 - Foundation and Governance
 

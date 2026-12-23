@@ -295,3 +295,9 @@ Execute one local no-fast-forward merge and one push of `main` to `origin`.
 This approval does not authorize tags, releases, deployments, other branches,
 remotes, or later publication actions. Verify merged `main` before pushing and
 confirm the remote ref afterward.
+
+## 2026-12-23 - Skills are the distribution unit
+
+The owner explicitly approved a skills-only product, an adversarial team and local implementation. Constitution 2.2 clarifies that repository governance covers maintainers. Supersede prior product decisions requiring a starter, portable governance installation or universal goal syntax. Prior revisions retain those interfaces. New packages carry their own procedures and respect receiving project policies.
+
+Both field studies documented sequencing interventions, late discovery of duplicated responsibilities and stale handoffs. Add design and assessment capabilities. Keep coordination and progress checks inside execution until independent demand justifies another trigger. Compare decisions on synthetic tasks, with no source project data distributed.
