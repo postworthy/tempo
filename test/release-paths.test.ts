@@ -27,6 +27,7 @@ function checkout() {
     'bootstrap',
     'package.json',
     'scripts/bootstrap-check.mjs',
+    'scripts/contributor-pnpm.sh',
     '.githooks/pre-commit',
     '.githooks/pre-push',
     '.githooks/commit-msg',
@@ -57,7 +58,7 @@ esac
     existsSync(join(root, 'calls'))
       ? readFileSync(join(root, 'calls'), 'utf8').trim().split('\n')
       : [];
-  return { git, run, calls };
+  return { root, git, run, calls };
 }
 
 afterEach(() => {
@@ -80,6 +81,37 @@ describe('contributor bootstrap', () => {
       '--version',
       'install --frozen-lockfile',
     ]);
+  });
+
+  it('restores pnpm for nested commands in fresh Corepack-only hook shells', () => {
+    const { root, calls } = checkout();
+    const tools = join(root, 'only-corepack');
+    mkdirSync(tools);
+    const stub = (name: string, body: string) =>
+      writeFileSync(join(tools, name), '#!/bin/bash\n' + body, { mode: 0o755 });
+    stub('git', 'echo feat/c024-example');
+    stub(
+      'corepack',
+      `[[ "$1 $2 $4" == 'enable --install-directory pnpm' ]] || exit 9
+cat > "$3/pnpm" <<'END'
+#!/bin/bash
+echo "$1" >> calls
+if [[ "$1" == verify:fast ]]; then pnpm nested; fi
+END
+chmod +x "$3/pnpm"`,
+    );
+    for (const tool of ['cat', 'chmod', 'mktemp', 'rm', 'rmdir']) {
+      stub(tool, 'PATH=/usr/bin:/bin exec ' + tool + ' "$@"');
+    }
+    for (const hook of ['pre-commit', 'pre-push']) {
+      const result = spawnSync('/bin/bash', ['.githooks/' + hook], {
+        cwd: root,
+        encoding: 'utf8',
+        env: { PATH: tools, TEMPO_PUSH_APPROVED: '1' },
+      });
+      expect(result.status, result.stderr).toBe(0);
+    }
+    expect(calls()).toEqual(['verify:fast', 'nested', 'check:git-policy']);
   });
 
   it('rejects retired interfaces before changing Git configuration or calling pnpm', () => {

@@ -20,6 +20,7 @@ It leaves system settings alone. A cold install may download tools and dependenc
 3. Install contributor dependencies with `pnpm install --frozen-lockfile`.
 4. Run `pnpm verify`. Use `./bootstrap --no-verify` to defer verification during setup.
 
-You can rerun setup safely. If you rely on Corepack without pnpm on PATH, run
-`corepack pnpm verify` or enable pnpm for your account before contributing.
+You can rerun setup safely. If you rely on Corepack without pnpm on PATH, rerun
+`./bootstrap` for full verification. The hooks also create temporary shims
+so nested package scripts work in a fresh shell.
 Legacy project initialization, scan and adoption flags exit before setup.
