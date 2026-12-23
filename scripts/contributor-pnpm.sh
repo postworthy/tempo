@@ -11,4 +11,3 @@ if ! command -v pnpm >/dev/null 2>&1; then
   corepack enable --install-directory "$shim_dir" pnpm
   export PATH="$shim_dir:$PATH"
 fi
-

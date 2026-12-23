@@ -27,6 +27,9 @@ Make the next real change easier while preserving what users and callers rely on
 - Trace all affected consumers, including indirect calls, background work,
   configuration and recovery. Separate shared rules from deliberate differences
   such as permissions, deadlines, billing, transaction boundaries and retries.
+- Check evaluation order before combining guards. A caller may deliberately
+  skip a lookup, validation or side effect. Test that skipped work stays
+  skipped for supported inputs, or retain the caller's original guard.
 - Capture existing outputs and side effects using focused checks on safe
   fixtures. Include a failure or denial case. Compare against an independent
   expectation where both implementations could be wrong. Record pre-existing
