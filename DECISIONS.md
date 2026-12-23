@@ -305,3 +305,7 @@ Both field studies documented sequencing interventions, late discovery of duplic
 ## 2026-12-23 - Owner release decision boundary
 
 The owner requested a green light for their own merge and upstream push. The independent technical review and coordinator recommend the no-fast-forward merge of the reviewed redesign into main and ordinary push of verified main to origin under the [release procedure](REVIEWS/2026-12-23--release-readiness.md). The owner retains the go/no-go decision. Only set TEMPO_PUSH_APPROVED=1 on the single push command after explicit owner approval, a matching tree, passing gates and an unchanged upstream. This record authorizes no automated remote action. Retain the earlier release for rollback.
+
+## 2026-12-23 - Owner approved merge and upstream push
+
+After the independent review and release recommendation, the owner instructed the agent to “merge and push upstream”. This supersedes the earlier execution hold for this release only. Merge reviewed tip `8e3eb4b` plus this approval record and the corresponding review update into `main` with a merge commit. Push verified `main` to `origin/main` from base `ec572a5` without force. No other refs or publication actions are authorized.

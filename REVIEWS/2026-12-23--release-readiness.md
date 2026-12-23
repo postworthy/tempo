@@ -23,3 +23,7 @@ The reviewer inspected the branch through e007e73 and the pending report and con
 ## Release procedure and recovery
 
 Confirm an unchanged upstream and clean tree before merging. After merging verify that the resulting tree matches the reviewed feature tip, run `pnpm verify` and `pnpm audit:high` and confirm explicit owner approval before pushing. The hook checks an environment flag, not the actual outgoing range. Stop for new upstream work, unexpected changes, a failed gate or any high/critical advisory. Use no force push. If activation must be undone, use a reviewed revert on a recovery branch, preserve existing consumer installations and validate the previous workflow before restoring it. See [migration](../MIGRATION.md).
+
+## Owner execution approval — 2026-12-23
+
+Following the technical review, the owner explicitly authorized the agent to merge and push upstream. This supersedes the earlier hold. Release closeout commit `8e3eb4b` changed records only. The sole additional feature commit records approval here and in DECISIONS.md. Preflight confirmed a clean tree and matching local and upstream main at `ec572a5`. Require unchanged product bytes, passing merged verification and audit, and an ordinary push of main only.
