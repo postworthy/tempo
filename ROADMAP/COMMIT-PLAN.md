@@ -4,7 +4,7 @@ This plan decomposes work into atomic commits. Update as commits land.
 
 ## Current Next Commit
 
-None pending. C024–C027 completed locally under [the approved redesign](../PROPOSALS/2026-12-23--skills-first.md).
+C028–C031 follow [release qualification](../PROPOSALS/2026-12-23--release-readiness.md). C024–C027 completed locally under [the approved redesign](../PROPOSALS/2026-12-23--skills-first.md).
 
 ### C024
 
@@ -345,3 +345,19 @@ Evidence:
 - Initialized state archives 17 Tempo-development artifacts, resets five
   project contracts, preserves reusable policy paths byte-for-byte, and leaves
   `TEMPLATE_HISTORY/` unchanged.
+
+### C028
+
+Diagnose behavioral omissions under matched prompts.
+
+### C029
+
+Correct demonstrated guidance and contributor dependency gaps.
+
+### C030
+
+Independently evaluate frozen packages and implementation behavior.
+
+### C031
+
+Review release gates and issue the owner decision.

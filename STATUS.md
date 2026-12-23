@@ -1,12 +1,11 @@
 ## Current milestone
 
-C024–C027 replace starter distribution with nine standalone engineering skills.
-The [redesign goal](GOALS/2026-12-23--skills-first.md) owns execution state.
+The [release goal](GOALS/2026-12-23--release-readiness.md) extends the completed redesign at 7bb04a0. The owner requested qualification for their own merge and upstream push.
 
 ## Changes and next step
 
-The product contract separates user projects from Tempo maintenance. Independent installation, behavioral comparisons, contributor setup and [local review](REVIEWS/2026-12-23--skills-first.md) are complete. No development step remains in the approved scope.
+Compare short and ordinary responses, address confirmed gaps, and challenge the frozen skills independently.
 
 ## Risks and follow-ups
 
-No merge or publication approval. Earlier template releases remain available by revision. Host discovery and long-term effectiveness need separate evidence.
+Initial contributor audit failed with high and critical advisories. No merge, publish or push by agents.
