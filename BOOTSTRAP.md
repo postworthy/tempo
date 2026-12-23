@@ -6,8 +6,10 @@ consult [migration guidance](MIGRATION.md).
 
 ## Requirements
 
-Use Bash, an existing Git checkout, Node.js 20.19 or newer and pnpm 9.
-The contributor versions are recorded in `package.json`. If pnpm is missing and
+Use Bash, an existing Git checkout and pnpm 9. For Node.js use 20.x from
+20.19, 22.x from 22.13, or 24 and later. The package's minimum check alone
+does not cover gaps in the supported ESLint versions of Node.js.
+The release qualification used Node.js 24.0.1 and pnpm 9.0.0. If pnpm is missing and
 Corepack is available, bootstrap creates temporary shims for the pinned release.
 It leaves system settings alone. A cold install may download tools and dependencies.
 
