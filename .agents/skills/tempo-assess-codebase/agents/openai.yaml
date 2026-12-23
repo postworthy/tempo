@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Tempo Assess Codebase'
+  short_description: 'Trace change costs and rank maintainability risks'
+  default_prompt: 'Use $tempo-assess-codebase to assess this system without edits and rank the most consequential findings with evidence.'

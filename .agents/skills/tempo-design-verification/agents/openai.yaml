@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Tempo Design Verification'
+  short_description: 'Choose meaningful checks for the risk and cost'
+  default_prompt: 'Use $tempo-design-verification to plan focused tests, negative controls and required qualification for this change.'
