@@ -1,131 +1,44 @@
-# GETTING_STARTED
+# Getting started with Tempo
 
-This setup starts from one assumption:
+## 1. Pick one task
 
-- the repository is already cloned locally.
+If you have a product idea, try `tempo-onboard-project`. If you have an existing codebase and want an independent assessment, try `tempo-assess-codebase`. The [skill guide](README.md#choose-by-task) covers the other choices.
 
-Installing or acquiring `git` is out of scope for this guide.
+## 2. Install the skill
 
-## Fast Path
+Check where your agent discovers skills and whether that directory applies to one project or all your projects. Use an existing directory you control. Choose project scope when you want the skills available in only one workspace.
 
-For a new project created from Tempo:
-
-```bash
-./bootstrap --init-project
-```
-
-What this does:
-
-- backs up Tempo's inherited project records and creates a clean project
-  baseline,
-- checks required Node.js and pnpm versions,
-- activates pnpm via corepack when safe and available,
-- configures repository-local git hooks under `.githooks/`,
-- installs dependencies,
-- runs canonical verification (`pnpm verify`).
-
-## Onboarding Modes
-
-Tempo supports:
-
-- `greenfield`: new project startup flow.
-- `adopt-existing`: apply Tempo governance to a codebase that already has implementation history.
-- `auto`: infer mode from repository signals when explicitly requested.
-
-The cloned Tempo starter defaults to `greenfield`.
-
-## Template History vs Your Project History
-
-Tempo ships with historical governance records in `TEMPLATE_HISTORY/`.
-
-These are reference artifacts for how the template was built.
-They are not active project records.
-
-Active record folders should start clean for new projects:
-
-- `PROPOSALS/` contains only `TEMPLATE.md`
-- `REVIEWS/` contains only `TEMPLATE.md`
-- `RCA/` contains only `TEMPLATE.md`
-
-## One-Time Project Initialization
-
-The fast path above performs this initialization. To run it explicitly in an
-existing Tempo clone:
+From the Tempo checkout, use Bash 3.2+ and standard Unix utilities to install your chosen folders. Use a path without symlinks and avoid concurrent edits during installation. Replace the example path with the skills directory itself.
 
 ```bash
-./bootstrap --init-project --no-verify
+bash scripts/install-portable.sh --target "/path/to/skills" \
+  --skill tempo-onboard-project --skill tempo-assess-codebase
 ```
 
-This resets:
-
-- `PROJECT-BRIEF.md` to unfilled baseline,
-- `SPEC.md` to a project-ready draft,
-- `STATUS.md` to starter baseline,
-- `DECISIONS.md` to an empty project decision log,
-- `ROADMAP/COMMIT-PLAN.md` to starter next-commit plan,
-- active proposals, reviews, RCA records, and completed goals to template-only
-  folders,
-- Tempo-specific roadmap documents, dated evaluation reports, discovery
-  inventory, and clean-release evidence into the backup.
-
-`INITIALIZATION-POLICY.json` is the machine-readable source of truth for reset,
-archive, retain, and preserve behavior. Reusable skills, validators, evaluation
-cases, starter tooling, and `TEMPLATE_HISTORY/` remain unchanged.
-
-A recoverable local backup is created under
-`.template-init-backup/<timestamp>/` before changes. The backup directory is
-ignored by git.
-
-Then run:
+For all nine, omit the selection.
 
 ```bash
-pnpm verify
+bash scripts/install-portable.sh --target "/path/to/skills"
 ```
 
-Canonical verification includes `pnpm check:initialized`, which rejects
-residual Tempo-development state whenever `PROJECT-BRIEF.md` is unfilled.
+For a manual installation, copy the entire chosen directory from [the skill collection](.agents/skills/) into an unused destination. Confirm that the resulting path looks like `/path/to/skills/tempo-onboard-project/SKILL.md`, with its `references/` directory alongside the file. Avoid copying over a local customization. See [migration and recovery](MIGRATION.md) if an existing folder differs.
 
-## Adopt Tempo in an Existing Repository
+## 3. Try it in your own workspace
 
-From the cloned Tempo repository, point the same setup command at the existing
-repository and provide its real verification command:
+Refresh your agent's skill discovery or start a new session. Check that your agent lists the selected skill. If it does not, check the discovery directory, nesting and agent support for `SKILL.md` folders.
 
-```bash
-./bootstrap --mode adopt-existing --target /path/to/existing-repo --verify-command "make verify"
-```
+For a new idea, ask the following.
 
-This portable path runs before Tempo's Node/pnpm checks and installs only:
+> Use tempo-onboard-project. I'd like neighbors to lend each other tools. Help me identify the first useful workflow, the biggest unknown and a quick way to tell if it works. Ask only about decisions that affect that first version. Wait for my approval before implementation.
 
-- a stack-neutral kernel under `.tempo/`,
-- the focused skills under `.agents/skills/`,
-- living-goal guidance under `GOALS/`,
-- and one marked routing block in `AGENTS.md`.
+For an existing project, try this instead.
 
-It records but does not execute the supplied verification command. It does not
-add application code, package manifests, dependencies, or a language toolchain.
-Existing `AGENTS.md` content is backed up before the first marked append.
+> Use tempo-assess-codebase in read-only mode. Trace how a refund is calculated and authorized. Show the relevant files, distinguish confirmed behavior from assumptions, and rank the two most important improvements. Do not call external services.
 
-Rerun the same command safely; unchanged files remain unchanged and conflicting
-files stop with an actionable message instead of being overwritten.
+Look for concrete observations and unresolved decisions. Clarify mistakes before approving work. The agent can use existing issues, project notes or your conversation for short tasks. For multi-session work, agree where to keep a concise handoff and which evidence must stay private.
 
-Then ask your agent to read `AGENTS.md` and use `tempo-onboard-project`. Treat
-repository findings as hypotheses and answer only product-intent questions the
-code cannot resolve.
+[More examples](PROMPTING.md) show how to plan, implement and review a change with a subset of the skills.
 
-## If Bootstrap Reports Missing Tools
+## Maintaining this collection
 
-Follow the exact install instructions printed by `./bootstrap`, then run `./bootstrap` again.
-
-The bootstrap process is idempotent and safe to rerun.
-
-For older Tempo clones and rollback guidance, see `MIGRATION.md`.
-
-## Push Safety
-
-Tempo blocks `git push` by default using a local pre-push hook.
-
-Only push when explicitly approved and recorded in `DECISIONS.md`, then run the push command with:
-
-```bash
-TEMPO_PUSH_APPROVED=1 git push
-```
+Only contributors changing Tempo itself need [the development setup](BOOTSTRAP.md) with `./bootstrap` and the contributor gate `pnpm verify`.

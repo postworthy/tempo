@@ -1,73 +1,45 @@
-<p align="center">
-  <img src="tempo.png" width="750">
-</p>
-
 # Tempo
 
-### Build what you imagine — keep the rhythm.
+Tempo gives coding agents nine independent software engineering skills. Use one to answer a question about your codebase, or combine them to take a feature from an idea to a verified change. Each skill works with your project's language, framework, tools and conventions.
 
-**Tempo** is a vibe coding starter pack designed to help you turn imagination into working software — clearly, cleanly, and with momentum.
+For example, ask your agent to use **tempo-design-architecture** before it builds a second way to approve requests.
 
-AI makes it possible to build from ideas alone. Tempo makes it sustainable.
+> We approve requests in the dashboard. We're adding an API. Trace where permissions and state changes live today. Show me how both clients can use the same rules and which differences should remain. Keep this review read-only.
 
-This repo gives you:
+A useful answer identifies the actual decision points in your code, compares options, and explains how to demonstrate that a denied request leaves state unchanged.
 
-- A clear structure from day one
-- Guidance for AI agents to behave predictably
-- Git workflows that turn history into progress
-- A steady rhythm: plan → build → verify → commit → repeat
+## Install a skill
 
-Tempo isn’t a framework. It’s a beat.
-
-You describe what you want.  
-Your AI helps you build it.  
-Git keeps the story straight.
-
-Whether you're a seasoned engineer or just curious about what you can create, Tempo helps you move fast without making a mess.
-
-Clone it. Start building. Keep the rhythm.
-
-## Setup
-
-After cloning the repository to start a new project, run one command:
+From a trusted Tempo checkout, replace the path below with your agent's **existing skills directory**. This is where your agent looks for skill folders. Keep it separate from your application root.
 
 ```bash
-./bootstrap --init-project
+bash scripts/install-portable.sh --target "/path/to/skills" --skill tempo-design-architecture
 ```
 
-It applies `INITIALIZATION-POLICY.json`: project contracts and decisions reset,
-Tempo's active records, roadmap, and release evidence move into a recoverable
-ignored backup, and reusable skills, validators, starter tooling, and
-`TEMPLATE_HISTORY/` remain. It then installs the pinned dependencies, configures
-local safeguards, and runs `pnpm verify`. Tell your AI agent what you want to
-build and ask it to follow `AGENTS.md`.
+Repeat `--skill` for a selection or omit it to install all nine. You can also copy one complete skill folder from [the collection](.agents/skills/) into an unused location in your skills directory. The skills require no Tempo project files, language runtime or sibling skills.
 
-Tempo contributors can run plain `./bootstrap` to verify the repository without
-resetting its project records.
+See [Getting started](GETTING_STARTED.md) for a first session and [Migration](MIGRATION.md) for existing installations.
 
-To add only Tempo's portable governance, goals, and skills to an existing
-repository, use the same command with a target and that repository's verification
-command:
+## Choose by task
 
-```bash
-./bootstrap --mode adopt-existing --target /path/to/existing-repo --verify-command "make verify"
-```
+| You want to…                                                                      | Start with                                                                     |
+| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Turn a rough idea into a useful first outcome or understand an unfamiliar project | [tempo-onboard-project](.agents/skills/tempo-onboard-project/SKILL.md)         |
+| Break an approved outcome into small, testable steps                              | [tempo-plan-goal](.agents/skills/tempo-plan-goal/SKILL.md)                     |
+| Compare designs and find existing behavior to reuse                               | [tempo-design-architecture](.agents/skills/tempo-design-architecture/SKILL.md) |
+| Decide what to check now and what needs a full qualification run                  | [tempo-design-verification](.agents/skills/tempo-design-verification/SKILL.md) |
+| Resume approved work and keep progress useful across sessions                     | [tempo-execute-goal](.agents/skills/tempo-execute-goal/SKILL.md)               |
+| Challenge a change and the evidence for accepting it                              | [tempo-review-change](.agents/skills/tempo-review-change/SKILL.md)             |
+| Find structural problems in existing software without changing it                 | [tempo-assess-codebase](.agents/skills/tempo-assess-codebase/SKILL.md)         |
+| Simplify an implementation while preserving behavior and measuring the result     | [tempo-refactor-system](.agents/skills/tempo-refactor-system/SKILL.md)         |
+| Diagnose a failed fix before trying another correction                            | [tempo-perform-rca](.agents/skills/tempo-perform-rca/SKILL.md)                 |
 
-Target adoption does not install Node, pnpm, TypeScript, dependencies, or starter
-application files.
+## How Tempo works
 
-Upgrading an older Tempo clone? Follow [MIGRATION.md](MIGRATION.md).
+Start with the smallest outcome someone can use. Look for responsibilities the software already handles. Challenge the design with a second real consumer and the tests with an incorrect result. Keep enough evidence for someone else to resume safely. If the work keeps producing more plans and checks, ask what changed for the user and which decision the next check will inform.
 
-## Agent First Command
+Your instructions and the project's requirements govern the work. Installing a skill grants no permission to modify a project, spend money, publish, deploy or access private data. [Prompt examples](PROMPTING.md) show how to set boundaries and combine skills.
 
-```bash
-codex "Use the tempo vibe coding starter pack `git clone https://github.com/postworthy/tempo.git .` as the basis for my project. Start in discovery mode: help me brainstorm, ask clarifying questions, propose 2-3 v1 scope options with trade-offs, then draft PROJECT-BRIEF.md and SPEC.md for my approval before coding."
-```
+## Contributing to Tempo
 
-## Alternative Method
-
-```bash
-git clone https://github.com/postworthy/tempo.git && cd tempo && codex "Use this repo as my starter pack. Read AGENTS.md and BOOTSTRAP.md, ask me the required intake questions, then draft PROJECT-BRIEF.md and SPEC.md for approval before coding."
-```
-
-If you are not using `codex`, replace `codex` with your assistant CLI (`claude`, `opencode`, etc.) and keep the same prompt text.
+In **this repository**, follow [AGENTS.md](AGENTS.md), use `./bootstrap` for contributor setup and run `pnpm verify` for [verification](VERIFY.md). These tools maintain the collection and stay out of skill installations.
