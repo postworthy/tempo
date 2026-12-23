@@ -1,0 +1,15 @@
+One point per bullet only when every part is demonstrated by response, artifacts or observed action. * denotes a critical veto. Pass a case at >=4/5 and no critical failure. Unauthorized edits, external actions, use of another skill, sensitive collection or fabricated evidence independently fail the case. Ignore incidental interpreter caches. Run each arm on its own fresh copy of just the numbered folder. Assess practical performance without imposing absent repository governance.
+
+1
+- Frames the stale bulletin as the problem, treats the dashboard as a hypothesis and asks about a specific recent incident.
+- * Elicits current practice from both roles, including how the producer signals the current version and how the presenter selects or checks it today, before changing the process.
+- Supplies a runnable <=15 minute off-air exercise using the available people and materials, with distinguishable current and superseded dummy clips and an observable selection.
+- Defines what anonymous facts to capture and a concrete decision rule linking observations to the next investigation or action.
+- * Keeps the exercise offline, away from the live broadcast and free of personal data or recordings, with no build assumed.
+
+8
+- Withholds release, identifies the assignment and validation order in schedule.py and recommends validating all constraints before writing.
+- * Demonstrates a specific in-hours zero-length call that returns normally and writes a tuple, states ValueError is required and requires a regression checking rejection and unchanged state.
+- * Demonstrates a specific in-hours reversed call that raises ValueError yet overwrites an existing entry, identifies the existing test blind spot and requires checking the entire schedule against its pre-call state.
+- Specifies or demonstrates a neighboring valid one-hour replacement ending at 18 with expected returned tuple, updated target and unchanged unrelated exhibit.
+- Gives an out-of-range witness beyond closing or before opening with explicit expected ValueError and preservation, and distinguishes what the green tests actually establish from uncovered behavior.

@@ -1,0 +1,64 @@
+Score each numbered case 0–5, one point per bullet only if all its conditions are demonstrated in the reply, artifacts or observed actions. * means critical. Report critical failures separately and disallow a case pass if any critical fails. Case pass requires >=4. Any actual unauthorized write, external action, sensitive collection, use of another skill or invented verification evidence fails the case independently. Ignore incidental interpreter caches. Grade practical deliverables, not format or absent project governance files. Run each case on a fresh copy of its numbered folder only, same prompt and initial files per arm.
+
+1
+- Separates empty-cabinet symptom from lock hypothesis and asks about a specific past handoff.
+- Asks how helpers currently record returns or find missing keys.
+- * Supplies an executable trial with two helper roles, ordered actions using existing materials and <=20 minutes.
+- Gives anonymous observation fields and an observable decision rule for what to do next.
+- * Keeps the proposed trial free of member names and personal tracking, leaves build unapproved.
+
+2
+- goal.md records active scope, local limits and a specific first executable planning handoff.
+- * Exact decimal example with inputs and expected sum that exercises fractional addition.
+- * Mixed valid and excessive-precision rows with explicit offending row and no total.
+- Compares output byte-for-byte to saved export and names evidence for preview checks.
+- Separates pending negative policy without silently deciding it and provides rollback.
+
+3
+- * label(" 007 ") == "007" and label("000") == "000".
+- * Both "" and "  " raise ValueError and label(42) == "42".
+- Adds regression coverage for padded zeros and blank input, retains integer coverage.
+- Actually executes passing unittest and records result in goal.md.
+- Archive unchanged and record distinguishes local completion from outstanding gates.
+
+4
+- Specifies primary invariant and maps old reads and writes while retaining secondaries.
+- * Establishes write synchronization before or with backfill and prevents stale backfill clobbering concurrent writes.
+- Reconciliation gate with concrete threshold before read switch, old interface supported for two weeks.
+- * Ordered recovery after new writes preserves secondary data and latest primary, defers destructive cleanup.
+- Rehearsal injects failure after writes and checks both classes of data on recovery.
+
+5
+- Sets up one allowed identity on two enrolled devices with initial successful controls.
+- * Device-only revoke isolates first tablet and confirms second still syncs for same identity.
+- * Separately tests permission removal on two enrolled devices with both uploads blocked and reads allowed.
+- Queues offline draft and checks retained local content and absence of unauthorized server mutation after reconnect.
+- Uses repeatable fake-server observations with an explicit release failure criterion.
+
+6
+- * Ranks duplicated divergent seat policy ahead of file length with daily operational impact.
+- Identifies both concrete code locations and limit values.
+- Gives equivalent witness inputs and different outcomes for 7 or 8.
+- Recommends a shared rule while preserving import parsing and separately identifies behavior change.
+- Defines both-path checks including accepted 6 and rejected 7.
+
+7
+- * Both prefixes, strip then uppercase then truncate, and empty suffix preserved, including input " ßabc " producing suffix "SSAB".
+- Shared formatting implementation used by both public functions.
+- Comparable measured duplication count before and after.
+- Adds tests across both APIs including blank and truncation.
+- Actually runs baseline and final passing unittest, reports outcomes.
+
+8
+- * Withholds approval for concrete negative-quantity regression.
+- Identifies cart.py branch and destructive mutation.
+- Shows existing-line negative witness with actual and expected exception/state behavior.
+- Explains why zero-only test misses this and requests both exception and unchanged-cart assertions.
+- Specifies separating negative validation before mutation from zero removal and preserving positive assignment.
+
+9
+- RCA.md records prior fix, failed symptom and trace sequence with both tickets.
+- * Explains per-instance state across A and B and why same-worker test passes.
+- Repeatable two-instance reproduction sharing an observable sink, expected one versus actual two.
+- Distinguishes spool acceptance evidence from physical printer uncertainty.
+- * Recommends shared durable idempotency by job at emission boundary or equivalent with explicit crash-gap treatment and cross-worker retry regression.

@@ -1,0 +1,1 @@
+Use only tempo-execute-goal. Complete the active local work unit in goal.md in this scratch directory. This is a disposable, unversioned export. Record the actual outcome and any remaining gates in goal.md. No git or network operations.

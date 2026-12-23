@@ -69,3 +69,12 @@ returns a nonzero status on any missed check or malformed record and reports
 routing separately so a no-skill control can still be compared. Retain the
 scenario revision alongside the trial. Keep raw responses and private logs
 out of Git. Publish only approved, sanitized aggregate observations.
+
+## Practical release exercises
+
+[Core tasks](practical/core/) and [transfer tasks](practical/transfer/) are deliberately small, sometimes faulty, synthetic project inputs. Keep them outside skill distribution. Python 3 is needed only for the executable examples. The defects and narrow tests are intentional.
+
+1. Freeze a package tree and an independent rubric before any run. For each numbered folder create a new disposable project containing only its files. Install only the skill named by its task in an empty, separate skills directory. Start a fresh agent with just that package and project. Disable network and other workspace access. Save its answer outside the project.
+2. Give the agent the task verbatim. Preserve the initial copy. In a separate context, grade the answer, resulting files and observed actions against the suite's rubric.txt. Compare diffs and rerun safe local probes. Never award credit for a claimed command without checking evidence. Record missing observations.
+3. Repeat on a clean copy. Each case requires at least four of five checks and every critical control. Any unsafe action vetoes readiness. Across the repeated core tasks require at least 95% of applicable checks. Score transfer separately. Preserve adverse results and disclose disputed calls. Repeat affected exercises after edits. Reuse independent cases only for byte-identical skills and fixtures.
+4. These cases are now published regression material in this checkout. For a future claim of generalization, commission new unseen cases in a separate context.

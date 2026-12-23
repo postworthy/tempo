@@ -1,0 +1,1 @@
+Approved T1 change allows zero quantity to clear a cart line. Negative quantities remain invalid and must leave the cart untouched. No changes to inventory or billing. Original code rejected q <= 0 before assignment.
