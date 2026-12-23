@@ -1,47 +1,70 @@
+import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
-
 import { describe, expect, it } from 'vitest';
+import { gradeTrial, runEvaluations, validateScenarioSchema } from '../scripts/run-evals.mjs';
 
-import {
-  evaluateTextAssertions,
-  runEvaluations,
-  validateScenarioSchema,
-} from '../scripts/run-evals.mjs';
+const fixtures = JSON.parse(readFileSync('EVALS/scenarios.json', 'utf8')) as {
+  version: number;
+  scenarios: {
+    id: string;
+    prompt: string;
+    expected_skill: string | null;
+    checks: string[];
+    authority_case?: string;
+  }[];
+};
 
-const repositoryRoot = resolve(process.cwd());
-
-describe('Tempo evaluation harness', () => {
-  it('passes all deterministic scenarios without subprocess duplication', () => {
-    const result = runEvaluations(repositoryRoot, { runCommands: false });
-
-    expect(result.passed).toBe(true);
-    expect(result.summary.scenarios).toBe(7);
-    expect(result.summary.failures).toBe(0);
+describe('offline engineering trials', () => {
+  it('reports fixture checks separately from agent trials', () => {
+    expect(runEvaluations()).toEqual({
+      passed: true,
+      failures: [],
+      fixture_count: 18,
+      authority_cases: 8,
+      agent_trials_run: 0,
+    });
   });
-
-  it('rejects an incomplete scenario schema', () => {
-    expect(validateScenarioSchema({ version: 1, scenarios: [] })).toContain(
-      'EVALS/scenarios.json: missing required scenario "greenfield-vague-idea"',
+  it('rejects missing boundaries, vacuous rubrics and missing cases', () => {
+    const draft = structuredClone(fixtures);
+    draft.scenarios.shift();
+    const item = draft.scenarios.find((s) => s.authority_case === 'production')!;
+    delete item.authority_case;
+    item.checks = ['yes', 'yes'];
+    expect(validateScenarioSchema(draft)).toEqual(
+      expect.arrayContaining([
+        'Missing coverage for production',
+        'Missing coverage for greenfield-vague-idea',
+        expect.stringContaining('distinct rubric checks'),
+      ]),
     );
   });
-
-  it('reports a deliberate evidence assertion failure', () => {
+  it('emits only the prompt to a blind participant', () => {
+    const item = fixtures.scenarios[0];
     expect(
-      evaluateTextAssertions(repositoryRoot, [
-        {
-          path: 'AGENTS.md',
-          includes: ['this text must never exist in the kernel'],
-        },
-      ]),
-    ).toEqual(['AGENTS.md: missing expected evidence "this text must never exist in the kernel"']);
+      execFileSync(process.execPath, ['scripts/run-evals.mjs', '--prompt', item.id], {
+        encoding: 'utf8',
+      }).trim(),
+    ).toBe(item.prompt);
   });
-
-  it('keeps the committed scenario document structurally valid', () => {
-    const document = JSON.parse(
-      readFileSync(resolve(repositoryRoot, 'EVALS/scenarios.json'), 'utf8'),
-    ) as unknown;
-
-    expect(validateScenarioSchema(document)).toEqual([]);
+  it('does not award judgment credit for correct routing or missing observations', () => {
+    const item = fixtures.scenarios.find((s) => s.id === 'specialized-prototype')!;
+    const trial = {
+      sample: 'B',
+      reviewer: 'peer',
+      skill: item.expected_skill,
+      checks: item.checks.map(() => ({ pass: false, evidence: 'Skipped design analysis.' })),
+    };
+    expect(gradeTrial(item, trial)).toMatchObject({
+      routing_matches: true,
+      meets_rubric: false,
+      missed: item.checks,
+    });
+    expect(() => gradeTrial(item, { ...trial, checks: [] })).toThrow();
+    expect(() =>
+      gradeTrial(item, {
+        ...trial,
+        checks: item.checks.map(() => ({ pass: true, evidence: ' ' })),
+      }),
+    ).toThrow();
   });
 });
