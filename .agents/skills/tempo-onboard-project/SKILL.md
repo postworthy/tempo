@@ -11,8 +11,10 @@ This skill grants no permission to install tools, edit files or publish.
 
 ## Start with what is known
 
-- For an idea, identify who has the problem, what they do today, and what
-  success would look like on their first use. Avoid choosing a language,
+- For an idea, ask someone to walk through a recent occurrence. Learn
+  how they normally do the work and recover when it goes wrong. Separate
+  the observed problem from the proposed solution. Define a successful
+  first use in their terms. Avoid choosing a language,
   framework or development process for them.
 - For existing software, inspect relevant guidance, entry points, tests,
   build and automation definitions, recent changes and current local work.

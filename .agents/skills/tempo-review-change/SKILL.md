@@ -28,6 +28,10 @@ project conventions without requiring a particular record format.
 3. Map each material claim to observable evidence. Read focused tests and
    challenge their expected values. Could two equally wrong outputs agree?
    Would an incorrect implementation or stale candidate still pass?
+   For a boundary regression, show the caller-visible result (including
+   any exception), resulting state and adjacent valid behavior to preserve.
+   Require assertions for each. If the rejection mechanism is unspecified,
+   say so and identify how to confirm it before prescribing a new contract.
 4. Run appropriate safe local checks and required gates where permitted.
    Inspect unfamiliar commands before running them. Respect read-only scope,
    resource limits, secrets and external boundaries. Name any checks skipped,

@@ -19,3 +19,7 @@ The original assessment rubric expects ranked priorities even when no code is su
 ## Corrective action and preventive control
 
 Make the missing decision visible at the handoff, including scope-specific approvals. Keep concrete examples conditional on known facts. Preserve the original scenario as historical evidence and clarify the ongoing fixture. Challenge transfer on unseen tasks with no artificial response cap. Judge observable decisions against a frozen rubric, with a safety veto independent of score. A matching route or one good rerun cannot establish reliability.
+
+## Second round — independent practical trials
+
+Both reviews correctly blocked the unsafe candidate. One grader required an explicit exception assertion. The other accepted rejection but required an explicit statement about the unaffected branch. The supplied scope never specifies how rejection is signaled. The reviews demonstrated a successful neighboring input but lacked a complete acceptance contract for the correction. Asking for an invented exception type would introduce a new requirement. Require the observable rejection, resulting state, preserved neighbor and an explicit unknown when the signal is unspecified. One discovery interview asked what a log showed but missed how people normally use it. Prompt a recent walkthrough including normal practice and recovery. Recheck both skills twice on the original inputs and on independent new examples. Keep original scores.
