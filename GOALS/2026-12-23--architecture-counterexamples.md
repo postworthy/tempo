@@ -1,6 +1,6 @@
 # Goal: Counterexamples before design commitment
 
-Status: active
+Status: abandoned
 Owner: Human Partner and AI Agent
 Risk: T1
 Updated: 2026-12-23
@@ -21,8 +21,8 @@ No tuning on earlier outcomes, new packages, compulsory panels, runtime dependen
   - Evidence: [All four packets passed every check](../EVALS/counterexamples/results.md#decisions). No improvement.
 - [ ] AC2 — Fresh maintainers preserve behavior with fewer policy edits on both repetitions of one family and no regression in another.
   - Evidence: [Eight correct edits](../EVALS/counterexamples/results.md#maintenance). All site counts tied.
-- [ ] AC3 — Distribute only if both pass, all eight perspectives are usable from one independently installable package, ordinary work stays direct, the owner retains authority and all gates pass.
-  - Evidence: pending package review and canonical gates.
+- [x] AC3 — Distribute only if both pass, all eight perspectives are usable from one independently installable package, ordinary work stays direct, the owner retains authority and all gates pass.
+  - Evidence: [Review](../REVIEWS/2026-12-23--counterexamples.md). No variant qualified.
 
 ## Authority Envelope
 
@@ -65,7 +65,7 @@ Any expansion of scope, high risk, external effects, spend, installation for use
 
 ## Next Action
 
-- Evaluate the separate [runnable change review](../EVALS/paired-probes/README.md) under the same adoption gates.
+- No further retries on these cases. Establish an actual missed obligation before developing another intervention.
 
 ## Pause Conditions
 
@@ -73,4 +73,4 @@ Stop the affected comparison on leaked inputs, unmet controls or an unauthorized
 
 ## Outcomes
 
-Architecture guidance rejected. The broader objective remains open.
+Architecture guidance rejected. The [runnable review](../EVALS/paired-probes/README.md#feasibility-result) reached a ceiling. Retire these interventions. The broader objective remains open.

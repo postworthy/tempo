@@ -319,3 +319,7 @@ After receiving the evaluation limits and recommendation to hold, the owner expl
 ## 2026-12-23 - Retain the release after targeted challenge trials
 
 Keep the nine skills at 533bf78. The [comparisons](EVALS/perspectives/results.md) failed to demonstrate a safe replicated improvement. A separate trigger attracted disputes but has no demonstrated decision advantage. Selected reviewers tied fixed reviewers. Preserve the [eight perspectives](EVALS/perspectives/challenge.md) as optional contributor questions. No additional installation, approval or delegation step. Reconsider when fresh cases show fewer consequential mistakes across families and correct, cheaper subsequent policy changes under equal effort. No merge or push authority follows.
+
+## 2026-12-23 - Counterexamples and adoption limits
+
+Keep architecture and review unchanged. The new [architecture comparison](EVALS/counterexamples/results.md) tied on all decisions and policy sites. The [runnable review](EVALS/paired-probes/README.md#feasibility-result) reached its ceiling in both baseline runs. No claim about the unrun treatment. Before another variant, establish an observable release shortfall on unseen work. Use history to challenge predictions about which consumers must change. Keep previous cases for regression only.
