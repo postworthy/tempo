@@ -29,8 +29,9 @@ Make the next real change easier while preserving what users and callers rely on
   such as permissions, deadlines, billing, transaction boundaries and retries.
 - If matching policies have unclear ownership, consider one plausible change
   to a single policy. Which callers must follow and which must stay fixed? Keep
-  uncertain rules local. Share a proven common obligation or mechanism
-  without binding independent policy choices.
+  uncertain rules local. Prefer one owner for a shared promise. Extract
+  mechanics separately only if they hide meaningful complexity. Check
+  that a change to one rule leaves unrelated behavior and tests intact.
 - Check evaluation order before combining guards. A caller may deliberately
   skip a lookup, validation or side effect. Test that skipped work stays
   skipped for supported inputs, or retain the caller's original guard.

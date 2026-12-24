@@ -31,8 +31,9 @@ For clear, reversible work, plan the first usable change directly. If an
 unknown could reverse the decision, plan only to the next feedback point
 in detail. Choose the cheapest credible test, from a sketch with a user
 to an isolated technical experiment. Name the question, competing predictions,
-time limit and observable rule to proceed, change course or stop. An
-inconclusive result leaves the question open. Ruling out a design can
+time limit and observable rule to proceed, change course or stop. Label
+unconfirmed thresholds as proposals. Address unsafe outcomes separately
+from average performance. Inconclusive evidence leaves the question open. Ruling out a design can
 complete an investigation. Treat prototype code as disposable unless a
 production contract, owner and readiness checks justify keeping it.
 
