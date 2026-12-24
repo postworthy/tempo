@@ -28,9 +28,12 @@ Conversely, one function with different policy branches can contain many.
 - **Coverage:** Record the sample and exclusions. Keep generated, vendor,
   production, test and documentation counts separate. Inspect representative
   checks, including how they derive the expected result.
-- **Trade-off:** Compare keeping the design, making a local correction and
-  sharing a rule. Include dependency direction, migration effort and new
-  coordination costs. Give a reason a seemingly attractive option could fail.
+- **Trade-off:** Compare retaining, correcting locally and sharing. Who would
+  absorb new dependencies, migration, review or coordination work? A long
+  function might keep one invariant intact. Short helpers might expose an
+  order every caller must reconstruct. Check whether a named operation lets
+  readers predict effects without tracing its internals. Navigation counts
+  alone cannot demonstrate comprehension.
 - **Decision:** A high-impact mismatch with direct evidence deserves earlier
   attention than an attractive size reduction with uncertain benefits.
   Do not infer runtime performance from line counts or complexity alone.

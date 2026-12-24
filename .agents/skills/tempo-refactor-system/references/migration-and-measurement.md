@@ -17,6 +17,11 @@ original reservation and may expire before dispatch.
 4. Replay a hypothetical range change. If a maintainer still needs to edit
    both callers or pass a growing set of mode flags, reconsider the design.
 
+If the queue instead honors yesterday’s agreement after today’s limit
+changes, test a quantity with opposite outcomes. Keep limit selection with
+each owner even if the range comparison is shared. A new flag per caller
+can cost more to review than two direct checks.
+
 ## Stop conditions
 
 - When old and new readers coexist, verify compatibility in each required

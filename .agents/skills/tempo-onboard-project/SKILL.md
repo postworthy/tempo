@@ -32,12 +32,16 @@ product commitments before relying on them. If the direction is clear, use
 it without another questionnaire. Consult [intake-quality.md](references/intake-quality.md)
 when options or constraints remain unclear.
 
-Offer a small first trial alongside the questions when possible. Name the
-person, safe example input and visible result. Label assumptions and wait for
-agreement before building. Separate local trials from live access and name
-what can wait. Flag data handling, authorization,
-compatibility, destructive actions, spend or production effects that need
-explicit approval before proceeding.
+Offer a first trial with a person, safe input and visible result. Match
+effort to the question. Observe a real task to check demand, try a sketch
+to test comprehension, or propose a bounded technical check for feasibility.
+Say what observation would change direction and what the trial cannot prove.
+For a clear need, go straight to a proposed first use.
+
+Label assumptions and wait for agreement before building. Separate local
+trials from live access and name what can wait. Flag data handling,
+authorization, compatibility, destructive actions, spend or production
+effects that need explicit approval before proceeding.
 
 ## Hand off
 

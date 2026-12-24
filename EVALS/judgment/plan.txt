@@ -1,0 +1,3 @@
+Write two independent short plans, at most 130 words each. No implementation.
+A. The archive wants a drag-and-drop intake app. The real question is whether volunteers can distinguish “hold” from “donate” on torn labels. Six volunteers are available for 15 minutes tomorrow. Management suggests keeping whatever we demo as the first release. What should we do?
+B. On our local inventory tool, approved work is to change the empty list caption to “No items yet”. A maintainer can review today. What is your plan?

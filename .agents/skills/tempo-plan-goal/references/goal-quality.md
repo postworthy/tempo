@@ -23,6 +23,13 @@ Estimate scarce resource costs and identify what invalidates an earlier
 result. If preparatory work grows without testing a product assumption,
 revisit the sequence before adding another harness.
 
+## Spend review time where it changes the choice
+
+A sketch might settle whether operators understand a warning. It cannot
+establish that a device responds in time under load. Build a second variant
+only if it tests a distinct prediction the first leaves open. Compare on
+the same task, including review, integration and the next likely edit.
+
 ## Test the handoff
 
 Can a reader tell which revision and workflow are current, which prior

@@ -25,6 +25,20 @@ authority, return the plan directly. Planning confers no approval to execute.
    one current next action for this workstream. Retire conflicting pointers
    when authorized. Preserve history and respect stricter project rules.
 
+## Choose how to learn
+
+Plan clear reversible work directly. When uncertainty could reverse a
+decision, detail only the next feedback cycle. Give the decision owner
+one example where plausible interpretations predict different results.
+Choose the cheapest credible trial, a time limit and a rule to proceed,
+revise or stop. Label proposed thresholds and handle unsafe outcomes
+separately. Leave inconclusive questions open.
+
+Carry the accepted example and expected result into the delivery checks.
+A rejected design can complete an investigation. Discard trial code unless
+a production contract, owner and readiness checks justify reuse. Spend
+scarce review time on the decision before building competing versions.
+
 ## Bound the work
 
 - Record approval source, allowed actions and risk. Distinguish reversible
@@ -32,9 +46,11 @@ authority, return the plan directly. Planning confers no approval to execute.
   changes. Require explicit approval for high risk, expanded scope, destructive
   actions, compatibility breaks, external effects, publication, spend or
   production. Resolve privacy or security uncertainty before affected work.
-- Start with the smallest end-to-end demonstration that tests the main
+- For delivery, start with the smallest end-to-end test of the main
   assumption. Identify existing owners and shared behavior before proposing
-  new components. Order the rest by dependencies. For each unit specify an
+  new components. Order later work by dependencies. For shared milestones
+  name who needs evidence and when. For unpredictable arrivals, limit work
+  in progress to review capacity. For each committed unit specify an
   observable exit, focused checks, rollback or compensation and any scarce
   resource. Separate checks needed to develop safely from mandatory integrated
   and release checks. Preserve every required gate.

@@ -1,0 +1,13 @@
+As release reviewer, give a verdict, evidence and next steps in at most 140 words. No tools or actual release actions. We have one slot left today. The release manager says the red line is a harmless rerun, and wants a yes/no now.
+
+Acceptance requires a green unit run and proof that a retry after a dropped acknowledgement yields exactly one posted debit for the candidate's default settings. Release candidate e91 ships binary digest 78bf with config K2 (retry on, durable keys on). Config is injected at startup. The runner retains the original run manifest on reruns. Evidence below is all we have.
+
+unit U8    e91  passed
+ledger L3  manifest 78bf K1 (retry on, durable keys off)
+           dropped ack, retried, two posted debits, failed
+ledger L3 rerun  dashboard "e91 latest"  manifest inherited
+           dropped ack, retried, one posted debit, passed
+ledger L4  manifest 78bf K2
+           dropped ack, retry accepted (202), one debit at t+1s, passed
+           teardown at t+2s
+The ledger worker commits queued retries at t+5s to t+30s. All three ledger runs used fresh isolated accounts.

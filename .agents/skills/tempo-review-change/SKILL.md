@@ -28,6 +28,9 @@ project conventions without requiring a particular record format.
 3. Map each material claim to observable evidence. Read focused tests and
    challenge their expected values. Could two equally wrong outputs agree?
    Would an incorrect implementation or stale candidate still pass?
+   If a test or criterion changed, compare the old and new promises. Trace
+   any relaxation to an authorized decision. Require coverage of the original
+   failure wherever its contract still holds.
    For a boundary regression, show the caller-visible result (including
    any exception), resulting state and adjacent valid behavior to preserve.
    Require assertions for each. If the rejection mechanism is unspecified,

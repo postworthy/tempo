@@ -22,14 +22,16 @@ in scope. Match depth to the cost of reversing the decision.
 
 ## Compare designs
 
-Start with the smallest extension of existing behavior. Compare credible
-alternatives under the same constraints. Walk a likely future change through
-each design. Count independent decisions that must stay consistent, explain
-intentional differences and weigh new dependencies, failure modes and
-operational cost. Prefer a local change when extraction has no proven benefit.
+Compare the smallest local extension with its strongest credible rival under
+the same constraints. Walk a likely change through each. Count independent
+decisions that must stay consistent and name what must stay different. Which
+details can callers safely ignore? Who takes on new dependencies, review,
+failure handling and operating costs? Keep it local unless a boundary earns
+its cost. Propose a second implementation only if a cheaper comparison cannot
+resolve a consequential uncertainty.
 
-For competing owners, a prototype becoming shared infrastructure or a
-migration, use [boundary challenges](references/boundary-challenges.md).
+For competing owners, prototype reuse, migration or performance commitments,
+use [boundary challenges](references/boundary-challenges.md).
 
 ## Recommend a path
 

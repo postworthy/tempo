@@ -13,7 +13,9 @@ and their required timing. Designing a check grants no authority to run it.
 
 1. State the smallest useful user outcome and the consequence of being wrong.
    Name the inputs, starting state, real entry point and observable result,
-   including effects that must be absent.
+   including effects that must be absent. If the contract is unsettled,
+   explore a distinguishing example and confirm the intended behavior
+   before turning the current output into a regression test.
 2. Identify an incorrect implementation that could still pass. Choose an
    independent expectation and a negative control that should fail for the
    intended reason. For consequential operations check resulting state,
@@ -32,7 +34,7 @@ independent safe work moving while a scarce resource is occupied. If repeated
 test infrastructure work adds no decision-relevant evidence, reassess the
 smallest useful demonstration before expanding it.
 
-For costly runs, reuse decisions or misleading comparisons, consult
+For uncertain test boundaries, costly runs, reuse or misleading comparisons, see
 [evidence challenges](references/evidence-challenges.md).
 
 ## Deliver the strategy

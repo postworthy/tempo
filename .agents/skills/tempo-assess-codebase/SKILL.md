@@ -30,7 +30,8 @@ owner a decision they can act on, including where to leave the system alone.
 3. Walk through a plausible requirement change. Count independent decisions
    that would need coordinated edits. Include configuration, alternate
    entry points and recovery paths. Distinguish required adapters from copied
-   rules. Check which existing behavior a fresh maintainer could easily miss.
+   rules. What must a maintainer know about hidden order, state or failures
+   to edit one caller? Identify what the interface lets them safely ignore.
 4. Challenge the strongest finding with a counterexample. Look for intentional
    differences in authority, transaction timing, compatibility or failure
    handling. Check history for changes that did or did not propagate.

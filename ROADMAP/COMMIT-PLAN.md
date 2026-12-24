@@ -361,3 +361,15 @@ Independently evaluate frozen packages and implementation behavior.
 ### C031
 
 Review release gates and issue the owner decision.
+
+### C032
+
+Freeze contextual judgment criteria and the baseline release.
+
+### C033
+
+Refine standalone guidance and verify independent packaging.
+
+### C034
+
+Compare behavior and follow-up edits, then independently review the evidence.

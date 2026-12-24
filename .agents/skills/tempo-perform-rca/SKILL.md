@@ -8,6 +8,8 @@ description: Investigate a failed correction, recurring regression or contradict
 Stop corrective attempts on the affected path. Follow project instructions
 and preserve the failing evidence, unrelated work and any known good state.
 This investigation grants no new authority to modify, disclose or deploy.
+If harm continues, identify the authorized responder and urgent containment
+needs. Keep live mitigation separate from local diagnosis.
 
 ## Find the earliest divergence
 
@@ -35,6 +37,9 @@ Otherwise report the symptom, candidate, reproduction or limitation, evidence,
 cause and confidence, verification gap, targeted correction, recovery path
 and preventive control in the response. Update any affected handoff within
 scope. Distinguish service recovery from correction and demonstrated reliability.
+After a restore, reconcile acknowledged writes and external effects against
+the recovered state using authorized evidence. Report losses, duplicates and
+unknowns even when service is healthy. Never assume replay is safe.
 
 Resume implementation only with supported cause and existing authority.
 Verify that the regression catches the original failure and passes after

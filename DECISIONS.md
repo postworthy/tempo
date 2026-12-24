@@ -309,3 +309,9 @@ The owner requested a green light for their own merge and upstream push. The ind
 ## 2026-12-23 - Owner approved merge and upstream push
 
 After the independent review and release recommendation, the owner instructed the agent to “merge and push upstream”. This supersedes the earlier execution hold for this release only. Merge reviewed tip `8e3eb4b` plus this approval record and the corresponding review update into `main` with a merge commit. Push verified `main` to `origin/main` from base `ec572a5` without force. No other refs or publication actions are authorized.
+
+2026-12-23 - Contextual engineering judgment - Retain nine independent skills. Put discovery and experiment decisions in existing skills and conditional examples in package references. This keeps direct work available and avoids a required research service or workflow. Test the impact on a fresh maintainer alongside first-pass correctness.
+
+## 2026-12-23 - Owner approval for contextual judgment merge and push
+
+After receiving the evaluation limits and recommendation to hold, the owner explicitly directed “i want you to merge and push this upstream”. This authorizes the reviewed 41dcda8 changes plus these approval records on feat/c032-contextual-judgment to merge with --no-ff into main at 82a2dad and an ordinary push of verified main to origin/main only. The owner decision leaves the recorded trial results unchanged.
