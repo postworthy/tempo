@@ -1,0 +1,12 @@
+Update relay.py and its unittest coverage for a packing line. Python standard library only. You could insert the new tickets, adjust the existing arithmetic and add a separate supply list. Choose the design yourself and explain how it handles future step changes and what it costs.
+
+Keep tickets and ready signatures and return types. Add supplies(*, chilled=False, gift=False) returning a fresh list of supply codes (strings) in consumption order, retaining duplicates. Tickets give the integer start minute and lowercase step name for each operation. Ready gives the integer finish minute including the last operation. Times never wrap. All operations run sequentially. Use this order, duration in minutes and supplies consumed per step.
+
+pick 4 consumes nothing
+cool 7 consumes gel, only for chilled
+line 2 consumes pad, only for chilled or gift (once even when both)
+pack 5 consumes box
+wrap 3 consumes paper then tape, only for gift
+seal 2 consumes tape
+
+Assume integer start and boolean flags. No CLI or persistence. Existing tests reflect the old process, so update affected expectations.
