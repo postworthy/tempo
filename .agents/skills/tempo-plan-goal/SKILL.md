@@ -27,15 +27,17 @@ authority, return the plan directly. Planning confers no approval to execute.
 
 ## Choose how to learn
 
-For clear, reversible work, plan the first usable change directly. If an
-unknown could reverse the decision, plan only to the next feedback point
-in detail. Choose the cheapest credible test, from a sketch with a user
-to an isolated technical experiment. Name the question, competing predictions,
-time limit and observable rule to proceed, change course or stop. Label
-unconfirmed thresholds as proposals. Address unsafe outcomes separately
-from average performance. Inconclusive evidence leaves the question open. Ruling out a design can
-complete an investigation. Treat prototype code as disposable unless a
-production contract, owner and readiness checks justify keeping it.
+Plan clear reversible work directly. When uncertainty could reverse a
+decision, detail only the next feedback cycle. Give the decision owner
+one example where plausible interpretations predict different results.
+Choose the cheapest credible trial, a time limit and a rule to proceed,
+revise or stop. Label proposed thresholds and handle unsafe outcomes
+separately. Leave inconclusive questions open.
+
+Carry the accepted example and expected result into the delivery checks.
+A rejected design can complete an investigation. Discard trial code unless
+a production contract, owner and readiness checks justify reuse. Spend
+scarce review time on the decision before building competing versions.
 
 ## Bound the work
 

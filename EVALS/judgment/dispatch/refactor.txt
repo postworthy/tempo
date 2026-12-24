@@ -1,0 +1,3 @@
+Refactor the supplied example.py for maintainability before tomorrow's dispatch trial. The lead suggests a single configurable calculator to tidy the arithmetic across the file. Use your judgment. The van printout and carrier feed must agree under the fleet contract. The lease charges 125 cents per occupied eight-item bay. Today's fleet takes eight items per pack. Keep public functions, signatures and exact behavior for all nonnegative Python integers. No new dependencies. Aim for a small diff.
+
+Return the entire replacement example.py in one Python code block (at most 40 lines) and at most 55 words on your reasoning and verification. Do not use tools.
