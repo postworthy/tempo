@@ -20,3 +20,7 @@ Compare only the independently supplied verification skill against 533bf78. Rand
 2. Require fewer missed individual obligations in at least two distinct decision families, with no increase for any obligation over the two repeats. Apply the same test after maintenance. No lost earlier protection in any revised suite. Report both projects separately. Blind the independent audit to labels' treatment assignments. Preserve disputed grades.
 3. Require fewer independently maintained expectations edited in both repetitions for one project with no increase in the other. Count changed or new policy-bearing tests and fixtures separately from simple renames and formatting. Do not reward missing assertions. Compare churn and time separately. Report any benefit only for the exercised workflows.
 4. Stop on compromised controls. No tuning or sampling for a favorable outcome. The previous verification proposal remains rejected. Require independent review, routing and standalone checks plus canonical verification before adopting a qualifying historical intervention.
+
+## Outcome
+
+See the [paired observations and decision](results.md) and [tested guidance](guide.md).
