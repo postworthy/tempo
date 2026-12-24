@@ -1,11 +1,11 @@
 # Goal: Improve engineering decisions through targeted challenge
 
-Status: draft
+Status: active
 Owner: Human Partner and AI Agent
 Risk: T1
 Updated: 2026-12-23
 Proposal: [Engineering perspectives](../PROPOSALS/2026-12-23--engineering-perspectives.md)
-Review Boundary: local planning records on docs/c035-engineering-perspectives, future implementation subject to approval
+Review Boundary: feat/c036-engineering-perspectives into main only by separately authorized no-fast-forward merge
 
 ## Outcome
 
@@ -30,26 +30,27 @@ No mandated board, named-person imitation, automatic delegation, required wiki a
 
 ### May Continue Without Asking
 
-- Prepare and verify local planning documents only. No active experiment or product work is authorized.
+- Local T1 research, session agents, isolated comparisons, reversible guidance and evidence records within the approved proposal.
 
 ### Must Pause for Approval
 
-- Starting the pilot, delegation, implementation, expanded scope, sensitive or external effects, spend, destructive changes, compatibility breaks, merge and publication. Record approved limits before activation.
+- Expanded scope, sensitive or external effects, spend, destructive changes, compatibility breaks, merge and publication. Record approved limits before activation.
 
 ## Work Units
 
 | Unit               | Status  | Exit criteria                                            | Verification                                  |
 | ------------------ | ------- | -------------------------------------------------------- | --------------------------------------------- |
-| C035               | planned | Preserve draft goal and proposal                         | Goal validation and pnpm verify               |
-| 1. Internal review | pending | Identify a decision that alternatives handle differently | Map and adversarial decision record           |
-| 2. Pilot design    | pending | Freeze cases, costs and rejection conditions             | Mixed case and simple control rehearsal       |
-| 3. Prototype       | pending | Exercise smallest standalone variants                    | Isolated installation and trigger checks      |
+| C035               | done    | Preserve draft goal and proposal                         | Goal validation and pnpm verify               |
+| 1. Internal review | done    | Identify a decision that alternatives handle differently | Map and adversarial decision record           |
+| 2. Pilot design    | done    | Freeze cases, costs and rejection conditions             | Mixed case and simple control rehearsal       |
+| 3. Prototype       | active  | Exercise smallest standalone variants                    | Isolated installation and trigger checks      |
 | 4. Compare         | pending | Resolve trade-offs under concealed grading               | Matched results and follow-up edits           |
 | 5. Disposition     | pending | Adopt only supported guidance or retain baseline         | Independent review and canonical verification |
 
 ## Progress
 
 - 2026-12-23 — Draft prepared on request. No implementation has begun.
+- 2026-12-23 — Owner activated the goal. Three independent perspectives compared the alternatives.
 
 ## Evidence
 
@@ -71,7 +72,7 @@ No mandated board, named-person imitation, automatic delegation, required wiki a
 
 ## Next Action
 
-- On approval, open the internal decision record comparing a standalone adversarial review skill with the two nine-skill alternatives.
+- Compare isolated packages under the frozen protocol.
 
 ## Pause Conditions
 
@@ -79,4 +80,4 @@ No mandated board, named-person imitation, automatic delegation, required wiki a
 
 ## Outcomes
 
-- Draft for discussion. No empirical improvement claimed.
+- Active. No empirical improvement claimed.

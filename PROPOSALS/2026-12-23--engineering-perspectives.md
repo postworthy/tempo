@@ -1,6 +1,6 @@
 # Select engineering perspectives by decision risk
 
-**Draft · T1 (medium) · 2026-12-23.** The owner requested a goal and plan. Only local planning records are authorized today. [Living goal](../GOALS/2026-12-23--engineering-perspectives.md) tracks the proposed work.
+Approved local T1 (medium) work, 2026-12-23. The owner activated the proposed goal after the team, implementation scope and acceptance criteria were presented. [Living goal](../GOALS/2026-12-23--engineering-perspectives.md) tracks execution.
 
 ## Objective
 
@@ -70,4 +70,4 @@ Role-playing can hide common assumptions. Require independent evidence or label 
 
 ## Approval boundary
 
-The proposed first authorization is the internal decision exercise and pilot design only. Before running comparative trials, record the approved resources, delegation, ceiling and scope. A wider catalog, compatibility change, publication or paid execution needs its own authorization.
+The owner activated local research, delegated adversarial evaluation and reversible in-scope skill work. Use disposable fixtures, session agents and existing tools within the [protocol](../EVALS/perspectives/README.md). A wider catalog, compatibility change, publication or paid execution needs its own authorization.
