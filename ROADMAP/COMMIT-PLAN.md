@@ -409,3 +409,15 @@ Separate runnable change review from architecture advice. Freeze paired probes, 
 ### C043
 
 Record evidence, costs and limitations, verify selected packages and update the handoff.
+
+### C044
+
+Use historical verification omissions to freeze a comparison of acceptance decisions made by executable tests.
+
+### C045
+
+Run independent defect and maintenance checks. Inspect disputed decisions and cost.
+
+### C046
+
+Review the adoption criteria, verify the distribution and record the outcome.

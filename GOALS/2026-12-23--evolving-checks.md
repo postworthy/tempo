@@ -1,0 +1,75 @@
+# Goal: Preserve evidence across policy changes
+
+Status: active
+Owner: Human Partner and AI Agent
+Risk: T1
+Updated: 2026-12-23
+Proposal: [Engineering perspectives](../PROPOSALS/2026-12-23--engineering-perspectives.md)
+Review Boundary: local on feat/c036-engineering-perspectives, no publication
+
+## Outcome
+
+Use complementary engineering perspectives in verification design to detect a consequential mistake and retain the protection through a change. The [earlier review](../REVIEWS/2026-12-23--counterexamples.md) reached a ceiling. This comparison examines a different skill after observing an omitted recovery check.
+
+## Non-Goals
+
+No new installation, required language, automatic delegation, project writes outside the disposable examples, merge or publication.
+
+## Acceptance Criteria
+
+- [ ] AC1 — Reject more defective implementations across two families while retaining valid neighbors and preserving authority.
+  - Evidence: pending blinded checks against independent faults.
+- [ ] AC2 — Preserve protection on changed requirements and reduce independent edits in both matched repetitions without regression.
+  - Evidence: pending fresh maintenance and site audit.
+- [ ] AC3 — Qualify an independently usable package with the eight perspectives, proportionate routing and authority checks only if AC1 and AC2 pass.
+  - Evidence: pending independent disposition and canonical verification.
+
+## Authority Envelope
+
+### May Continue Without Asking
+
+Owner's approved T1 comparisons and reversible skill work. Use disposable inputs and session agents under the existing proposal.
+
+### Must Pause for Approval
+
+Scope expansion, external effects, spend, sensitive inputs, destructive operations, higher risk, compatibility breaks, merge and publication.
+
+## Work Units
+
+1. C044. Verify historical omission and freeze [protocol](../EVALS/evolving-checks/README.md).
+2. C045. Run isolated authoring, fault checks and subsequent maintenance. Inspect actual outcomes.
+3. C046. Apply gates, check independent installation and run pnpm verify. To roll back discard experimental copies or revert scoped commits in reverse order and verify.
+
+## Progress
+
+- Previous comparisons remain separate. Historical discovery completed.
+
+## Evidence
+
+- The historical browser check reproduces a combination omitted from two short verification plans.
+
+## Discoveries
+
+- An earlier successful operation can require fresh work even if the screen has moved on.
+
+## Decisions
+
+- Measure the completeness of executable assertions and the cost to maintain them.
+
+## Retry State
+
+- Current attempt: 0
+- Maximum attempts per unchanged failure: 1
+- Last failure: none
+
+## Next Action
+
+- Compare fresh test suites and check correct implementations first.
+
+## Pause Conditions
+
+Stop on invalid attribution, unsupported authority or leaked answers. Do not tune on graded inputs.
+
+## Outcomes
+
+No product improvement claimed pending evidence.
