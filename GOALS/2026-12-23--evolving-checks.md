@@ -43,6 +43,7 @@ Scope expansion, external effects, spend, sensitive inputs, destructive operatio
 ## Progress
 
 - Previous comparisons remain separate. Historical discovery completed.
+- C045. The [first complete comparison](../EVALS/evolving-checks/results.md) reduced edits but lost defect coverage. Keep that variant out of the packages.
 
 ## Evidence
 
@@ -64,7 +65,7 @@ Scope expansion, external effects, spend, sensitive inputs, destructive operatio
 
 ## Next Action
 
-- Compare fresh test suites and check correct implementations first.
+- Evaluate bounded combinations on new independent tasks under the frozen criteria.
 
 ## Pause Conditions
 

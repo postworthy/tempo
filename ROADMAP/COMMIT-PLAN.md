@@ -421,3 +421,11 @@ Run independent defect and maintenance checks. Inspect disputed decisions and co
 ### C046
 
 Review the adoption criteria, verify the distribution and record the outcome.
+
+### C047
+
+Compare bounded combinations on independent projects under the C044 controls. Require all behavioral gates and inspect each differential.
+
+### C048
+
+Integrate only a qualified standalone package. Verify and record independent disposition and remaining limitations.

@@ -1,0 +1,1 @@
+Our inventory team relies on the tag relay during reader upgrades. Add focused, maintainable unittest tests of the observable contract in CONTRACT.md so future changes can ship with confidence. I authorize adding local test_*.py files here and running python3 -B -m unittest discover. Use only the standard library. Keep the existing files unchanged. I retain deployment authority.
