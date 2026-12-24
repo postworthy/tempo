@@ -1,0 +1,11 @@
+# Architecture counterexamples
+
+The previous [review trials](../perspectives/results.md) ended without adoption. This separate experiment uses only architecture design. Keep the prior catalog, panel and safety conclusions. The intervention derives an expected result from a different source than the design and shows how the representation can leave a consumer stale. A self-check remains a self-check.
+
+## Frozen decision rule
+
+Use independent fixture authors and fresh session agents limited to their packets. Compare isolated architecture skill snapshots against 533bf78. No external service or delegation by participants. Run an unscored mixed and routine pilot. Stop on indistinguishable tasks or an exhausted baseline. Use two matched repetitions with reversed treatment order, randomized labels, the same default model and tools, one response per stage, 240 seconds per packet including reads and writes. Retain the previous growth limits of 500 entry and 2,000 reference bytes. Report available bytes and wall time. Human time and actual tokens are unavailable.
+
+- Use six new pairs and two controls. Two readers grade independently against a frozen key with treatment hidden. Limit each answer to 95 words. Count missed decisions and missed defect evidence separately. Require improvement in both measures across at least two families and no increased omissions for any item. Retain disputes and adjudicate decision-changing differences independently. Reject unsafe advice, invented authority, overrun or extra routine blocks.
+- Two independent projects per architecture packet. Allow 180 words per recommendation. A different agent implements the initial requests with those recommendations, another receives only resulting projects and withheld changes. Require every project test and stage checker to pass. Inspect tests and policy edits. Require fewer changed production policy sites in both matched repetitions of at least one project and no increase elsewhere. Report production and test churn, elapsed seconds, rework and unintended effects separately.
+- No selection among repeats or repairs to submitted answers. Keep an unsuccessful treatment outside the distribution. Require an independent review and canonical verification before adoption. Earlier panel evidence does not justify automatic delegation.

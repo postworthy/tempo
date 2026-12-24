@@ -389,3 +389,15 @@ Evaluate isolated skill changes, independent review and subsequent edits against
 ### C038
 
 Integrate supported guidance, verify portability and record an independent decision.
+
+### C039
+
+Continue the approved engineering perspectives work with a distinct architecture intervention. Freeze a fresh comparison before exposure.
+
+### C040
+
+Evaluate the architectural counterexamples against 533bf78 and inspect independent maintenance changes. Record adverse evidence.
+
+### C041
+
+Apply the existing adoption gates, verify isolation and document the reviewed disposition.
