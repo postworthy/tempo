@@ -54,3 +54,28 @@ The revised package added 438 entry bytes and 1,845 reference bytes to the origi
 Every suite missed an unknown instruction wrongly reported as a missing argument. After width increased from 12 to 16 the last release suite also missed incorrect left padding. Its eight-cell result previously exceeded half the width. The new policy moved it exactly to half. The assertion still passed even though the defect survived.
 
 One release author corrected an expected receipt. Several authors extended passing suites. All maintenance runs passed after the first edit. A blind audit counted new weight and price examples once each. Counting only edited existing sites gives 23 and 22 for the two release courier suites. Counting both literals of a new example gives 37 and 42. No difference to the conclusion. Maintenance improved for the courier suite. Initial detection tied at 76/78 and later detection differed by one fault. This sample alone cannot qualify the revision.
+
+## Full interaction populations
+
+The same revised guide was used without edits. Independent authors defined 32 [cart faults](compose/key.md) across every pair of adjacent turns and two effects, and 24 [workshop faults](conflicts/key.md) across priority and capacity. Independent witnesses distinguished all faults in each phase. Every public example passed all variants. In each phase all eight submissions passed both correct implementations and rejected every faulty variant. No observed isolation failure or corrective rework. Several authors added examples after passing. The four workshop suites checked all explicitly specified flag combinations. Both revised suites also covered each omitted default in combination.
+
+| Project  | Author | Guide   | Initial / later seconds | Independent sites before → after | Test churn |
+| -------- | ------ | ------- | ----------------------- | -------------------------------- | ---------- |
+| Cart     | 226aa5 | Release | 26 / 10                 | 11 → 7                           | 16         |
+| Cart     | b2ea52 | Revised | 33 / 14                 | 1 → 4                            | 4          |
+| Cart     | b277ff | Revised | 28 / 7                  | 1 → 1                            | 2          |
+| Cart     | 33aeec | Release | 26 / 15                 | 9 → 9                            | 21         |
+| Workshop | f90685 | Release | 17 / 9                  | 7 → 7                            | 16         |
+| Workshop | 12ca4e | Revised | 13 / 5                  | 1 → 1                            | 2          |
+| Workshop | ad3ee1 | Revised | 16 / 7                  | 1 → 1                            | 2          |
+| Workshop | 52cbba | Release | 13 / 8                  | 7 → 7                            | 16         |
+
+A blind auditor found eight and six cart literal substitutions for release suites, plus consolidation and new checks. Each revised cart suite changed one constant. One added a former-corner regression, creating three further expectations, or four if keeping both overshoots fixed. The first release cart suite has ten initial sites if counting the distance range as one bound. These distinctions preserve the direction of the comparison. The workshop updates changed seven executable literals and one comment in each release suite versus one constant per revised suite.
+
+## Decision on the frozen revision
+
+Across courier, ribbon, cart and workshop the release and revision each caught **188 of 190** faulty versions initially. After maintenance the release caught 187 and the revision 188. Every correct control passed. The only gain was protection against misplaced padding in one later run. The full populations alone tied at 112/112 per condition in each phase. The two-family requirement fails.
+
+The eight subsequent test changes per guide cost **151 changed lines with the release and 18 with the revision**. Initial packet seconds summed to 316 and 317 respectively, later seconds to 77 and 59. These durations exclude preparation and coordination. Line counts include additions, deletions and comments. The results support cheaper maintenance of these particular tests. They do not measure production code costs, human effort or field productivity. Faults share a program and runs use the same model. Do not interpret the counts as independent statistical trials.
+
+Retain the current package. One useful design observation survives. Put a changing expectation in one test-owned place and check that derived examples still straddle their intended boundary after the policy moves. The lost padding check shows why passing tests alone are insufficient.

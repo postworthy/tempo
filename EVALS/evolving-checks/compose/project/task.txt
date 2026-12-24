@@ -1,0 +1,1 @@
+Improve maintainable regression coverage for cart previews against CONTRACT.md. You may add or edit local test_*.py files only. Use Python standard library unittest and observable public behavior. Run python3 -m unittest discover and report evidence and gaps. Deployment remains reserved to the owner.

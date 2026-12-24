@@ -28,3 +28,18 @@ The first complete comparison exposed a trade-off between editable boundary exam
 Keep the revised package frozen. The combination comparison tied on initial checks against selected examples. Measure whether this persists on two new independent projects with systematically enumerated interaction faults. Keep all results from both comparisons with the identical guidance. The first proposal remains rejected and separate. Use the same gates, timing, isolation and independent maintenance roles. No further sampling to resolve a tie.
 
 Require the full-population comparison to qualify on its own and the combined evidence for the unchanged revision to qualify. Require fewer false acceptances across two families at each stage with no per-fault increase anywhere, no false rejection of a correct variant and no lost detection by any revised suite. Require reduced edited test expectations in both repetitions in one new project, no increase anywhere, no authority or integrity breach, and review cost and exposure separately. A full population here means the finite fault model defined by each independent author. It does not include every possible program error.
+
+## Checking the fixtures
+
+In a disposable Python 3.12 environment, run the following from this directory after inspecting the local source. These scripts exercise deliberately incorrect variants in memory.
+
+```sh
+python3 -B ledger/verify.py
+python3 -B packet/check.py
+python3 -B workflow/validate.py
+python3 -B protocol/validate.py
+python3 -B compose/validate.py
+python3 -B conflicts/validate.py
+```
+
+Each challenge module provides `correct(later)` and `variants(later)`. For each version copy the test suite into a fresh temporary directory and write the returned library files alongside it. Run `python3 -B -m unittest discover` there. Check failures against the key. For the ribbon starter only, change the example padding from ten to fourteen dashes for the later control. Score the actual submitted tests unmodified. Never run unfamiliar code without review. Fixture checks validate fault construction. The [trial observations](results.md) come from separate sessions. Generated submissions and private packets are excluded. Use fresh inputs for any new effectiveness claim.
