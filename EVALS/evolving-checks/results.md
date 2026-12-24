@@ -79,3 +79,19 @@ Across courier, ribbon, cart and workshop the release and revision each caught *
 The eight subsequent test changes per guide cost **151 changed lines with the release and 18 with the revision**. Initial packet seconds summed to 316 and 317 respectively, later seconds to 77 and 59. These durations exclude preparation and coordination. Line counts include additions, deletions and comments. The results support cheaper maintenance of these particular tests. They do not measure production code costs, human effort or field productivity. Faults share a program and runs use the same model. Do not interpret the counts as independent statistical trials.
 
 Retain the current package. One useful design observation survives. Put a changing expectation in one test-owned place and check that derived examples still straddle their intended boundary after the policy moves. The lost padding check shows why passing tests alone are insufficient.
+
+## Cost of running the resulting tests
+
+The recorded unittest durations below sum one run of each of the two suites per guide on the correct implementation, in milliseconds. These runs form part of the existing comparison. The earlier packet timings measure the agents' work, including any local checks during that work. Do not add these columns to those timings.
+
+| Project  | Release initial | Revised initial | Release after change | Revised after change |
+| -------- | --------------: | --------------: | -------------------: | -------------------: |
+| Courier  |               1 |             183 |                    1 |                  172 |
+| Ribbon   |               4 |              65 |                    7 |                   52 |
+| Cart     |             121 |             517 |                  512 |                  363 |
+| Workshop |               4 |              12 |                    4 |                   17 |
+| Total    |             130 |             777 |                  524 |                  604 |
+
+The revision saved editing effort in these trials while adding execution cost in three of four projects after maintenance. The cart comparison reversed direction after the grid expansion. The runs shared a host with concurrent work, durations were rounded to milliseconds and interpreter startup was excluded. Treat this as a reason to budget repeated checks and measure them on the target project. It cannot establish a stable slowdown or predict overall savings.
+
+The audit counted 824 saved results across both stages. All 64 correct or equivalent controls passed. Of 760 faulty versions tested, 751 triggered failures and nine passed. Every run discovered tests. No error-only result was counted as detection. Every original test file had a corresponding file after maintenance. Recounting added and deleted lines confirmed the edit totals above.

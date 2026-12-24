@@ -34,3 +34,7 @@ Keep main unchanged. To remove this work revert the record and listed commits in
 ## Follow-Ups
 
 Await an owner decision before executing any historical project source or tests. No intervention-specific sampling remains.
+
+## C051 evidence audit
+
+Reconciled all 824 saved run outcomes through e9d7354 with the trial tables, test-file inventories and diffs. Added [unittest timings](../EVALS/evolving-checks/results.md#cost-of-running-the-resulting-tests) to expose the recurring cost of broader checks. The initial and later decisions are unchanged. No new samples or historical source execution. This records-only addition can be reverted independently.
