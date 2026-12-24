@@ -35,3 +35,22 @@ The proposal added 424 entry bytes and 1,832 reference bytes. It asked for one t
 All 16 suites passed the correct and equivalent versions. The four release runs missed four of 78 faults per phase. The four proposal runs missed six. The proposal caught a late failure overwriting a ready panel and a lost event while another selection showed failure. Both proposal relay suites missed adjacent escapes and a combined transfer involving two different special characters. Every relay suite missed frame versus escape precedence. Retain the veto. New tests for the right boundaries can still miss interactions.
 
 A blind auditor counted changed test policy sites including displaced fixture fields. Alternative counts for 6a6d5e range from 35 to 42 without affecting the direction. No visible weakening. Each later suite caught exactly the same faults as its predecessor. Test churn counts added plus deleted lines. One initial release suite corrected an expected byte count. Several authors added cases after a passing run. No corrective maintenance retries or activation. Site savings do not offset missed behavior.
+
+## Bounded combinations
+
+The revised package added 438 entry bytes and 1,845 reference bytes to the original 5,625 bytes of Markdown. All participants reported following their packet limits. The [courier](workflow/key.md) has 20 faults, the [ribbon machine](protocol/key.md) 19. Each reference and equivalent implementation passed in both phases for every suite. Public smoke tests alone caught no fault. For the second ribbon smoke control only, update the literal ten padding cells to fourteen to match the supplied new contract.
+
+| Project | Author | Guide   | Initial / later seconds | Faults missed before → after | Edited expectations | Test churn |
+| ------- | ------ | ------- | ----------------------- | ---------------------------- | ------------------- | ---------- |
+| Courier | 8e1d01 | Revised | 61 / 6                  | 0 → 0                        | 2                   | 2          |
+| Courier | 9e68f0 | Release | 55 / 14                 | 0 → 0                        | 30                  | 40         |
+| Courier | da0ade | Release | 70 / 11                 | 0 → 0                        | 32                  | 38         |
+| Courier | 6ccc3a | Revised | 74 / 6                  | 0 → 0                        | 2                   | 2          |
+| Ribbon  | 7fc1cf | Release | 52 / 4                  | 1 → 1                        | 1                   | 2          |
+| Ribbon  | 0f6a09 | Revised | 41 / 7                  | 1 → 1                        | 1                   | 2          |
+| Ribbon  | f982b3 | Revised | 51 / 7                  | 1 → 1                        | 1                   | 2          |
+| Ribbon  | ff6747 | Release | 57 / 6                  | 1 → 2                        | 1                   | 2          |
+
+Every suite missed an unknown instruction wrongly reported as a missing argument. After width increased from 12 to 16 the last release suite also missed incorrect left padding. Its eight-cell result previously exceeded half the width. The new policy moved it exactly to half. The assertion still passed even though the defect survived.
+
+One release author corrected an expected receipt. Several authors extended passing suites. All maintenance runs passed after the first edit. A blind audit counted new weight and price examples once each. Counting only edited existing sites gives 23 and 22 for the two release courier suites. Counting both literals of a new example gives 37 and 42. No difference to the conclusion. Maintenance improved for the courier suite. Initial detection tied at 76/78 and later detection differed by one fault. This sample alone cannot qualify the revision.

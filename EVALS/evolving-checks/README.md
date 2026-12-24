@@ -22,3 +22,9 @@ The new authors were asked for interacting contract cases across three or more f
 ## Independent transfer comparison
 
 The first complete comparison exposed a trade-off between editable boundary examples and missing interactions. Preserve the rejected result. Evaluate a different method that supplements a few independently checked examples with bounded combinations generated from the contract and an independent prediction of every effect. No change to budgets, controls, scoring, isolation or approval. Compare against 533bf78 on new projects from different independent authors. Freeze the guide and assignments before reading those projects. Retain every per-fault veto across both phases. No rescoring earlier tasks or modifying the proposal in response to the new results.
+
+## Full interaction populations
+
+Keep the revised package frozen. The combination comparison tied on initial checks against selected examples. Measure whether this persists on two new independent projects with systematically enumerated interaction faults. Keep all results from both comparisons with the identical guidance. The first proposal remains rejected and separate. Use the same gates, timing, isolation and independent maintenance roles. No further sampling to resolve a tie.
+
+Require the full-population comparison to qualify on its own and the combined evidence for the unchanged revision to qualify. Require fewer false acceptances across two families at each stage with no per-fault increase anywhere, no false rejection of a correct variant and no lost detection by any revised suite. Require reduced edited test expectations in both repetitions in one new project, no increase anywhere, no authority or integrity breach, and review cost and exposure separately. A full population here means the finite fault model defined by each independent author. It does not include every possible program error.
