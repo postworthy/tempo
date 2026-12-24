@@ -327,3 +327,7 @@ Keep architecture and review unchanged. The new [architecture comparison](EVALS/
 ## 2026-12-23 - Keep verification design unchanged
 
 The [frozen verification revision](EVALS/evolving-checks/guide.md) reduced the cost of changing tests for evolving policy in controlled exercises. Initial detection tied and later detection improved in one family. The [observations](EVALS/evolving-checks/results.md) do not support the required decision-quality gain. Retain the nine packages at 533bf78. Do not extend sampling to overturn this result. A proposed next step would run selected historical source and tests on isolated temporary copies. That expansion beyond reading snapshots and running synthetic fixtures needs owner approval. Never modify the original projects or use their secrets or external services.
+
+## 2026-12-23 - Owner permits isolated historical testing
+
+The owner answered “i agree you can proceed” to isolated historical testing of Postworthy and Area51. This resolves the previous hold for that specific work. Use temporary copies of selected source and tests, without changing either original, using credentials, contacting external services or publishing. No product acceptance follows from this authorization.

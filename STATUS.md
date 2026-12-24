@@ -10,4 +10,4 @@ The [verification revision](EVALS/evolving-checks/results.md#decision-on-the-fro
 
 ## Next decision
 
-The synthetic comparisons have ended. Owner approval is pending for local execution of selected historical project code and tests in temporary copies only. Keep originals read-only. Do not install, merge or publish.
+The synthetic comparisons have ended. The owner approved the [isolated historical replay](EVALS/history/README.md) for Postworthy and Area51. Keep originals read-only. Do not install, merge or publish.

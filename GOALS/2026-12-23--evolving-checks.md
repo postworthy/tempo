@@ -28,7 +28,7 @@ No new installation, required language, automatic delegation, project writes out
 
 ### May Continue Without Asking
 
-Owner's approved T1 comparisons and reversible skill work. Use disposable inputs and session agents under the existing proposal.
+Owner's approved T1 comparisons and reversible skill work. Use disposable inputs and session agents under the existing proposal. The owner approved isolated historical execution on 2026-12-23. Keep original repositories read-only and exclude external effects and credentials.
 
 ### Must Pause for Approval
 
@@ -41,6 +41,8 @@ Scope expansion, external effects, spend, sensitive inputs, destructive operatio
 3. C046. Apply gates, check independent installation and run pnpm verify. To roll back discard experimental copies or revert scoped commits in reverse order and verify.
 
 4. C047–C050. Compare a fixed revision across selected and fully enumerated interaction faults. Verify its disposition.
+
+5. C052–C054. Establish historical controls, compare fresh suites and maintenance, then apply the unchanged gates.
 
 ## Progress
 
@@ -69,7 +71,7 @@ Scope expansion, external effects, spend, sensitive inputs, destructive operatio
 
 ## Next Action
 
-- Await the owner’s scope decision on isolated historical source execution. No additional synthetic comparisons on this intervention.
+- Run the [historical comparison](../EVALS/history/README.md) on isolated excerpts. The earlier synthetic program is closed.
 
 ## Pause Conditions
 

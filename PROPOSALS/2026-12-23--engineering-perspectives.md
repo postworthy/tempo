@@ -71,3 +71,9 @@ Role-playing can hide common assumptions. Require independent evidence or label 
 ## Approval boundary
 
 The owner activated local research, delegated adversarial evaluation and reversible in-scope skill work. Use disposable fixtures, session agents and existing tools within the [protocol](../EVALS/perspectives/README.md). A wider catalog, compatibility change, publication or paid execution needs its own authorization.
+
+## Historical execution extension
+
+On 2026-12-23 the owner approved the proposed isolated replay of selected historical Postworthy and Area51 code and tests. T1, medium. No other source trees, worktree edits, credentials, network services, deployments, global installs, release, or publication. Use selected committed excerpts, inspected local adapters, disposable directories and existing tools. Do not run application startup or unrelated builds. Keep source, local test submissions and raw logs out of Tempo. Check the two original Git states before and after. The original product criteria and scope for reversible skill work stand.
+
+The [replay protocol](../EVALS/history/README.md) covers C052–C054. Compare release guidance and a new intervention against observations that changed in real histories. Exercise a subsequent change per project and separate actual history from simulated policy shifts. Reject a result explained by a broken adapter, unsupported claims, or a changed evaluation threshold. Revert the scoped local commits in reverse order and verify again for rollback. No migration.
