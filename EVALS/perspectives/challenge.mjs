@@ -43,10 +43,11 @@ function select(args) {
       process.exitCode = 1;
       return [];
     }
-    const [title, codes] = decisions.get(id);
+    const [title, codes, , finding] = decisions.get(id);
     const [owner, route] = routes.get(id) ?? [];
-    if (!owner || !route || !codes) throw new Error(`Incomplete decision ${id}`);
+    if (!owner || !route || !codes || !finding) throw new Error(`Incomplete decision ${id}`);
     lines.push(`${id} ${title} [${codes}]`, `  Route ${route}`, `  Owner ${owner}`);
+    lines.push(`  Release assessment (533bf78) ${finding}`);
     for (const code of codes) lenses.add(code);
   }
   for (const code of lenses) {

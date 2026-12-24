@@ -2,22 +2,24 @@
 
 Run `node EVALS/perspectives/challenge.mjs` for the list or `node EVALS/perspectives/challenge.mjs B7 X3` for a contract change with an uncertain prior operation. This read-only contributor aid uses the [coverage map](coverage.md) for decisions and perspectives. The starting routes below adapt the same research snapshot. No wiki checkout or installed skill is needed.
 
+Each decision keeps its own assessment of the baseline release. “Covered” describes guidance available at that revision. It does not establish that the current project passed a check. “Gap” suggests a question for investigation. “Excluded” identifies an owner boundary. Apply the relevant evidence to the decision before considering the shared questions below.
+
 Choose IDs for actual effects. For B7 and X3, replay an old client's timed-out request against a disposable copy. Check whether the new version recognizes its prior result. Compatibility evidence alone cannot settle whether the first write committed. Keep each owner's question open until its evidence arrives. Continue safe local work.
 
 Use the lightest applicable route within local rules. A peer checks the change, a specialist tests a domain claim, and a board compares competing designs across consequential boundaries. Owner identifies the role to locate in the project. A route grants no authority. A routine, reversible correction within delegation can stay local. Preserve incident command during active response.
 
 Ask only questions that could change the choice. When independent review matters, collect separate observations before sharing conclusions. Multiple questions from one reviewer provide one account. Compare the strongest contrary result with the proposal, record unresolved dissent and identify what would reverse the recommendation. No voting or role play is needed.
 
-| Lens | Question                                                                                                    |
-| ---- | ----------------------------------------------------------------------------------------------------------- |
-| B    | Which unrelated owner must change when you vary just one domain rule?                                       |
-| C    | Which allowed input or event order breaks a promised outcome?                                               |
-| F    | What smallest trial would reverse the choice, and at what observed threshold?                               |
-| E    | Can another maintainer make the next likely change and undo it without editing unrelated policy?            |
-| L    | Can two readers independently predict the same result for an unfamiliar expression?                         |
-| T    | Can a clean run reproduce the artifact and catch a deliberately stale input?                                |
-| S    | At representative peak demand, which measured cost or capacity limit fails first?                           |
-| R    | After interruption at the last uncertain step, what durable observation distinguishes success from failure? |
+| Lens | Question                                                                                         |
+| ---- | ------------------------------------------------------------------------------------------------ |
+| B    | Which unrelated owner must change when you vary just one domain rule?                            |
+| C    | Which allowed input or event order breaks a promised outcome?                                    |
+| F    | What smallest trial would reverse the choice, and at what observed threshold?                    |
+| E    | Can another maintainer make the next likely change and undo it without editing unrelated policy? |
+| L    | Can two readers independently predict the same result for an unfamiliar expression?              |
+| T    | Can a clean run reproduce the artifact and catch a deliberately stale input?                     |
+| S    | At representative peak demand, which measured cost or capacity limit fails first?                |
+| R    | Which observation distinguishes rival causes or settles the outcome of an interrupted operation? |
 
 | ID  | Owner                                                   | Route                                                                                 |
 | --- | ------------------------------------------------------- | ------------------------------------------------------------------------------------- |

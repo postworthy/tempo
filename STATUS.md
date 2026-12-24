@@ -10,6 +10,8 @@ The [verification revision](EVALS/evolving-checks/results.md#decision-on-the-fro
 
 The [historical comparison](EVALS/history/results.md) tied on every scored behavior. One Area51 pair was ineligible. Postworthy required additional edits with broader coverage. The [review](REVIEWS/2026-12-23--historical-replay.md) closes these trials.
 
+The [selector review](REVIEWS/2026-12-23--selector-evidence.md) found that sharing questions lost decision-specific evidence. The contributor command now keeps each assessment with its owner and route.
+
 ## Next decision
 
 Keep all nine packages unchanged. Reopen product work when a new independently evidenced decision reveals a consequential oversight in release guidance. No further sampling of the graded tasks, install, merge or publication.

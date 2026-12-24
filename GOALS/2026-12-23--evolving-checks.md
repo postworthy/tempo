@@ -82,3 +82,7 @@ Stop on invalid attribution, unsupported authority or leaked answers. Do not tun
 ## Outcomes
 
 The frozen verification guide improved test maintenance in these exercises. The requested product-level improvement remains unproven. No change to released skills.
+
+## Contributor evidence follow-up
+
+C055, local reversible T1 under the existing evaluation scope. In a fresh review of the selector, both release reviewers found missing context on X2. One also identified the missing P5 and X3 cautions. Preserve each existing coverage finding through selection without duplicating the policy. Exercise a later edit to one decision sharing perspectives with another, compare the emitted results and run pnpm verify. Revert C055 and verify for rollback. This correction cannot qualify a skill.

@@ -453,3 +453,7 @@ Compare verification decisions and subsequent changes on the two historical exce
 ### C054
 
 Review the adoption threshold, integrate only qualified guidance and verify the distribution.
+
+### C055
+
+Preserve decision-specific evidence in the existing contributor selector while grouping common perspectives. Check mixed and routine output, an isolated policy edit, invalid input and all 54 decisions. Keep the catalog and completed trials unchanged.

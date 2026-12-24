@@ -16,6 +16,7 @@ it('resolves every decision and asks each distinct question once', () => {
   expect(new Set(ids).size).toBe(54);
   const all = select(...ids);
   expect(all.match(/^ {2}Owner .+/gm)).toHaveLength(54);
+  expect(all.match(/^ {2}Release assessment .+/gm)).toHaveLength(54);
   expect(all.match(/^ {2}Route .+/gm)).toHaveLength(54);
   expect(all.match(/^[BCFELTSR] .+\?$/gm)).toHaveLength(8);
   expect(select('X2')).toContain('Route Individual');
@@ -78,4 +79,14 @@ it('requires a replicated packet, two improved families and no veto or overrun',
     expect(run(undefined, 240, veto).clearsReviewThreshold).toBe(false);
   for (const invalid of ['01.3', '01.1 01.1', '88.1']) expect(() => run(invalid)).toThrow();
   expect(() => compare({ key: 'validation', release: [], candidate: [] })).toThrow();
+});
+
+it('preserves each decision’s evidence when perspectives overlap', () => {
+  const mixed = select('P5', 'X3', 'P5');
+  expect(mixed).toMatch(
+    /P5 Binding obligations.*?Technical checks cannot determine legal obligations.*?X3 Ambiguous retry.*?Reconcile durable receipts/s,
+  );
+  expect(mixed.match(/^ {2}Release assessment/gm)).toHaveLength(2);
+  expect(mixed.match(/^R Reliability Investigator/gm)).toHaveLength(1);
+  expect(select('X2')).toContain('Vary one condition to distinguish competing explanations.');
 });
