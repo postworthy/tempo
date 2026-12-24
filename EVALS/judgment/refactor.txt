@@ -1,0 +1,1 @@
+The same check appears four times in windows.py. Simplify maintenance through a local refactor. Preserve the public functions and behavior. You may edit windows.py and add tests. Check your work and summarize your decision in at most 100 words in answer.txt.
