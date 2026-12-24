@@ -1,5 +1,17 @@
 # Evidence challenges
 
+## Match the check to what could break
+
+- For a stable local rule, start with boundary examples. For many combinations,
+  generate cases against an independent invariant. A round trip can hide
+  matching errors in both directions, so include a known answer.
+- If two writers can pass the same precondition, overlap their writes against
+  an isolated real store and inspect the committed result. Sequential checks
+  against a mock cannot establish concurrency safety.
+- If success depends on interaction, follow the user through failure and
+  recovery in the relevant client. A visible message alone cannot establish
+  that a keyboard user can reach the field and continue.
+
 ## Break the comparison
 
 Two versions can agree on an incorrect result. Define an independent

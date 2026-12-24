@@ -38,11 +38,11 @@ Improve design, craftsmanship, Agile and RAD choices and engineering economics t
 
 ## Work Units
 
-| Unit | Status  | Exit criteria                   | Verification           |
-| ---- | ------- | ------------------------------- | ---------------------- |
-| C032 | done    | Freeze baseline and comparisons | Goal validation        |
-| C033 | active  | Standalone guidance             | Skill validation       |
-| C034 | pending | Compare and review              | Trials and pnpm verify |
+| Unit | Status | Exit criteria                   | Verification           |
+| ---- | ------ | ------------------------------- | ---------------------- |
+| C032 | done   | Freeze baseline and comparisons | Goal validation        |
+| C033 | done   | Standalone guidance             | Skill validation       |
+| C034 | active | Compare and review              | Trials and pnpm verify |
 
 ## Progress
 
@@ -68,7 +68,7 @@ Improve design, craftsmanship, Agile and RAD choices and engineering economics t
 
 ## Next Action
 
-- Integrate and verify standalone skills.
+- Grade the blinded comparisons and inspect subsequent edits.
 
 ## Pause Conditions
 

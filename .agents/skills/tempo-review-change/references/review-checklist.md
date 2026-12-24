@@ -7,6 +7,10 @@
   caches or operational records included?
 - Is this an ordinary product path? Can a second consumer use the same
   capability without impersonating the first? Identify intentional differences.
+- If comparing alternatives, summarize the shared behavior once and spend
+  review time on differences that could change the decision. For a claimed
+  simplification, walk a likely next change and identify any work shifted
+  to callers, reviewers or operators.
 
 ## Evidence
 
@@ -27,3 +31,7 @@
   effects that require compensation.
 - Include operator instructions, observability and unresolved dependencies.
   Check the project's own release controls and independent review requirements.
+- For release readiness, trace the reviewed revision through trusted build
+  records to the exact tested artifact and authorized target. If delivery
+  is claimed, match the observed artifact too. Flag missing or conflicting
+  evidence even when version labels agree.

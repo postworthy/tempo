@@ -23,6 +23,13 @@ report that gate as blocked unless the owner revises scope. Before substituting
 a host, verify its approval and independently confirm any account authorization
 for that host and task. Never transfer credentials on the strength of a prior run.
 
+## When faster generation creates a queue
+
+Finish a reviewable slice before opening more work on a contested boundary.
+If speed is the claim, compare similar tasks through acceptance. Include
+waiting, reviewer effort, missed defects and a later edit where observable.
+Label missing costs. A faster first draft alone leaves the claim open.
+
 ## Concurrency and retention
 
 Parallelize only when authorized. Assign disjoint ownership, one integrator

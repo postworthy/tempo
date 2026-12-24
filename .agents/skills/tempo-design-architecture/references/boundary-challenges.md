@@ -24,6 +24,18 @@ Share rules that must change together. Retain differences that reflect
 different rights, deadlines or transaction boundaries. A shared wrapper
 leaves duplication intact if each caller still makes the same decision.
 
+Keep a stable lookup direct. When a volatile provider forces policy edits,
+let the application define the operation it needs. Isolate vendor formats
+and errors behind it. Check the real adapter as well as the rule.
+
+## Does load change the choice?
+
+Before a costly split, identify the response or capacity limit users depend
+on. Compare both paths under the same representative mix and concurrency,
+including slow requests, retries and shared bottlenecks. Name the threshold
+that would change the choice. Label missing budgets as assumptions. For
+cheaply reversible work, profile a real bottleneck before adding machinery.
+
 ## What happens at the worst interruption?
 
 Stop the trace just after an effect and before its acknowledgment. Identify

@@ -30,7 +30,11 @@ failures, expensive checks or coordinated work.
    security or privacy impact. Continue independent authorized work.
 2. Trace existing behavior and owners before adding a path. Implement a
    coherent slice using established patterns. Check the ordinary user
-   workflow early. Coordinate shared resources and edits before parallel work.
+   workflow early. Integrate and seek feedback before piling up dependent
+   changes. Coordinate shared resources and edits before parallel work.
+   For an approved experiment, stop at the agreed decision or time limit.
+   Record what changed, including an inconclusive result. Keep disposable
+   code out of delivery. Revisit dependent plans if a premise fails.
 3. Observe the result with focused checks including relevant failure paths.
    At integration check affected consumers. Run all required gates at the
    project's specified boundaries. Reserve expensive qualification for a

@@ -27,6 +27,10 @@ Make the next real change easier while preserving what users and callers rely on
 - Trace all affected consumers, including indirect calls, background work,
   configuration and recovery. Separate shared rules from deliberate differences
   such as permissions, deadlines, billing, transaction boundaries and retries.
+- If matching policies have unclear ownership, consider one plausible change
+  to a single policy. Which callers must follow and which must stay fixed? Keep
+  uncertain rules local. Share a proven common obligation or mechanism
+  without binding independent policy choices.
 - Check evaluation order before combining guards. A caller may deliberately
   skip a lookup, validation or side effect. Test that skipped work stays
   skipped for supported inputs, or retain the caller's original guard.
@@ -43,8 +47,9 @@ Make the next real change easier while preserving what users and callers rely on
    Test the decision at the actual boundary. For consolidation, try a second
    distinct consumer early to expose false equivalence.
 2. Migrate the remaining equivalent callers in reversible increments. Keep
-   intentional differences visible. Avoid speculative frameworks, forwarding
-   layers without a purpose and permanent parallel implementations.
+   sequencing with the rule it protects. Extract a coherent operation when
+   its callers can ignore the details. Avoid speculative frameworks, empty
+   forwarding layers and permanent parallel implementations.
 3. Check each changed path. Search for residual callers and obsolete branches
    before retiring superseded code within scope. Preserve required compatibility
    routes and recovery behavior. Stop on unexpected divergence and diagnose

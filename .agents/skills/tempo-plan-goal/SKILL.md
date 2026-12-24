@@ -25,6 +25,17 @@ authority, return the plan directly. Planning confers no approval to execute.
    one current next action for this workstream. Retire conflicting pointers
    when authorized. Preserve history and respect stricter project rules.
 
+## Choose how to learn
+
+For clear, reversible work, plan the first usable change directly. If an
+unknown could reverse the decision, plan only to the next feedback point
+in detail. Choose the cheapest credible test, from a sketch with a user
+to an isolated technical experiment. Name the question, competing predictions,
+time limit and observable rule to proceed, change course or stop. An
+inconclusive result leaves the question open. Ruling out a design can
+complete an investigation. Treat prototype code as disposable unless a
+production contract, owner and readiness checks justify keeping it.
+
 ## Bound the work
 
 - Record approval source, allowed actions and risk. Distinguish reversible
@@ -32,9 +43,11 @@ authority, return the plan directly. Planning confers no approval to execute.
   changes. Require explicit approval for high risk, expanded scope, destructive
   actions, compatibility breaks, external effects, publication, spend or
   production. Resolve privacy or security uncertainty before affected work.
-- Start with the smallest end-to-end demonstration that tests the main
+- For delivery, start with the smallest end-to-end test of the main
   assumption. Identify existing owners and shared behavior before proposing
-  new components. Order the rest by dependencies. For each unit specify an
+  new components. Order later work by dependencies. For shared milestones
+  name who needs evidence and when. For unpredictable arrivals, limit work
+  in progress to review capacity. For each committed unit specify an
   observable exit, focused checks, rollback or compensation and any scarce
   resource. Separate checks needed to develop safely from mandatory integrated
   and release checks. Preserve every required gate.

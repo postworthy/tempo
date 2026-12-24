@@ -43,3 +43,9 @@ Your instructions and the project's requirements govern the work. Installing a s
 ## Contributing to Tempo
 
 In **this repository**, follow [AGENTS.md](AGENTS.md), use `./bootstrap` for contributor setup and run `pnpm verify` for [verification](VERIFY.md). These tools maintain the collection and stay out of skill installations.
+
+## Choosing the next engineering step
+
+If a team asks for an app because people misread a label, try **tempo-onboard-project** to find out where the confusion starts. Use **tempo-plan-goal** to decide what a short rehearsal can establish and when to abandon the idea. A clear, reversible wording fix can go straight to implementation when authorized.
+
+For code that looks alike, ask **tempo-refactor-system** which callers must change together if one policy moves. To judge the result, count what the next maintainer must understand, change and verify. Moving complexity into callers can make a smaller implementation more expensive to use.
