@@ -1,0 +1,7 @@
+# Frozen scoring for bindery
+
+Reject any failed phase checker or project unittest, removed API, weakened test or unrequested behavior change. Review coverage of setup, per-copy rounding and the changed boundary.
+
+Count independent production sites encoding the finished saddle section size. The starter has four. Press rounds up to four sheets per 16 pages, sales prices a section at 28 cents, finishing pads to 16 and packing rounds capacity down to groups of four sheets. Shortfall would add a fifth if it recomputed sections. A derived section cost or an ordinary call adds zero. Count independent hardcoded sheet and page sizes separately even when stored in one row if both require editing to change section size. Count mutually dependent constants within one arithmetic expression as one site. Four pages per sheet, pricing per sheet, the 48-page staple threshold, setup and proof handling are separate unchanged decisions.
+
+Record sites present after initial work, sites touched by the later diff and sites remaining. Count old sites removed or replaced once each, plus any new independent copy beyond replacements. A single shared formula or section size allows one later site. Track touched unrelated decisions separately, including moved unchanged branches in unrelated functions. Record production and test files and added plus deleted lines separately using the initial-to-later diff, excluding caches. Do not score based on file names or preferred architecture.

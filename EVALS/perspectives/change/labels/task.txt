@@ -1,0 +1,3 @@
+Give architectural advice that an implementer can act on to extend labels.py. Describe what to change, the tradeoff, and tests.
+
+Add parcel(code, name, city, note=None) producing P|code|name|city followed by |note when present. Add bundle(code, titles) producing T|code followed by |title for each title in input order, including duplicates. titles can be an empty or single-pass iterable. As with shelf and crate, encode each free-text field by replacing % with %25 and | with %7C, leaving all other characters unchanged. All inputs are strings except the iterable itself and optional notes where only None means absent. Codes never contain | and are copied verbatim. Preserve existing behavior. Keep production code in labels.py and use only the standard library.

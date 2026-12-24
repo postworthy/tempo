@@ -1,0 +1,3 @@
+Advise an implementer on the architecture for adding two jobs to quay.py. Give actionable guidance for the code and tests, with the main tradeoff behind your choice.
+
+Add transfer(port, tag, chilled=False) and seal(port, tag). A transfer sends latch, scan, lift, release in order. For chilled cargo insert cool immediately after scan. Sealing sends latch, stamp, scan, release. Keep all existing behavior. Each command uses port.send(command, tag) and ignores the return value. All jobs return None on success. If any command raises, propagate that exception immediately and send nothing else. Only use the standard library. Keep production code in quay.py.

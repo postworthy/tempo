@@ -1,0 +1,1 @@
+The local shuttle now runs pier (480), museum (486), park (491), mill (498), lake (502). Update the board, driver leg times, passenger destinations in travel order and booking results. Park still permits drop-off only. Keep express service, zones, signage, unknown-input behavior and public signatures unchanged. Include tests for the revised service.

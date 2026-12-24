@@ -27,3 +27,15 @@ A release pilot on a disputed shared toolkit and an approved typo took 17 second
 The initial [review](blind/tasks.txt) tied. Two of four responses dropped one of the similar tickets, one in each condition. No answer tested both sides of either contested performance claim. The first implementations shared a prefix across callers but repeated the protocol for placing the source argument. Revise the candidate in response to those observations. Use independently authored unseen cases for both revisions. No rescoring or substituting the new results into the first comparisons.
 
 Apply the same criteria on [fresh disputes](contrast/tasks.txt), with the author's 90-word limit replacing 85. Treat each numbered item in the separate key as critical. Compare omissions by item across the two repetitions. A newly missed item or a greater miss count on any item defeats a gain. Report grader differences before resolving them. Use the same maintenance design with new projects and an extra emphasis on repeated policy edits. Require correct outputs and fewer subsequent policy sites in both runs in at least one family, with no increase in the other. Preserve time and churn even where they move against the site count. Do not infer an overall time saving from structural improvement.
+
+## Final validation
+
+The second candidate missed one exception-authority check that the release handled. Preserve the veto. Test one last revision on new independent cases. No retries on these inputs and no tuning on the final results. Apply the same limits, including an 85-word review, two fresh runs per version, strict item comparisons and unchanged routine controls. Missing points in two different pairs must improve, with no increase on any item. Count all-item passes separately. Use two blind graders and disclose disputes. Any difference in the decision requires independent adjudication.
+
+All designers in the second round extracted the common code. Test the final revision on two independently prepared cross-module problems. Compare how many production decisions must change, and require fewer subsequent sites for both matched repetitions in at least one family and no increase elsewhere. Compare the starting diff as well. Reject failed functionality. A local result cannot establish general productivity. Evaluate architecture and review changes separately. Exclude any failed candidate from the distributed packages.
+
+## Use the findings
+
+Start with the [decision selector](challenge.md) and [observed results](results.md). The selector is a contributor aid outside the nine packages. It does not run a board or grant approvals.
+
+Run `node EVALS/perspectives/score.mjs` to audit the recorded review comparisons. Each run in [observations.json](observations.json) lists its label, elapsed seconds, space-separated omissions and any disqualifying finding. Use the stricter grade for disputed items. The script checks the recorded counts and decision rule. It cannot grade prose, establish blinding, verify maintenance outcomes or authorize a release. The paired cases share context within each response. Preserve individual regressions even when the total improves.
