@@ -35,3 +35,9 @@ Independent verdict supports the local implementation and evidence with the limi
 ## Follow-Ups
 
 Measure unfamiliar maintainers' time through review on larger changes before claiming faster delivery. Reopen if trial evidence or the package tree changes. Require new cases for transfer claims.
+
+## 2026-12-23 owner merge decision
+
+The owner explicitly requested merge and upstream push after the hold recommendation. This supersedes the earlier local-only scope for this T1 change. The comparison limits stand. Include the five commits above, closure 41dcda8ff3bfa8eca3f8684a452bd85a0ca33b3c, and the record-only approval update to this review, DECISIONS.md and STATUS.md. Merge with --no-ff into main from 82a2dad, require matching trees and rerun pnpm verify before pushing only main to origin without force.
+
+No skill changes since independent review. Isolated Codex discovery showed nine distinct skills once each despite a temporary helper alias warning. pnpm audit:high passed with two moderate and one low contributor advisories. No new dependencies, product runtime, private inputs or wider permissions. If rollback is needed after publication, revert the merge relative to its first parent on a feature branch, verify and review before any separately authorized push.
