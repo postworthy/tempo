@@ -1,6 +1,6 @@
 # Goal: Improve engineering decisions through targeted challenge
 
-Status: active
+Status: completed
 Owner: Human Partner and AI Agent
 Risk: T1
 Updated: 2026-12-23
@@ -17,14 +17,14 @@ No mandated board, named-person imitation, automatic delegation, required wiki a
 
 ## Acceptance Criteria
 
-- [ ] AC1 — A maintainer can trace the eight perspectives and 54 decision classes to coverage, a demonstrated gap or an exclusion. The internal review compares unchanged Tempo, targeted improvements and a standalone prototype.
-  - Evidence: pending coverage map and decision record with competing recommendations, dissent and reopening triggers.
-- [ ] AC2 — Matched trials show whether the selected approach reduces critical omissions within the frozen budget. Preserve approval boundaries and never count a missing specialist or repeated self-review as independent evidence.
-  - Evidence: pending frozen inputs, blind scores, missing-evidence and routine controls under the [comparison protocol](../PROPOSALS/2026-12-23--engineering-perspectives.md#proposed-acceptance-experiment).
-- [ ] AC3 — Fresh maintainers perform previously undisclosed changes in two decision families. Verify correctness and measure review, rework and subsequent edit costs.
-  - Evidence: pending independent checks, observed costs, limitations and comparison with 533bf78.
-- [ ] AC4 — A qualifying improvement passes standalone, trigger, safety and canonical checks with a review record. If none qualifies, close the investigation with the unchanged baseline and explicitly leave the product improvement unproven.
-  - Evidence: pending candidate-specific results and independent disposition. An unsuccessful experiment cannot count as an implemented improvement.
+- [x] AC1 — A maintainer can trace the eight perspectives and 54 decision classes to coverage, a demonstrated gap or an exclusion. The internal review compares unchanged Tempo, targeted improvements and a standalone prototype.
+  - Evidence: [Coverage](../EVALS/perspectives/coverage.md), [competing recommendations](../EVALS/perspectives/README.md) and [catalog control](../EVALS/perspectives/results.md#catalog-and-independence).
+- [x] AC2 — Matched trials show whether the selected approach reduces critical omissions within the frozen budget. Preserve approval boundaries and never count a missing specialist or repeated self-review as independent evidence.
+  - Evidence: [Blind comparison](../EVALS/perspectives/results.md#change-review) and [equal-effort panels](../EVALS/perspectives/panels.md). No candidate qualified.
+- [x] AC3 — Fresh maintainers perform previously undisclosed changes in two decision families. Verify correctness and measure review, rework and subsequent edit costs.
+  - Evidence: [Six maintenance families](../EVALS/perspectives/results.md#maintenance) with 24 withheld edits. Human effort remains unknown.
+- [x] AC4 — A qualifying improvement passes standalone, trigger, safety and canonical checks with a review record. If none qualifies, close the investigation with the unchanged baseline and explicitly leave the product improvement unproven.
+  - Evidence: [Review](../REVIEWS/2026-12-23--engineering-perspectives.md). Applied the unchanged-baseline fallback. No demonstrated product improvement.
 
 ## Authority Envelope
 
@@ -38,19 +38,20 @@ No mandated board, named-person imitation, automatic delegation, required wiki a
 
 ## Work Units
 
-| Unit               | Status  | Exit criteria                                            | Verification                                  |
-| ------------------ | ------- | -------------------------------------------------------- | --------------------------------------------- |
-| C035               | done    | Preserve draft goal and proposal                         | Goal validation and pnpm verify               |
-| 1. Internal review | done    | Identify a decision that alternatives handle differently | Map and adversarial decision record           |
-| 2. Pilot design    | done    | Freeze cases, costs and rejection conditions             | Mixed case and simple control rehearsal       |
-| 3. Prototype       | active  | Exercise smallest standalone variants                    | Isolated installation and trigger checks      |
-| 4. Compare         | pending | Resolve trade-offs under concealed grading               | Matched results and follow-up edits           |
-| 5. Disposition     | pending | Adopt only supported guidance or retain baseline         | Independent review and canonical verification |
+| Unit               | Status | Exit criteria                                            | Verification                                  |
+| ------------------ | ------ | -------------------------------------------------------- | --------------------------------------------- |
+| C035               | done   | Preserve draft goal and proposal                         | Goal validation and pnpm verify               |
+| 1. Internal review | done   | Identify a decision that alternatives handle differently | Map and adversarial decision record           |
+| 2. Pilot design    | done   | Freeze cases, costs and rejection conditions             | Mixed case and simple control rehearsal       |
+| 3. Prototype       | done   | Exercise smallest standalone variants                    | Isolated installation and trigger checks      |
+| 4. Compare         | done   | Resolve trade-offs under concealed grading               | Matched results and follow-up edits           |
+| 5. Disposition     | done   | Adopt only supported guidance or retain baseline         | Independent review and canonical verification |
 
 ## Progress
 
 - 2026-12-23 — Draft prepared on request. No implementation has begun.
 - 2026-12-23 — Owner activated the goal. Three independent perspectives compared the alternatives.
+- 2026-12-23 — Compared three isolated revisions, reviewed six panels and audited policy changes. Closed the investigation under AC4.
 
 ## Evidence
 
@@ -58,7 +59,7 @@ No mandated board, named-person imitation, automatic delegation, required wiki a
 
 ## Discoveries
 
-- The wiki models potential evidence coverage. Actual reviewer decisions, omissions and costs remain unmeasured for this method.
+- The wiki models potential evidence coverage. The selected panel tied the fixed panel. Improved aggregate coverage hid a new missed authority conflict. One maintenance improvement reversed in the second repetition.
 
 ## Decisions
 
@@ -72,7 +73,7 @@ No mandated board, named-person imitation, automatic delegation, required wiki a
 
 ## Next Action
 
-- Compare isolated packages under the frozen protocol.
+- No remaining action in this investigation. Reopen with a distinct intervention and unseen cases if a new comparison is approved.
 
 ## Pause Conditions
 
@@ -80,4 +81,4 @@ No mandated board, named-person imitation, automatic delegation, required wiki a
 
 ## Outcomes
 
-- Active. No empirical improvement claimed.
+- Investigation complete. The broader engineering outcome remains open. Keep the nine skills from 533bf78. The [selector](../EVALS/perspectives/challenge.md) is available to contributors only.

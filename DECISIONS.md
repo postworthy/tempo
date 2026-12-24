@@ -315,3 +315,7 @@ After the independent review and release recommendation, the owner instructed th
 ## 2026-12-23 - Owner approval for contextual judgment merge and push
 
 After receiving the evaluation limits and recommendation to hold, the owner explicitly directed “i want you to merge and push this upstream”. This authorizes the reviewed 41dcda8 changes plus these approval records on feat/c032-contextual-judgment to merge with --no-ff into main at 82a2dad and an ordinary push of verified main to origin/main only. The owner decision leaves the recorded trial results unchanged.
+
+## 2026-12-23 - Retain the release after targeted challenge trials
+
+Keep the nine skills at 533bf78. The [comparisons](EVALS/perspectives/results.md) failed to demonstrate a safe replicated improvement. A separate trigger attracted disputes but has no demonstrated decision advantage. Selected reviewers tied fixed reviewers. Preserve the [eight perspectives](EVALS/perspectives/challenge.md) as optional contributor questions. No additional installation, approval or delegation step. Reconsider when fresh cases show fewer consequential mistakes across families and correct, cheaper subsequent policy changes under equal effort. No merge or push authority follows.
