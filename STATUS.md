@@ -12,6 +12,8 @@ The [historical comparison](EVALS/history/results.md) tied on every scored behav
 
 The [selector review](REVIEWS/2026-12-23--selector-evidence.md) found that sharing questions lost decision-specific evidence. The contributor command now keeps each assessment with its owner and route.
 
+Both release reviewers independently identified the legacy reader and renderer failures in the [website feasibility check](REVIEWS/2026-12-23--historical-replay.md#c056-independent-feasibility-check-after-8f736cb). Product qualification is blocked pending evidence of a missed decision.
+
 ## Next decision
 
 Keep all nine packages unchanged. Reopen product work when a new independently evidenced decision reveals a consequential oversight in release guidance. No further sampling of the graded tasks, install, merge or publication.

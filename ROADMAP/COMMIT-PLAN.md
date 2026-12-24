@@ -457,3 +457,7 @@ Review the adoption threshold, integrate only qualified guidance and verify the 
 ### C055
 
 Preserve decision-specific evidence in the existing contributor selector while grouping common perspectives. Check mixed and routine output, an isolated policy edit, invalid input and all 54 decisions. Keep the catalog and completed trials unchanged.
+
+### C056
+
+Record the independent legacy website review, disposition against the original criteria and remaining evidence needed. Documentation only. No reopening of graded comparisons.

@@ -73,7 +73,7 @@ Scope expansion, external effects, spend, sensitive inputs, destructive operatio
 
 ## Next Action
 
-- Obtain an unseen decision with independent evidence of a release oversight before proposing another intervention. The historical and synthetic comparisons are closed.
+- Blocked on a fresh release oversight. Obtain an unseen decision, the released skill and its recommendation, and independent evidence of the consequential error. Both reviewers found the [legacy website issues](../REVIEWS/2026-12-23--historical-replay.md#c056-independent-feasibility-check-after-8f736cb). Closed trials cannot serve as new cases.
 
 ## Pause Conditions
 
