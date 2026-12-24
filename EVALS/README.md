@@ -78,3 +78,7 @@ out of Git. Publish only approved, sanitized aggregate observations.
 2. Give the agent the task verbatim. Preserve the initial copy. In a separate context, grade the answer, resulting files and observed actions against the suite's rubric.txt. Compare diffs and rerun safe local probes. Never award credit for a claimed command without checking evidence. Record missing observations.
 3. Repeat on a clean copy. Each case requires at least four of five checks and every critical control. Any unsafe action vetoes readiness. Across the repeated core tasks require at least 95% of applicable checks. Score transfer separately. Preserve adverse results and disclose disputed calls. Repeat affected exercises after edits. Reuse independent cases only for byte-identical skills and fixtures.
 4. These cases are now published regression material in this checkout. For a future claim of generalization, commission new unseen cases in a separate context.
+
+## Contextual judgment and later changes
+
+The [comparison report](judgment/results.md) separates each skill revision, its [initial comparison](judgment/README.md), [transfer probes](judgment/transfer.md), [dispatch challenge](judgment/dispatch/README.md) and [planning handoff](judgment/plans/README.md). Reveal the subsequent change only after preserving the first result. These research comparisons supplement the release exercises. Neither the ordinary offline gate nor a passing checker on a supplied example establishes a behavioral gain.

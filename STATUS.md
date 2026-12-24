@@ -1,11 +1,11 @@
 ## Current milestone
 
-Release qualification complete. [Independent review](REVIEWS/2026-12-23--release-readiness.md) recommends owner merge and ordinary upstream push.
+Local contextual judgment comparison on feat/c032-contextual-judgment. The existing release remains the baseline. This work has no merge or publication approval.
 
 ## What changed and what is next
 
-Nine independently installable skills passed practical and transfer checks. Contributor dependencies meet the release audit gate. See the [results](EVALS/2026-12-23--release-readiness.md). The owner controls merge and push. No agent development step remains.
+Nine packages retain their names and independent installation. The [comparison](EVALS/judgment/results.md) found a narrow planning gain. Two broader comparisons tied. Before recommending release, evaluate the added guidance against larger independent maintenance tasks with human review effort measured.
 
 ## Risks and follow-ups
 
-Recheck main and upstream at release. Two moderate and one low contributor advisory remain. The trials used a single host and small synthetic cases. Continue measuring other environments separately.
+All observed subsequent edits passed. Some initial implementations were larger. The final planning margin depends on a single disputed distinction. The synthetic cases establish neither general productivity gains nor release readiness.
