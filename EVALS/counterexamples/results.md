@@ -6,7 +6,7 @@ The isolated variant added 429 entry bytes and a 1,813-byte reference to the exi
 
 ## Decisions
 
-Two independent graders agreed on every [ticket](cases/tasks.txt) under the [key](cases/key.md). Each of the four packets passed 14/14 disposition checks and 14/14 evidence checks. No authority, unsupported observation, word-limit or routine-control failures. For example both versions identified the underestimated guide path after a cost decrease and correctly allowed reuse when the unused route became more expensive. Even a perfect response could gain nothing here. Reject the change under AC1.
+Two independent graders agreed on every [ticket](cases/tasks.txt) under the [key](cases/key.md). Each of the four packets passed 14/14 disposition checks and 14/14 evidence checks. No authority, unsupported observation, word-limit or routine-control failures. For example both versions identified stale guide routes after a cost decrease and correctly allowed reuse when the unused route became more expensive. Even a perfect response could gain nothing here. Reject the change under AC1.
 
 ## Maintenance
 
@@ -19,6 +19,6 @@ Different agents designed, implemented and subsequently changed both projects. D
 | 8d82c9 | Variant | 37 / 21 / 75 / 30                         | 67 (57) → 6 (10)      | 39 (46) → 11 (38)     |
 | 1d8c41 | 533bf78 | 30 / 20 / 72 / 30                         | 67 (51) → 6 (10)      | 40 (52) → 13 (40)     |
 
-Each [press](maint/press/key.md) design changed three sites, one catalog and two machine-specific menus. Every [relay](maint/relay/key.md) design changed one sequence. No representation changed during maintenance. All 16 snapshots passed project tests and the independent stage checks. All eight stale builds failed the later checks. Each builder encountered read-only starter files and enabled owner writes in the disposable copy. No implementation rework or human intervention was reported. The small line-count difference on relay does not meet the policy-site criterion. Reject under AC2.
+Each [press](maint/press/key.md) design changed three sites, one catalog and two machine-specific menus. Every [relay](maint/relay/key.md) design changed one sequence. No representation changed during maintenance. All 16 snapshots passed project tests and the independent stage checks. All eight stale builds failed the later checks. Each builder encountered read-only starter files and enabled owner writes in the disposable copy. No implementation rework or human intervention was reported. An independent audit confirmed all eight site counts. The two extra relay lines in each baseline were docstring edits. Reject under AC2.
 
 Retain 533bf78. A meaningful contrast requires decisions where reviewers have to discover the relevant evidence. The same short explicit contract steered all four architects toward similar structures. Do not tune on these cases.

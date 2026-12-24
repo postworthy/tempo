@@ -401,3 +401,11 @@ Evaluate the architectural counterexamples against 533bf78 and inspect independe
 ### C041
 
 Apply the existing adoption gates, verify isolation and document the reviewed disposition.
+
+### C042
+
+Separate runnable change review from architecture advice. Freeze paired probes, assess room for improvement and apply the unchanged behavioral gates.
+
+### C043
+
+Record evidence, costs and limitations, verify selected packages and update the handoff.
