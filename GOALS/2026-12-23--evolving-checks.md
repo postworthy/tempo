@@ -51,6 +51,8 @@ Scope expansion, external effects, spend, sensitive inputs, destructive operatio
 
 - C047–C050. The revised guide reduced test maintenance but missed the decision-quality threshold.
 
+- C052–C054. [Historical results](../EVALS/history/results.md) tied on detection. AC1 remains unmet. Earlier AC2 evidence applies only to the simulated tasks. The historical intervention failed the combined maintenance gate. AC3 remains withheld under [independent review](../REVIEWS/2026-12-23--historical-replay.md).
+
 ## Evidence
 
 - The historical browser check reproduces a combination omitted from two short verification plans.
@@ -71,7 +73,7 @@ Scope expansion, external effects, spend, sensitive inputs, destructive operatio
 
 ## Next Action
 
-- Run the [historical comparison](../EVALS/history/README.md) on isolated excerpts. The earlier synthetic program is closed.
+- Obtain an unseen decision with independent evidence of a release oversight before proposing another intervention. The historical and synthetic comparisons are closed.
 
 ## Pause Conditions
 

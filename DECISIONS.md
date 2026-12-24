@@ -331,3 +331,7 @@ The [frozen verification revision](EVALS/evolving-checks/guide.md) reduced the c
 ## 2026-12-23 - Owner permits isolated historical testing
 
 The owner answered “i agree you can proceed” to isolated historical testing of Postworthy and Area51. This resolves the previous hold for that specific work. Use temporary copies of selected source and tests, without changing either original, using credentials, contacting external services or publishing. No product acceptance follows from this authorization.
+
+## 2026-12-23 - Close historical verification trials
+
+Retain 533bf78 guidance. In the [historical comparison](EVALS/history/results.md) no release suite missed a scored obligation. One release diagnostic depended on private state, excluding its pair. Increased Postworthy edits accompanied additional coverage. Only one eligible Area51 pair showed cheaper policy changes. Do not infer a general gain in judgment, defect detection or maintainability. See the [review](REVIEWS/2026-12-23--historical-replay.md) for reopening conditions.

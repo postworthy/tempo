@@ -8,6 +8,8 @@ Contributors can [select questions](EVALS/perspectives/challenge.md) for 54 deci
 
 The [verification revision](EVALS/evolving-checks/results.md#decision-on-the-frozen-revision) required 18 changed test lines against 151 in eight subsequent edits per guide. Both caught 188 of 190 faults initially. The later difference was one fault. Maintainability evidence is limited to tests in these projects.
 
+The [historical comparison](EVALS/history/results.md) tied on every scored behavior. One Area51 pair was ineligible. Postworthy required additional edits with broader coverage. The [review](REVIEWS/2026-12-23--historical-replay.md) closes these trials.
+
 ## Next decision
 
-The synthetic comparisons have ended. The owner approved the [isolated historical replay](EVALS/history/README.md) for Postworthy and Area51. Keep originals read-only. Do not install, merge or publish.
+Keep all nine packages unchanged. Reopen product work when a new independently evidenced decision reveals a consequential oversight in release guidance. No further sampling of the graded tasks, install, merge or publication.
