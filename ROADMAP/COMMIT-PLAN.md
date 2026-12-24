@@ -373,3 +373,7 @@ Refine standalone guidance and verify independent packaging.
 ### C034
 
 Compare behavior and follow-up edits, then independently review the evidence.
+
+### C035
+
+Prepare the [engineering perspectives goal](../GOALS/2026-12-23--engineering-perspectives.md) and [comparison plan](../PROPOSALS/2026-12-23--engineering-perspectives.md). Planning only. Sequence implementation after approval.
