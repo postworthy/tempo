@@ -1,11 +1,13 @@
 ## Current milestone
 
-The [engineering perspectives investigation](GOALS/2026-12-23--engineering-perspectives.md) and [counterexample trials](GOALS/2026-12-23--architecture-counterexamples.md) retained the release. The wider objective remains open. All nine distributed packages on feat/c036-engineering-perspectives are identical to 533bf78. No merge or publication authorized.
+The active [engineering evidence goal](GOALS/2026-12-23--evolving-checks.md) remains unmet. On feat/c036-engineering-perspectives the nine distributed packages are identical to 533bf78. No merge or publication authorized.
 
-## What changed and what is next
+## Evidence
 
-Contributors can [select questions](EVALS/perspectives/challenge.md) for 54 decisions across eight perspectives. [Initial trials](EVALS/perspectives/results.md) failed the adoption criteria. [Fresh architecture cases](EVALS/counterexamples/results.md) tied. Both release readers found every [executable defect](EVALS/paired-probes/README.md#feasibility-result). Find a consequential decision where the release actually misses a change dependency before drafting more prompts.
+Contributors can [select questions](EVALS/perspectives/challenge.md) for 54 decisions across eight perspectives. [Initial trials](EVALS/perspectives/results.md) and [architecture comparisons](EVALS/counterexamples/results.md) did not qualify. Both release readers found every [seeded review defect](EVALS/paired-probes/README.md#feasibility-result).
 
-## Risks and follow-ups
+The [verification revision](EVALS/evolving-checks/results.md#decision-on-the-frozen-revision) required 18 changed test lines against 151 in eight subsequent edits per guide. Both caught 188 of 190 faults initially. The later difference was one fault. Maintainability evidence is limited to tests in these projects.
 
-The experiments used synthetic projects and one model. Independent reviews found a mistaken dependency prediction even when all defects were detected. Human effort and field outcomes are unknown.
+## Next decision
+
+The synthetic comparisons have ended. Owner approval is pending for local execution of selected historical project code and tests in temporary copies only. Keep originals read-only. Do not install, merge or publish.

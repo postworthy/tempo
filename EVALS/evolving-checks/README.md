@@ -43,3 +43,5 @@ python3 -B conflicts/validate.py
 ```
 
 Each challenge module provides `correct(later)` and `variants(later)`. For each version copy the test suite into a fresh temporary directory and write the returned library files alongside it. Run `python3 -B -m unittest discover` there. Check failures against the key. For the ribbon starter only, change the example padding from ten to fourteen dashes for the later control. Score the actual submitted tests unmodified. Never run unfamiliar code without review. Fixture checks validate fault construction. The [trial observations](results.md) come from separate sessions. Generated submissions and private packets are excluded. Use fresh inputs for any new effectiveness claim.
+
+The [frozen proposal](guide.md) records the exact intervention for inspection. It has no effect on installed packages.

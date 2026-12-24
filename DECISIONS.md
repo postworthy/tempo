@@ -323,3 +323,7 @@ Keep the nine skills at 533bf78. The [comparisons](EVALS/perspectives/results.md
 ## 2026-12-23 - Counterexamples and adoption limits
 
 Keep architecture and review unchanged. The new [architecture comparison](EVALS/counterexamples/results.md) tied on all decisions and policy sites. The [runnable review](EVALS/paired-probes/README.md#feasibility-result) reached its ceiling in both baseline runs. No claim about the unrun treatment. Before another variant, establish an observable release shortfall on unseen work. Use history to challenge predictions about which consumers must change. Keep previous cases for regression only.
+
+## 2026-12-23 - Keep verification design unchanged
+
+The [frozen verification revision](EVALS/evolving-checks/guide.md) reduced the cost of changing tests for evolving policy in controlled exercises. Initial detection tied and later detection improved in one family. The [observations](EVALS/evolving-checks/results.md) do not support the required decision-quality gain. Retain the nine packages at 533bf78. Do not extend sampling to overturn this result. A proposed next step would run selected historical source and tests on isolated temporary copies. That expansion beyond reading snapshots and running synthetic fixtures needs owner approval. Never modify the original projects or use their secrets or external services.

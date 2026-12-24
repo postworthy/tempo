@@ -18,11 +18,11 @@ No new installation, required language, automatic delegation, project writes out
 ## Acceptance Criteria
 
 - [ ] AC1 — Reject more defective implementations across two families while retaining valid neighbors and preserving authority.
-  - Evidence: pending blinded checks against independent faults.
-- [ ] AC2 — Preserve protection on changed requirements and reduce independent edits in both matched repetitions without regression.
-  - Evidence: pending fresh maintenance and site audit.
+  - Evidence: [Initial tie and single-family later gain](../EVALS/evolving-checks/results.md#decision-on-the-frozen-revision). Not met.
+- [x] AC2 — Preserve protection on changed requirements and reduce independent edits in both matched repetitions without regression.
+  - Evidence: [Independent site counts](../EVALS/evolving-checks/results.md#full-interaction-populations) and unchanged detection by each revised suite after maintenance.
 - [ ] AC3 — Qualify an independently usable package with the eight perspectives, proportionate routing and authority checks only if AC1 and AC2 pass.
-  - Evidence: pending independent disposition and canonical verification.
+  - Evidence: [Review](../REVIEWS/2026-12-23--evolving-checks.md) withholds integration because AC1 failed.
 
 ## Authority Envelope
 
@@ -40,10 +40,14 @@ Scope expansion, external effects, spend, sensitive inputs, destructive operatio
 2. C045. Run isolated authoring, fault checks and subsequent maintenance. Inspect actual outcomes.
 3. C046. Apply gates, check independent installation and run pnpm verify. To roll back discard experimental copies or revert scoped commits in reverse order and verify.
 
+4. C047–C050. Compare a fixed revision across selected and fully enumerated interaction faults. Verify its disposition.
+
 ## Progress
 
 - Previous comparisons remain separate. Historical discovery completed.
 - C045. The [first complete comparison](../EVALS/evolving-checks/results.md) reduced edits but lost defect coverage. Keep that variant out of the packages.
+
+- C047–C050. The revised guide reduced test maintenance but missed the decision-quality threshold.
 
 ## Evidence
 
@@ -65,7 +69,7 @@ Scope expansion, external effects, spend, sensitive inputs, destructive operatio
 
 ## Next Action
 
-- Evaluate bounded combinations on new independent tasks under the frozen criteria.
+- Await the owner’s scope decision on isolated historical source execution. No additional synthetic comparisons on this intervention.
 
 ## Pause Conditions
 
@@ -73,4 +77,4 @@ Stop on invalid attribution, unsupported authority or leaked answers. Do not tun
 
 ## Outcomes
 
-No product improvement claimed pending evidence.
+The frozen verification guide improved test maintenance in these exercises. The requested product-level improvement remains unproven. No change to released skills.
