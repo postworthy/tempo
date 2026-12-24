@@ -18,9 +18,9 @@ No tuning on earlier outcomes, new packages, compulsory panels, runtime dependen
 ## Acceptance Criteria
 
 - [ ] AC1 — Independently prepared, previously unseen paired decisions show better choices and detection of consequential defects in two families without regressions.
-  - Evidence: pending blind judgment and defect scores.
+  - Evidence: [All four packets passed every check](../EVALS/counterexamples/results.md#decisions). No improvement.
 - [ ] AC2 — Fresh maintainers preserve behavior with fewer policy edits on both repetitions of one family and no regression in another.
-  - Evidence: pending checks and policy site counts.
+  - Evidence: [Eight correct edits](../EVALS/counterexamples/results.md#maintenance). All site counts tied.
 - [ ] AC3 — Distribute only if both pass, all eight perspectives are usable from one independently installable package, ordinary work stays direct, the owner retains authority and all gates pass.
   - Evidence: pending package review and canonical gates.
 
@@ -28,7 +28,7 @@ No tuning on earlier outcomes, new packages, compulsory panels, runtime dependen
 
 ### May Continue Without Asking
 
-Local reversible research, independent agents and isolated architecture guidance under the existing approved proposal and continuing user objective.
+Local reversible research, independent agents and isolated architecture and change-review guidance under the existing approved proposal and continuing user objective.
 
 ### Must Pause for Approval
 
@@ -39,6 +39,7 @@ Any expansion of scope, high risk, external effects, spend, installation for use
 1. C039. Freeze the [protocol](../EVALS/counterexamples/README.md) and rehearse controls.
 2. C040. Compare independent decisions and withheld changes. Record blind results and costs.
 3. C041. Review the candidate against AC1–3 and run pnpm verify. Roll back by discarding the prototype or reverting scoped commits in reverse order and verifying again.
+4. C042–C043. Exercise the separately scoped change review comparison, check feasibility before full trials and review the evidence.
 
 ## Progress
 
@@ -64,7 +65,7 @@ Any expansion of scope, high risk, external effects, spend, installation for use
 
 ## Next Action
 
-- Rehearse the pilot and compare unseen work.
+- Evaluate the separate [runnable change review](../EVALS/paired-probes/README.md) under the same adoption gates.
 
 ## Pause Conditions
 
@@ -72,4 +73,4 @@ Stop the affected comparison on leaked inputs, unmet controls or an unauthorized
 
 ## Outcomes
 
-No claim pending evidence.
+Architecture guidance rejected. The broader objective remains open.

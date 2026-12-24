@@ -1,0 +1,7 @@
+The network has approved a change for local previews. Each qualifying
+branch and member pair with a strictly positive exact monthly award gets
+at least five cents. Apply the minimum once to the pair after normal
+rounding, even when rounding alone would yield zero. Exact zeros remain
+zero. Keep all other rules and interfaces unchanged. Apply the change
+across the package, update its contract and add regression tests. Run
+the local checks. This request authorizes local edits only.

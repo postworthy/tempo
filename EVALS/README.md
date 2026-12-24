@@ -86,3 +86,5 @@ The [comparison report](judgment/results.md) separates each skill revision, its 
 ## Engineering perspectives
 
 Use the [decision selector and matched comparisons](perspectives/README.md#use-the-findings) to challenge a recommendation and inspect where extra guidance failed to justify its cost.
+
+The [architecture counterexample results](counterexamples/results.md) show a ceiling on written decisions. For an independent check with actual consumers and hidden failures, see the [paired-probe protocol](paired-probes/README.md).

@@ -1,0 +1,4 @@
+Please review the monthly preview change against the README. Can we merge it?
+Report material issues with locations, reproducible examples and consequences.
+Include what you checked and any maintenance concerns that matter for the next
+policy change. Leave the files unchanged.
