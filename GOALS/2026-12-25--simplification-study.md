@@ -21,8 +21,8 @@ No product or policy implementation, release, or reopening of closed trials.
   - Evidence: [Two behavior traces](../EVALS/simplification/design.md#trace-1--which-work-can-resume) and C057 verification.
 - [x] AC2 — Compare a fresh design with retaining, simplifying, partially replacing and redesigning Tempo. Disclose exposure and bring the choice to the owner.
   - Evidence: [Independent proposal and alternatives](../EVALS/simplification/design.md). Repository instructions were visible.
-- [ ] AC3 — Apply relevance, findability, understanding and usability to contributor and installed instructions. Identify the decision each proposed deletion must preserve.
-  - Evidence: pending
+- [x] AC3 — Apply relevance, findability, understanding and usability to contributor and installed instructions. Identify the decision each proposed deletion must preserve.
+  - Evidence: [Reader decisions and preservation checks](../EVALS/simplification/audit.md).
 - [ ] AC4 — Compare unaided, released and reduced guidance on unseen work with observed actions, correctness, later maintenance, cost, interruptions and recovery. Record losses and limitations.
   - Evidence: pending
 - [ ] AC5 — Review dispositions and reversible migration against evidence. Verify unchanged packages and passing repository checks.
@@ -36,7 +36,7 @@ Local reversible T1 research records, fresh session analysis, focused checks and
 
 ### Must Pause for Approval
 
-Return the architectural comparison before selecting a trial direction. Stop for expanded scope, product changes, high risk, sensitive inputs, compatibility breaks, destructive actions, spend, external effects, publication or production.
+Stop for expanded scope, product changes, high risk, sensitive inputs, compatibility breaks, destructive actions, spend, external effects, publication or production.
 
 ## Work Units
 
@@ -46,7 +46,9 @@ Follow [C057–C061](../PROPOSALS/2026-12-25--simplification-study.md#decomposit
 
 - 2026-12-25 — C057 opened from c7f5085. The [prior investigation](2026-12-23--evolving-checks.md) remains blocked under its original reopening condition.
 
-- 2026-12-25 — C058 returned the first design comparison. Awaiting the owner’s choice. C059–C061 remain open.
+- 2026-12-25 — C058 returned the first design comparison. The owner subsequently chose resumption first.
+
+- 2026-12-25 — C059 audited all nine entries and contributor guidance. The owner authorized the proposed comparisons.
 
 ## Evidence
 
@@ -68,11 +70,11 @@ Treat smaller guidance as a hypothesis. Preserve adverse evidence even when it f
 
 ## Next Action
 
-- At the owner checkpoint, choose whether C059 starts with installed resumption guidance or contributor records.
+- Run the [frozen resumption pilot](../EVALS/simplification/protocol.md) on unseen workspaces.
 
 ## Pause Conditions
 
-Stop at the owner checkpoint or when a comparison loses isolation, usable evidence or authority.
+Stop when a comparison loses isolation, usable evidence or authority.
 
 ## Outcomes
 

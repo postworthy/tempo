@@ -1,6 +1,6 @@
 ## Current milestone
 
-The [simplification study](GOALS/2026-12-25--simplification-study.md) has reached its first [design decision](EVALS/simplification/design.md#decision-for-the-owner). Follow its [next action](GOALS/2026-12-25--simplification-study.md#next-action).
+The [simplification study](GOALS/2026-12-25--simplification-study.md) now tests resumption under reduced guidance. Follow its [next action](GOALS/2026-12-25--simplification-study.md#next-action).
 
 ## Prior evidence and risks
 
