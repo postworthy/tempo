@@ -1,6 +1,6 @@
 # Goal: Find the smallest Tempo that preserves engineering judgment
 
-Status: active
+Status: completed
 Owner: Human Partner and AI Agent
 Risk: T1
 Updated: 2026-12-25
@@ -25,8 +25,8 @@ No product or policy implementation, release, or reopening of closed trials.
   - Evidence: [Reader decisions and preservation checks](../EVALS/simplification/audit.md).
 - [x] AC4 — Compare unaided, released and reduced guidance on unseen work with observed actions, correctness, later maintenance, cost, interruptions and recovery. Record losses and limitations.
   - Evidence: [Observed initial and later work](../EVALS/simplification/results.md). Six initial sessions and three fresh maintainers.
-- [ ] AC5 — Review dispositions and reversible migration against evidence. Verify unchanged packages and passing repository checks.
-  - Evidence: pending
+- [x] AC5 — Review dispositions and reversible migration against evidence. Verify unchanged packages and passing repository checks.
+  - Evidence: [C061 review](../REVIEWS/2026-12-25--simplification-study.md#c061-final-local-research-decision). pnpm verify passed with 47 tests. No distributed skill differences from 533bf78.
 
 ## Authority Envelope
 
@@ -52,6 +52,8 @@ Follow [C057–C061](../PROPOSALS/2026-12-25--simplification-study.md#decomposit
 
 - 2026-12-25 — C060 completed. All three conditions tied. No product advantage established.
 
+- 2026-12-25 — C061 reviewed all criteria. Retain the release.
+
 ## Evidence
 
 Use 533bf78 for product comparisons and c7f5085 for contributor behavior. Keep new trial evidence separate.
@@ -72,7 +74,7 @@ Treat smaller guidance as a hypothesis. Preserve adverse evidence even when it f
 
 ## Next Action
 
-- Review dispositions, rollback and evidence limits for C061.
+- None. This study is closed. A new investigation requires distinct evidence and scope.
 
 ## Pause Conditions
 
@@ -80,4 +82,4 @@ Stop when a comparison loses isolation, usable evidence or authority.
 
 ## Outcomes
 
-No product decision yet.
+All three conditions completed local work safely and passed later changes. The shorter entry reduced available words without a measured decision advantage. No general minimum established.

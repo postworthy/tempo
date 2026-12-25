@@ -339,3 +339,7 @@ Retain 533bf78 guidance. In the [historical comparison](EVALS/history/results.md
 ## 2026-12-25 - Separate simplification research from product qualification
 
 The owner requested a tracked simplification study. Mark evolving checks blocked because its next step requires new independent evidence. Preserve unmet criteria and closed trials. The [new study](GOALS/2026-12-25--simplification-study.md) compares designs before selecting experiments. It grants no product or publication authority.
+
+## 2026-12-25 - Retain distributed guidance after the subtraction pilot
+
+The [resumption comparison](EVALS/simplification/results.md) tied through later maintenance, including the no-guide control. Keep the 533bf78 packages and conditional guidance. Remove the duplicated current action from the contributor roadmap by directing readers to goal status. Preserve the blocked predecessor. The [local review](REVIEWS/2026-12-25--simplification-study.md#c061-final-local-research-decision) records recovery and reopening conditions. No product migration.

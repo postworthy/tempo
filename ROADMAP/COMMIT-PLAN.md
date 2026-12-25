@@ -4,7 +4,7 @@ This plan decomposes work into atomic commits. Update as commits land.
 
 ## Current Next Commit
 
-Follow the [current goal](../GOALS/2026-12-25--simplification-study.md#next-action) for execution state.
+Use pnpm goal:status to find the active goal and its next action, if any.
 
 ### C024
 
