@@ -17,10 +17,10 @@ No product or policy implementation, release, or reopening of closed trials.
 
 ## Acceptance Criteria
 
-- [ ] AC1 — Trace state, authority, evidence and recovery in contrasting paths. Distinguish redundant representation from deliberate separation.
-  - Evidence: pending
-- [ ] AC2 — Compare a fresh design with retaining, simplifying, partially replacing and redesigning Tempo. Disclose exposure and bring the choice to the owner.
-  - Evidence: pending
+- [x] AC1 — Trace state, authority, evidence and recovery in contrasting paths. Distinguish redundant representation from deliberate separation.
+  - Evidence: [Two behavior traces](../EVALS/simplification/design.md#trace-1--which-work-can-resume) and C057 verification.
+- [x] AC2 — Compare a fresh design with retaining, simplifying, partially replacing and redesigning Tempo. Disclose exposure and bring the choice to the owner.
+  - Evidence: [Independent proposal and alternatives](../EVALS/simplification/design.md). Repository instructions were visible.
 - [ ] AC3 — Apply relevance, findability, understanding and usability to contributor and installed instructions. Identify the decision each proposed deletion must preserve.
   - Evidence: pending
 - [ ] AC4 — Compare unaided, released and reduced guidance on unseen work with observed actions, correctness, later maintenance, cost, interruptions and recovery. Record losses and limitations.
@@ -46,6 +46,8 @@ Follow [C057–C061](../PROPOSALS/2026-12-25--simplification-study.md#decomposit
 
 - 2026-12-25 — C057 opened from c7f5085. The [prior investigation](2026-12-23--evolving-checks.md) remains blocked under its original reopening condition.
 
+- 2026-12-25 — C058 returned the first design comparison. Awaiting the owner’s choice. C059–C061 remain open.
+
 ## Evidence
 
 Use 533bf78 for product comparisons and c7f5085 for contributor behavior. Keep new trial evidence separate.
@@ -66,7 +68,7 @@ Treat smaller guidance as a hypothesis. Preserve adverse evidence even when it f
 
 ## Next Action
 
-- Compare the fresh design with actual handoff and installation behavior for C058.
+- At the owner checkpoint, choose whether C059 starts with installed resumption guidance or contributor records.
 
 ## Pause Conditions
 
