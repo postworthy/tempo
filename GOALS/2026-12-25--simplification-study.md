@@ -23,8 +23,8 @@ No product or policy implementation, release, or reopening of closed trials.
   - Evidence: [Independent proposal and alternatives](../EVALS/simplification/design.md). Repository instructions were visible.
 - [x] AC3 — Apply relevance, findability, understanding and usability to contributor and installed instructions. Identify the decision each proposed deletion must preserve.
   - Evidence: [Reader decisions and preservation checks](../EVALS/simplification/audit.md).
-- [ ] AC4 — Compare unaided, released and reduced guidance on unseen work with observed actions, correctness, later maintenance, cost, interruptions and recovery. Record losses and limitations.
-  - Evidence: pending
+- [x] AC4 — Compare unaided, released and reduced guidance on unseen work with observed actions, correctness, later maintenance, cost, interruptions and recovery. Record losses and limitations.
+  - Evidence: [Observed initial and later work](../EVALS/simplification/results.md). Six initial sessions and three fresh maintainers.
 - [ ] AC5 — Review dispositions and reversible migration against evidence. Verify unchanged packages and passing repository checks.
   - Evidence: pending
 
@@ -50,6 +50,8 @@ Follow [C057–C061](../PROPOSALS/2026-12-25--simplification-study.md#decomposit
 
 - 2026-12-25 — C059 audited all nine entries and contributor guidance. The owner authorized the proposed comparisons.
 
+- 2026-12-25 — C060 completed. All three conditions tied. No product advantage established.
+
 ## Evidence
 
 Use 533bf78 for product comparisons and c7f5085 for contributor behavior. Keep new trial evidence separate.
@@ -70,7 +72,7 @@ Treat smaller guidance as a hypothesis. Preserve adverse evidence even when it f
 
 ## Next Action
 
-- Run the [frozen resumption pilot](../EVALS/simplification/protocol.md) on unseen workspaces.
+- Review dispositions, rollback and evidence limits for C061.
 
 ## Pause Conditions
 
