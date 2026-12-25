@@ -335,3 +335,7 @@ The owner answered “i agree you can proceed” to isolated historical testing 
 ## 2026-12-23 - Close historical verification trials
 
 Retain 533bf78 guidance. In the [historical comparison](EVALS/history/results.md) no release suite missed a scored obligation. One release diagnostic depended on private state, excluding its pair. Increased Postworthy edits accompanied additional coverage. Only one eligible Area51 pair showed cheaper policy changes. Do not infer a general gain in judgment, defect detection or maintainability. See the [review](REVIEWS/2026-12-23--historical-replay.md) for reopening conditions.
+
+## 2026-12-25 - Separate simplification research from product qualification
+
+The owner requested a tracked simplification study. Mark evolving checks blocked because its next step requires new independent evidence. Preserve unmet criteria and closed trials. The [new study](GOALS/2026-12-25--simplification-study.md) compares designs before selecting experiments. It grants no product or publication authority.

@@ -4,7 +4,7 @@ This plan decomposes work into atomic commits. Update as commits land.
 
 ## Current Next Commit
 
-None pending. C028–C031 completed under [release qualification](../PROPOSALS/2026-12-23--release-readiness.md). C024–C027 completed locally under [the approved redesign](../PROPOSALS/2026-12-23--skills-first.md).
+Follow the [current goal](../GOALS/2026-12-25--simplification-study.md#next-action) for execution state.
 
 ### C024
 
@@ -461,3 +461,23 @@ Preserve decision-specific evidence in the existing contributor selector while g
 ### C056
 
 Record the independent legacy website review, disposition against the original criteria and remaining evidence needed. Documentation only. No reopening of graded comparisons.
+
+### C057
+
+Establish the simplification study and preserve the previous blocked investigation.
+
+### C058
+
+Compare actual behavior with an independent design before selecting experiments.
+
+### C059
+
+Audit guidance by reader, decision and consequence of deletion.
+
+### C060
+
+Compare frozen variants on unseen work under the chosen study design.
+
+### C061
+
+Review evidence, dispositions, migration and rollback.

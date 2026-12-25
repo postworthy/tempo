@@ -1,9 +1,9 @@
 # Goal: Preserve evidence across policy changes
 
-Status: active
+Status: blocked
 Owner: Human Partner and AI Agent
 Risk: T1
-Updated: 2026-12-23
+Updated: 2026-12-25
 Proposal: [Engineering perspectives](../PROPOSALS/2026-12-23--engineering-perspectives.md)
 Review Boundary: local on feat/c036-engineering-perspectives, no publication
 
