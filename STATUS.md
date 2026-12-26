@@ -4,4 +4,4 @@
 
 ## Next decision and risks
 
-No active work. Check discovery in the intended host before any release. Reduced steering over long projects remains unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker. No merge or publication authorized.
+No active work. Codex discovered all nine packages in isolation. Reduced steering over long projects remains unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker. The owner authorized this merge, GitHub push and local refresh under [the delivery decision](DECISIONS.md).

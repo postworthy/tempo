@@ -347,3 +347,7 @@ The [resumption comparison](EVALS/simplification/results.md) tied through later 
 ## 2026-12-26 - Preserve intent in existing planning and execution skills
 
 Keep the changes local to the two decision points where an example can become scope or an outdated assumption can keep work going. Preserve approval, privacy and required checks. The [comparison](EVALS/2026-12-26--preserve-intent.md) found one rubric gain with tied independent cases and outstanding omissions. Accept the added 93 entry words across two packages for explicit guidance requested by the owner. No performance claim or release decision.
+
+## 2026-12-26 - Owner authorizes main, GitHub and local skills
+
+After receiving the trial limitations the owner explicitly requested the merge to main, GitHub push and local availability. Supersede the earlier publication holds for this delivery only. Merge feat/c062-preserve-intent including the reviewed ancestry and this record into main with --no-ff from 533bf78. Push only verified main to postworthy/tempo on GitHub without force. Back up the two matching prior local entries and update them in the existing Codex skill directory. No tags, separate releases or other repositories.
