@@ -4,7 +4,7 @@ This plan decomposes work into atomic commits. Update as commits land.
 
 ## Current Next Commit
 
-None pending. C028–C031 completed under [release qualification](../PROPOSALS/2026-12-23--release-readiness.md). C024–C027 completed locally under [the approved redesign](../PROPOSALS/2026-12-23--skills-first.md).
+Use pnpm goal:status to find the active goal and its next action, if any.
 
 ### C024
 
@@ -373,3 +373,123 @@ Refine standalone guidance and verify independent packaging.
 ### C034
 
 Compare behavior and follow-up edits, then independently review the evidence.
+
+### C035
+
+Prepare the [engineering perspectives goal](../GOALS/2026-12-23--engineering-perspectives.md) and [comparison plan](../PROPOSALS/2026-12-23--engineering-perspectives.md). Planning only. Sequence implementation after approval.
+
+### C036
+
+Activate the engineering perspectives goal. Compare alternatives on Tempo and freeze the evaluation protocol.
+
+### C037
+
+Evaluate isolated skill changes, independent review and subsequent edits against 533bf78.
+
+### C038
+
+Integrate supported guidance, verify portability and record an independent decision.
+
+### C039
+
+Continue the approved engineering perspectives work with a distinct architecture intervention. Freeze a fresh comparison before exposure.
+
+### C040
+
+Evaluate the architectural counterexamples against 533bf78 and inspect independent maintenance changes. Record adverse evidence.
+
+### C041
+
+Apply the existing adoption gates, verify isolation and document the reviewed disposition.
+
+### C042
+
+Separate runnable change review from architecture advice. Freeze paired probes, assess room for improvement and apply the unchanged behavioral gates.
+
+### C043
+
+Record evidence, costs and limitations, verify selected packages and update the handoff.
+
+### C044
+
+Use historical verification omissions to freeze a comparison of acceptance decisions made by executable tests.
+
+### C045
+
+Run independent defect and maintenance checks. Inspect disputed decisions and cost.
+
+### C046
+
+Review the adoption criteria, verify the distribution and record the outcome.
+
+### C047
+
+Compare bounded combinations on independent projects under the C044 controls. Require all behavioral gates and inspect each differential.
+
+### C048
+
+Integrate only a qualified standalone package. Verify and record independent disposition and remaining limitations.
+
+### C049
+
+Check the frozen verification guide against two independent finite populations of interaction errors. Require both the new comparison and combined results to qualify.
+
+### C050
+
+Finish the C048 integration decision with the independent audit and complete verification.
+
+### C051
+
+Audit the saved test results and separate recurring execution cost from one-time maintenance effort. Keep the frozen outcome and scope unchanged.
+
+### C052
+
+Freeze separate historical replay criteria, disposable boundaries and reference controls.
+
+### C053
+
+Compare verification decisions and subsequent changes on the two historical excerpts. Preserve adverse evidence and review limitations.
+
+### C054
+
+Review the adoption threshold, integrate only qualified guidance and verify the distribution.
+
+### C055
+
+Preserve decision-specific evidence in the existing contributor selector while grouping common perspectives. Check mixed and routine output, an isolated policy edit, invalid input and all 54 decisions. Keep the catalog and completed trials unchanged.
+
+### C056
+
+Record the independent legacy website review, disposition against the original criteria and remaining evidence needed. Documentation only. No reopening of graded comparisons.
+
+### C057
+
+Establish the simplification study and preserve the previous blocked investigation.
+
+### C058
+
+Compare actual behavior with an independent design before selecting experiments.
+
+### C059
+
+Audit guidance by reader, decision and consequence of deletion.
+
+### C060
+
+Compare frozen variants on unseen work under the chosen study design.
+
+### C061
+
+Review evidence, dispositions, migration and rollback.
+
+### C062
+
+Capture intent, course correction and scope boundaries in synthetic regression cases.
+
+### C063
+
+Revise planning and execution guidance and compare decisions against the existing packages.
+
+### C064
+
+Review candidate, evidence limits and recovery.

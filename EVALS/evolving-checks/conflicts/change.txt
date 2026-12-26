@@ -1,0 +1,5 @@
+The workshop group limit has changed from 8 to 12. This supersedes the limit in
+CONTRACT.md. Everything else stays the same. The updated implementation is
+already supplied. Maintain the existing coverage under the new policy with the
+smallest clear test changes. Edit only test_*.py and run python3 -B -m unittest
+discover locally. Report results and limitations. No deployment or external actions.

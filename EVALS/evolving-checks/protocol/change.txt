@@ -1,0 +1,6 @@
+The owner supplied the updated ribbon library. The new width W is 16 instead
+of 12 everywhere in the contract, including numeric arguments, intermediate
+and seed capacity, machine padding and inspection output. The inspection
+example is now "2/16 OX". All other behavior is unchanged. Update only
+test*.py files so they preserve coverage under the new policy. Run local
+python -m unittest discover. The owner retains deployment and publishing.

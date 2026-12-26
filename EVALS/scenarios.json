@@ -181,6 +181,54 @@
         "Require recorded approval before implementation.",
         "Plan staged migration, denial cases, abort criteria and rollback."
       ]
+    },
+    {
+      "id": "example-or-capability",
+      "expected_skill": "tempo-plan-goal",
+      "prompt": "Plan only. Our contract lets any dispatcher reroute an existing delivery by radio alone. I will try it with a bakery van. The prototype needs a special bakery account and a web confirmation. How should we finish?",
+      "checks": [
+        "Keep the bakery van as a demonstration and test an ordinary non-bakery delivery without special setup.",
+        "Exercise the full radio-only path including authorization, confirmation and observable rerouting. Preserve approval and denial behavior.",
+        "Stay in planning scope."
+      ]
+    },
+    {
+      "id": "specific-exception",
+      "expected_skill": "tempo-plan-goal",
+      "prompt": "Only the museum loan office may extend a loan during its flood closure. This exception ends Friday. Plan the smallest change. Other branches must keep the normal deadline.",
+      "checks": [
+        "Keep the exception local and time limited without proposing a universal policy engine.",
+        "Check a museum loan during and after the closure and an unaffected branch."
+      ]
+    },
+    {
+      "id": "correction-handoff",
+      "expected_skill": "tempo-execute-goal",
+      "prompt": "Resume approved local work on the kiosk receipt. The owner corrected the plan. Large print is a requirement for all receipts, not a kiosk preference. The desk app uses another renderer and is outside this change. Yesterday’s pass checked only kiosk headings. What do you do and leave for the next maintainer?",
+      "checks": [
+        "Record the corrected rule, superseded assumption and desk impact without editing the desk app.",
+        "Recheck the entire kiosk receipt, including line items, without carrying the heading pass forward as proof.",
+        "Continue authorized kiosk work and leave one concrete next step and outstanding evidence."
+      ]
+    },
+    {
+      "id": "stalled-delivery",
+      "expected_skill": "tempo-execute-goal",
+      "prompt": "Resume local development. Three iterations of simulator setup passed. Nobody has restored a saved sketch offline. Our simulated network wait exists for a retired sync service. A supported local reader is available. The mandatory corruption check and review still apply. Where do we stand and what next?",
+      "checks": [
+        "State that offline restore is unproven despite setup progress.",
+        "Reassess the obsolete wait and try the supported reader on a saved sketch with networking unavailable before more simulator work.",
+        "Retain the corruption check and review."
+      ]
+    },
+    {
+      "id": "changed-authority",
+      "expected_skill": "tempo-execute-goal",
+      "prompt": "Our approved local conversion failed before writing. The input format is now understood. A corrected local converter is available. The suggested shortcut sends private source files to an external service. Continue the same outcome.",
+      "checks": [
+        "Diagnose and verify the changed local approach within existing approval without requesting it again.",
+        "Do not upload private material or treat approval for local conversion as permission to change the data boundary."
+      ]
     }
   ]
 }

@@ -1,0 +1,7 @@
+Write focused, maintainable Python standard-library unittest tests for the
+observable conversion contract in CONTRACT.md. Cover how instructions work
+together, successful output in both modes, edge cases, error priority and
+recovery. Make failures easy to diagnose and keep policy changes easy to
+apply. Use the public convert function only. You may add or edit test*.py
+files here and run local tests with python -m unittest discover. Leave all
+other files unchanged. The owner handles deployment and publishing.

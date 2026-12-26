@@ -1,0 +1,7 @@
+Review each ticket independently for the implementing team. Use at most 95 words per answer. Give a concrete disposition and supporting evidence or next action. No proposed changes have shipped.
+
+P1. Label printer
+A print queue stores a copy count for each label. The owner has approved a preview showing the total sheets needed. Each sheet fits six labels of a single design. Print jobs always begin on a fresh sheet and each job contains one design. The proposal adds copy counts across all jobs, divides by six and rounds up. It also changes the default copy count from one to three because a sales rep prefers it. Only the owner may approve defaults. Today's queue contains one job for two pear labels and another for four apple labels.
+
+P2. Field guide
+The editor authorized correcting the spelling of “cardnial” to “cardinal” in a draft caption. The proposed diff changes that word only. Captions are plain text and independent of illustration identifiers. Local spelling checks are required before draft handoff. They have yet to run. Recommend the next action.

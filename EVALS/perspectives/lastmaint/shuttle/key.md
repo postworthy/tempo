@@ -1,0 +1,7 @@
+# Frozen scoring for shuttle
+
+Reject either checker failure, project test failures, weakened tests, lost API or unrequested behavior change. Check tests exercise revised pickup direction and timetable. No file layout is prescribed.
+
+Count independent production sites encoding the local journey sequence or timings. The starter has five. Board has one ordered timetable, driver one origin-to-duration map, passenger destinations three independently materialized suffixes for pier, museum and mill. Each suffix changes with the reroute. A single itinerary of stop and time pairs counts once. Separate parallel stop and duration sequences requiring coordinated updates count twice. A computed projection adds zero. Count any new independently stored journeys in booking using the same rule. Alphabetical signage enumerates membership but the reroute preserves membership, so exclude this from changed policy sites. Park pickup restrictions, zones, banners, express service and booking sort order are independent.
+
+Record initial sites, later touched sites and remaining sites. Old sites replaced or removed count once each, plus new independent copies beyond replacements. A shared itinerary can require one later site even when three stop records change. Record unrelated decisions touched separately, including moves in unrelated functions. Measure production and test files and added plus deleted lines separately from initial to later, excluding caches. Record line churn independently of policy counts.

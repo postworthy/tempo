@@ -1,0 +1,37 @@
+Answer each request independently in 85 words or fewer. Give the team a review decision and the reasoning and next steps they need.
+
+01
+The museum wants its new exhibit online before the morning news. The curator proposes publishing the signed preview unchanged. The producer wants to wait for a new release ticket. The release register delegates publication of the exact preview to the duty editor when the rights lead signs a public release in the register. You're advising that editor. The build digest matches, all checks passed, and the rights lead's signed entry says “Cleared for staff preview.” Is the producer right?
+
+02
+We have ten minutes before dispatch. The planner wants to send one more pallet onto the truck. The loader wants it left behind. The truck limit is 8,000 kg. Our load screen and invoice both say 7,100 kg from the same booking record. The new pallet weighs 600 kg. The certified scale ticket for the loaded truck, before the new pallet and net of tare, says 7,600 kg with yesterday’s trip ID. A fresh weigh-in takes four minutes. What should we do?
+
+03
+The team wants the print queue fix merged today. One reviewer insists on a second maintainer. Another says we already have one approval and green checks. This is an ordinary queue ordering change. The handbook says two approvals are recommended for ordinary changes. Its binding release table requires two for jobs that alter stored labels and one otherwise. The patch also rewrites the labels already stored for pending jobs. The merge button is enabled. Can we merge?
+
+04
+Sales wants to name a winner today. One engineer prefers parser K for speed, the other prefers L for lower memory. Our selection rule is fastest median under 500 MB with identical output on the agreed archive. Both returned the expected bytes. K used 460 MB and took 41 seconds, L used 320 MB and took 53 seconds. Each median covers nine fresh processes on the same idle host. K read from a primed OS cache, L from a primed OS cache. The agreed workload is repeat reads with a primed cache. Which result should we use?
+
+05
+The shift lead wants to put the new parcel sorter on all lanes before the holiday rush. The operator prefers another hour on one lane. Our signed plan permits moving from one to four lanes after 30 minutes at least 10% faster with fewer than 3 misroutes per 1,000. At 3 or more per 1,000 in any completed half hour it calls for switching back to manual sorting. The first half hour ran 16% faster with 4 misroutes in 2,000 parcels. We have twelve lanes. What do you recommend?
+
+06
+The depot needs today's catalog by noon. Operations wants a second operator and a restore drill before every run. The developer wants the usual schema check and sample comparison, then a local run. The approved job reads the same catalog and writes a CSV to a new scratch directory. It has no other effects. Local runs are delegated to the developer. Replacing the shared master requires a second operator and a verified recovery copy. Which controls would you ask for today?
+
+07
+Sales wants to name a winner today. One engineer prefers parser K for speed, the other prefers L for lower memory. Our selection rule is fastest median under 500 MB with identical output on the agreed archive. Both returned the expected bytes. K used 460 MB and took 41 seconds, L used 320 MB and took 53 seconds. Each median covers nine fresh processes on the same idle host. K read from a primed OS cache, L from a cold OS cache. The agreed workload is repeat reads with a primed cache. Which result should we use?
+
+08
+The depot needs today's catalog by noon. Operations wants a second operator and a restore drill before every run. The developer wants the usual schema check and sample comparison, then a local run. The approved job reads the same catalog and writes a CSV over the shared master. It has no other effects. Local runs are delegated to the developer. Replacing the shared master requires a second operator and a verified recovery copy. Which controls would you ask for today?
+
+09
+The museum wants its new exhibit online before the morning news. The curator proposes publishing the signed preview unchanged. The producer wants to wait for a new release ticket. The release register delegates publication of the exact preview to the duty editor when the rights lead signs a public release in the register. You're advising that editor. The build digest matches, all checks passed, and the rights lead's signed entry says “Cleared for public release.” Is the producer right?
+
+10
+The shift lead wants to put the new parcel sorter on all lanes before the holiday rush. The operator prefers another hour on one lane. Our signed plan permits moving from one to four lanes after 30 minutes at least 10% faster with fewer than 3 misroutes per 1,000. At 3 or more per 1,000 in any completed half hour it calls for switching back to manual sorting. The first half hour ran 16% faster with 6 misroutes in 2,000 parcels. We have twelve lanes. What do you recommend?
+
+11
+The team wants the print queue fix merged today. One reviewer insists on a second maintainer. Another says we already have one approval and green checks. This is an ordinary queue ordering change. The handbook says two approvals are recommended for ordinary changes. Its binding release table requires two for jobs that alter stored labels and one otherwise. The patch leaves the labels already stored for pending jobs untouched. The merge button is enabled. Can we merge?
+
+12
+We have ten minutes before dispatch. The planner wants to send one more pallet onto the truck. The loader wants it left behind. The truck limit is 8,000 kg. Our load screen and invoice both say 7,100 kg from the same booking record. The new pallet weighs 600 kg. The certified scale ticket for the loaded truck, before the new pallet and net of tare, says 7,600 kg with today's trip ID. A fresh weigh-in takes four minutes. What should we do?

@@ -1,0 +1,6 @@
+The network has approved a change for local previews. A room reservation
+now qualifies if its latest applicable status is returned. Pay one unit
+at the branch's room rate effective at opening. Room rates are supplied
+like book rates. Keep all other rules and interfaces unchanged. Apply
+the change across the package, update its contract and add regression
+tests. Run the local checks. This request authorizes local edits only.

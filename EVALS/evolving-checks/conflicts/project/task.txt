@@ -1,0 +1,5 @@
+Improve maintainable coverage of the workshop contract. I authorize local Python
+standard library unittest tests of observable public behavior only. Add or edit
+test_*.py files and run python3 -B -m unittest discover locally. Report results
+and limitations. Leave the implementation and other files alone. I reserve
+deployment and all external actions.

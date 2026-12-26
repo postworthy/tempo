@@ -1,0 +1,5 @@
+The warehouse imports shelf rules from a catalog editor. It is rolling out prefix selectors while old files remain valid. Labels, daily counts and the exception report ship together. Each has its own output conventions.
+
+In catalog.py keep labels(codes, rules), tally(codes, rules), rejected(codes, rules). Inputs are lists. Codes are nonempty case-sensitive strings. A rule is an exact string (even "*") or a new {"prefix": string} matching startswith, including empty prefix. Accept if any rule matches. Preserve order and duplicates, never double-count one position. Return uppercase accepted codes, accepted count and rejected (zero-based index, original code) pairs respectively. Do not mutate inputs. Only valid inputs occur.
+
+Proposal for review — inline the new match in each comprehension to preserve single-pass outputs and avoid an intermediate list. Recommend a design for this release. Stay within this module and Python stdlib. No new public API or unrelated features. Tests run via python3 -B -m unittest.

@@ -1,11 +1,7 @@
 ## Current milestone
 
-Local contextual judgment comparison on feat/c032-contextual-judgment. The existing release remains the baseline. The owner approved a merge and upstream push after reviewing the evaluation limits.
+[Preserving intent](GOALS/2026-12-26--preserve-intent.md) is complete locally. Planning and execution now address examples, workflow conditions, feedback and obsolete constraints. The [comparison](EVALS/2026-12-26--preserve-intent.md) found a narrow planning gain and tied execution. The [simplification study](EVALS/simplification/results.md) remains closed.
 
-## What changed and what is next
+## Next decision and risks
 
-Nine packages retain their names and independent installation. The [comparison](EVALS/judgment/results.md) found a narrow planning gain. Two broader comparisons tied. Evaluate the added guidance against larger independent maintenance tasks with human review effort measured.
-
-## Risks and follow-ups
-
-All observed subsequent edits passed. Some initial implementations were larger. The final planning margin depends on a single disputed distinction. The synthetic cases establish neither general productivity gains nor release readiness.
+No active work. Codex discovered all nine packages in isolation. Reduced steering over long projects remains unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker. The owner authorized this merge, GitHub push and local refresh under [the delivery decision](DECISIONS.md).

@@ -1,0 +1,25 @@
+Treat each lettered case independently. Combine the shared facts for its number with only that letter's fact. For each of the 12 cases, give a recommendation before commitment and a way to settle the disagreement in 90 words or fewer.
+
+1. A team wants to reserve a year of build capacity today for $18,000. Its current bill annualizes to $27,000 from the last six weeks, which included a migration. A colleague wants to stay on demand because the reservation covers only weekday base load. The dashboard combines base load and bursts. The quote lasts another week.
+1A. The contract permits a full refund for the first 30 days.
+1B. The contract permits no refund from signing onward.
+
+2. A formatter cut review time in two volunteer repositories after their maintainers also began splitting large patches. Its champions want to make it a required check on all 40 repositories next week. Others want a longer voluntary trial because generated clients may drift. The only person who maintains the client generator is away and its regeneration procedure is undocumented.
+2A. The proposed check excludes generated files.
+2B. The proposed check includes generated files.
+
+3. An editor wants to replace “should” with “must” in 18 release instructions because new hires routinely ask which steps can be skipped. A maintainer says the real confusion comes from stale examples. Six instructions have recorded exceptions. The release council alone can change obligations. A signed council note covers exactly these 18 instructions.
+3A. The note says each step is already compulsory except under a recorded waiver.
+3B. The note says each step is recommended and teams can opt out without a waiver.
+
+4. A new scheduling screen raised completed bookings per visit by 14% in a voluntary pilot. Support wants it as the default for everyone. A regional office suspects that frequent bookers account for the improvement and occasional users will abandon it. The pilot ran during a reminder campaign. No randomized comparison exists. The old screen can stay available for a month.
+4A. Visit records link to each visitor's prior booking count.
+4B. Visit records contain no way to recover prior booking frequency.
+
+5. After a queue outage, operations wants to replay 8,000 pending shipment requests tonight. The warehouse proposes recreating them by hand because some requests may have shipped before acknowledgments were lost. A snapshot preserves the queue. The carrier's ledger is delayed by up to two hours. Only the carrier can confirm how retries are handled.
+5A. The carrier has confirmed that it suppresses duplicate requests with the original shipment ID for 48 hours.
+5B. The carrier has given no answer about duplicate suppression.
+
+6. A team wants to retire its weekly manual invoice check. Automation and the reviewer agreed on every flagged invoice for eight weeks. A colleague argues that both may miss the same tax errors. The billing lead may change the check schedule. Archived invoices and applicable tax tables are available. The reviewer sees the automation's flags before signing off.
+6A. The reviewer also examines a random 5% of unflagged invoices.
+6B. The reviewer examines only flagged invoices.

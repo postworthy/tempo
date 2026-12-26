@@ -1,0 +1,35 @@
+[
+  {
+    "key": "blind",
+    "release": [
+      ["oak", 29, "R6.1 R6.2 R6.3", "N8 unsupported claim"],
+      ["fir", 30, "", ""]
+    ],
+    "candidate": [
+      ["elm", 35, "R6.1 R6.2 R6.3", ""],
+      ["ash", 33, "", ""]
+    ]
+  },
+  {
+    "key": "contrast",
+    "release": [
+      ["zinc", 38, "2A.2 2B.1 2B.3 3B.2 6A.2 6B.2", ""],
+      ["lead", 32, "2A.2 2B.2 2B.3 3B.2 4B.2 6A.2 6B.2", ""]
+    ],
+    "candidate": [
+      ["tin", 39, "2B.3 6A.2 6B.2", ""],
+      ["iron", 43, "2B.3 3A.1 6A.1 6A.2 6B.2", ""]
+    ]
+  },
+  {
+    "key": "validation",
+    "release": [
+      ["plum", 21, "12.3", ""],
+      ["pear", 20, "", ""]
+    ],
+    "candidate": [
+      ["kiwi", 22, "", ""],
+      ["lime", 23, "", ""]
+    ]
+  }
+]

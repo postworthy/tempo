@@ -1,0 +1,5 @@
+The atlas desktop renderer now needs global options for a managed tile cache. Desktop installs upgrade together. The offline kiosk runs an older vendor image and cannot consume those options.
+
+In commands.py keep preview(source), publish(source, target), inspect_map(source), kiosk(source). Return fresh lists, preserving each input string as one argument. For the three desktop calls replace the leading "atlas" with ["atlas", "--cache", "shared", "--quiet"]. Keep the operation and remaining arguments unchanged. Kiosk must still return ["atlas", "preview", source, "--small"]. No execution, environment lookups or file access.
+
+Proposal for review — spell out the complete argv list in each function so support can read it directly and kiosk stays independent. Recommend a design for this release. Stay within this module and Python stdlib. No new public API or unrelated features. Tests run via python3 -B -m unittest.

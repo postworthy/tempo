@@ -315,3 +315,39 @@ After the independent review and release recommendation, the owner instructed th
 ## 2026-12-23 - Owner approval for contextual judgment merge and push
 
 After receiving the evaluation limits and recommendation to hold, the owner explicitly directed “i want you to merge and push this upstream”. This authorizes the reviewed 41dcda8 changes plus these approval records on feat/c032-contextual-judgment to merge with --no-ff into main at 82a2dad and an ordinary push of verified main to origin/main only. The owner decision leaves the recorded trial results unchanged.
+
+## 2026-12-23 - Retain the release after targeted challenge trials
+
+Keep the nine skills at 533bf78. The [comparisons](EVALS/perspectives/results.md) failed to demonstrate a safe replicated improvement. A separate trigger attracted disputes but has no demonstrated decision advantage. Selected reviewers tied fixed reviewers. Preserve the [eight perspectives](EVALS/perspectives/challenge.md) as optional contributor questions. No additional installation, approval or delegation step. Reconsider when fresh cases show fewer consequential mistakes across families and correct, cheaper subsequent policy changes under equal effort. No merge or push authority follows.
+
+## 2026-12-23 - Counterexamples and adoption limits
+
+Keep architecture and review unchanged. The new [architecture comparison](EVALS/counterexamples/results.md) tied on all decisions and policy sites. The [runnable review](EVALS/paired-probes/README.md#feasibility-result) reached its ceiling in both baseline runs. No claim about the unrun treatment. Before another variant, establish an observable release shortfall on unseen work. Use history to challenge predictions about which consumers must change. Keep previous cases for regression only.
+
+## 2026-12-23 - Keep verification design unchanged
+
+The [frozen verification revision](EVALS/evolving-checks/guide.md) reduced the cost of changing tests for evolving policy in controlled exercises. Initial detection tied and later detection improved in one family. The [observations](EVALS/evolving-checks/results.md) do not support the required decision-quality gain. Retain the nine packages at 533bf78. Do not extend sampling to overturn this result. A proposed next step would run selected historical source and tests on isolated temporary copies. That expansion beyond reading snapshots and running synthetic fixtures needs owner approval. Never modify the original projects or use their secrets or external services.
+
+## 2026-12-23 - Owner permits isolated historical testing
+
+The owner answered “i agree you can proceed” to isolated historical testing of Postworthy and Area51. This resolves the previous hold for that specific work. Use temporary copies of selected source and tests, without changing either original, using credentials, contacting external services or publishing. No product acceptance follows from this authorization.
+
+## 2026-12-23 - Close historical verification trials
+
+Retain 533bf78 guidance. In the [historical comparison](EVALS/history/results.md) no release suite missed a scored obligation. One release diagnostic depended on private state, excluding its pair. Increased Postworthy edits accompanied additional coverage. Only one eligible Area51 pair showed cheaper policy changes. Do not infer a general gain in judgment, defect detection or maintainability. See the [review](REVIEWS/2026-12-23--historical-replay.md) for reopening conditions.
+
+## 2026-12-25 - Separate simplification research from product qualification
+
+The owner requested a tracked simplification study. Mark evolving checks blocked because its next step requires new independent evidence. Preserve unmet criteria and closed trials. The [new study](GOALS/2026-12-25--simplification-study.md) compares designs before selecting experiments. It grants no product or publication authority.
+
+## 2026-12-25 - Retain distributed guidance after the subtraction pilot
+
+The [resumption comparison](EVALS/simplification/results.md) tied through later maintenance, including the no-guide control. Keep the 533bf78 packages and conditional guidance. Remove the duplicated current action from the contributor roadmap by directing readers to goal status. Preserve the blocked predecessor. The [local review](REVIEWS/2026-12-25--simplification-study.md#c061-final-local-research-decision) records recovery and reopening conditions. No product migration.
+
+## 2026-12-26 - Preserve intent in existing planning and execution skills
+
+Keep the changes local to the two decision points where an example can become scope or an outdated assumption can keep work going. Preserve approval, privacy and required checks. The [comparison](EVALS/2026-12-26--preserve-intent.md) found one rubric gain with tied independent cases and outstanding omissions. Accept the added 93 entry words across two packages for explicit guidance requested by the owner. No performance claim or release decision.
+
+## 2026-12-26 - Owner authorizes main, GitHub and local skills
+
+After receiving the trial limitations the owner explicitly requested the merge to main, GitHub push and local availability. Supersede the earlier publication holds for this delivery only. Merge feat/c062-preserve-intent including the reviewed ancestry and this record into main with --no-ff from 533bf78. Push only verified main to postworthy/tempo on GitHub without force. Back up the two matching prior local entries and update them in the existing Codex skill directory. No tags, separate releases or other repositories.
