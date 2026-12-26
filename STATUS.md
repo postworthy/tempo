@@ -1,7 +1,7 @@
 ## Current milestone
 
-[Preserving intent](GOALS/2026-12-26--preserve-intent.md) is active. Follow the goal for the current action. Prior [simplification results](EVALS/simplification/results.md) remain closed.
+[Preserving intent](GOALS/2026-12-26--preserve-intent.md) is complete locally. Planning and execution now address examples, workflow conditions, feedback and obsolete constraints. The [comparison](EVALS/2026-12-26--preserve-intent.md) found a narrow planning gain and tied execution. The [simplification study](EVALS/simplification/results.md) remains closed.
 
-## Risks
+## Next decision and risks
 
-The [verification investigation](GOALS/2026-12-23--evolving-checks.md) remains blocked on independent evidence of a release oversight. No merge or publication authorized.
+No active work. Check discovery in the intended host before any release. Reduced steering over long projects remains unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker. No merge or publication authorized.

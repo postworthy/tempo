@@ -343,3 +343,7 @@ The owner requested a tracked simplification study. Mark evolving checks blocked
 ## 2026-12-25 - Retain distributed guidance after the subtraction pilot
 
 The [resumption comparison](EVALS/simplification/results.md) tied through later maintenance, including the no-guide control. Keep the 533bf78 packages and conditional guidance. Remove the duplicated current action from the contributor roadmap by directing readers to goal status. Preserve the blocked predecessor. The [local review](REVIEWS/2026-12-25--simplification-study.md#c061-final-local-research-decision) records recovery and reopening conditions. No product migration.
+
+## 2026-12-26 - Preserve intent in existing planning and execution skills
+
+Keep the changes local to the two decision points where an example can become scope or an outdated assumption can keep work going. Preserve approval, privacy and required checks. The [comparison](EVALS/2026-12-26--preserve-intent.md) found one rubric gain with tied independent cases and outstanding omissions. Accept the added 93 entry words across two packages for explicit guidance requested by the owner. No performance claim or release decision.

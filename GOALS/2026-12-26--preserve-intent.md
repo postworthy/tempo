@@ -1,6 +1,6 @@
 # Goal: Preserve intent through changes in direction
 
-Status: active
+Status: completed
 Owner: Human Partner and AI Agent
 Risk: T1
 Updated: 2026-12-26
@@ -21,8 +21,8 @@ No new skill, mandatory report, source project edits, remote work or deployment.
   - Evidence: [Five new cases](../EVALS/scenarios.json). Prompt extraction, four evaluation tests and 23 fixtures passed.
 - [x] AC2 — Standalone planning and execution guidance and examples address these decisions. Compare fresh decisions against the prior version and report misses.
   - Evidence: [Fresh decisions and misses](../EVALS/2026-12-26--preserve-intent.md).
-- [ ] AC3 — Verify package boundaries, canonical checks, recovery and review.
-  - Evidence: pending
+- [x] AC3 — Verify package boundaries, canonical checks, recovery and review.
+  - Evidence: [Local review and verification](../REVIEWS/2026-12-26--preserve-intent.md).
 
 ## Authority Envelope
 
@@ -42,6 +42,7 @@ Follow [C062–C064](../PROPOSALS/2026-12-26--preserve-intent.md#acceptance-and-
 
 - C062 opened from b337d99. Earlier trials remain closed.
 - C063 compared planning and execution against the prior packages. No general advantage established.
+- C064 reviewed the local candidate and retained the observed limitations.
 
 ## Evidence
 
@@ -63,7 +64,7 @@ Improve existing decision points. Keep local project rules authoritative.
 
 ## Next Action
 
-- Review the candidate, verify the final tree and record limitations.
+- None. Local work complete. Release requires a separate decision.
 
 ## Pause Conditions
 
@@ -71,4 +72,4 @@ Stop affected work for unavailable evidence, authority conflicts or unsafe effec
 
 ## Outcomes
 
-Pending comparison.
+Two revised packages and five cases. No change to installed copies or claim of general improvement.
