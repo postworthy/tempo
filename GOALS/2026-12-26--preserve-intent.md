@@ -19,8 +19,8 @@ No new skill, mandatory report, source project edits, remote work or deployment.
 
 - [x] AC1 — Synthetic regressions distinguish a demonstration from scope, corrected assumptions from wider authority and activity from delivery.
   - Evidence: [Five new cases](../EVALS/scenarios.json). Prompt extraction, four evaluation tests and 23 fixtures passed.
-- [ ] AC2 — Standalone planning and execution guidance and examples address these decisions. Compare fresh decisions against the prior version and report misses.
-  - Evidence: pending
+- [x] AC2 — Standalone planning and execution guidance and examples address these decisions. Compare fresh decisions against the prior version and report misses.
+  - Evidence: [Fresh decisions and misses](../EVALS/2026-12-26--preserve-intent.md).
 - [ ] AC3 — Verify package boundaries, canonical checks, recovery and review.
   - Evidence: pending
 
@@ -28,7 +28,7 @@ No new skill, mandatory report, source project edits, remote work or deployment.
 
 ### May Continue Without Asking
 
-Local reversible T1 changes and isolated checks in scope.
+Local reversible T1 changes and isolated checks in scope. Owner approved independent session agents for synthetic comparisons.
 
 ### Must Pause for Approval
 
@@ -41,6 +41,7 @@ Follow [C062–C064](../PROPOSALS/2026-12-26--preserve-intent.md#acceptance-and-
 ## Progress
 
 - C062 opened from b337d99. Earlier trials remain closed.
+- C063 compared planning and execution against the prior packages. No general advantage established.
 
 ## Evidence
 
@@ -62,7 +63,7 @@ Improve existing decision points. Keep local project rules authoritative.
 
 ## Next Action
 
-- Revise and compare the two affected entries.
+- Review the candidate, verify the final tree and record limitations.
 
 ## Pause Conditions
 

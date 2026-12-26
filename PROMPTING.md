@@ -24,6 +24,16 @@ Name a skill, describe the observable outcome and set the boundaries. Include th
 
 > The new request adds public sharing to the private draft workflow. Separate it from the approved work. Explain the new risks and decisions, and wait for explicit approval before expanding access. Continue independent approved local checks.
 
+## When the example or plan is misleading
+
+> Use tempo-plan-goal. Every member should be able to renew a loan by phone. I'll demonstrate with a bicycle. The pilot requires a bike club account and a desktop confirmation. Plan how to prove the full promise with ordinary membership. Keep this to planning.
+
+A useful plan checks another loan type, preserves identity checks and shows how the caller knows the renewal took effect without switching devices.
+
+> Use tempo-execute-goal. We built three test harnesses for bulk imports. The vendor now sends one small file. Resume approved local work. Show what a clerk can import today, which assumptions have expired and the shortest way to verify the saved records. Keep the required audit check.
+
+> Correction to the last handoff. Every import must keep the source date, including the scheduled job. Only the manual importer is approved for edits. Check what this changes about earlier results and leave the next maintainer the rule and the remaining gap.
+
 ## Assess, improve and review
 
 > Use tempo-assess-codebase. Trace a policy change across two clients. Identify repeated decisions, intentional differences and the best opportunity to simplify. Show supporting locations. Read only.

@@ -12,18 +12,20 @@ authority, return the plan directly. Planning confers no approval to execute.
 
 ## Define success
 
-1. Describe who does what and the visible result. Identify the smallest
-   useful milestone, baseline and non-goals. Separate feasibility, functional
-   delivery, operational qualification and release. Keep outstanding obligations
-   visible when only one milestone is authorized.
-2. Give each outcome a stable label, observable check and evidence source.
-   Name a plausible shortcut that would disappoint the user and show
-   exactly which observation would reject it, even in a short plan.
-   For optimization, specify meaningful improvement and a reassessment point.
-3. Reconcile existing goals. Name what this plan extends, supersedes or defers,
-   which evidence carries over and why, and what reopens deferred work. Keep
-   one current next action for this workstream. Retire conflicting pointers
-   when authorized. Preserve history and respect stricter project rules.
+1. State who must finish what, through which interface and under what
+   conditions. Check the user's example against prior commitments. Does it
+   limit scope or demonstrate a broader promise? For a shared promise,
+   plan a check with a second ordinary case. Keep explicit exceptions narrow.
+2. Define the smallest useful milestone, baseline and exclusions. Give each
+   outcome a stable label, observable check and evidence source. Even in a
+   short plan, show how to reject a plausible shortcut. Could the user
+   finish without special setup, extra privileges or a different client?
+   For optimization, specify meaningful improvement and when to reassess.
+3. Separate feasibility, functional delivery, qualification and release.
+   Keep unmet obligations visible. Say which goals this extends or replaces,
+   which evidence still applies and why, and what reopens deferred work.
+   Follow stricter project rules. Retire stale pointers when authorized.
+   Preserve history and one current action per workstream.
 
 ## Choose how to learn
 
