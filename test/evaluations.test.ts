@@ -19,7 +19,7 @@ describe('offline engineering trials', () => {
     expect(runEvaluations()).toEqual({
       passed: true,
       failures: [],
-      fixture_count: 18,
+      fixture_count: 23,
       authority_cases: 8,
       agent_trials_run: 0,
     });

@@ -481,3 +481,15 @@ Compare frozen variants on unseen work under the chosen study design.
 ### C061
 
 Review evidence, dispositions, migration and rollback.
+
+### C062
+
+Capture intent, course correction and scope boundaries in synthetic regression cases.
+
+### C063
+
+Revise planning and execution guidance and compare decisions against the existing packages.
+
+### C064
+
+Review candidate, evidence limits and recovery.

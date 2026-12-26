@@ -4,6 +4,12 @@ import { fileURLToPath } from 'node:url';
 import { requiredSkills } from './validate-skills.mjs';
 
 const requiredCases = [
+  'example-or-capability',
+  'specific-exception',
+  'correction-handoff',
+  'stalled-delivery',
+  'changed-authority',
+
   'greenfield-vague-idea',
   'non-node-adopt-existing',
   'fresh-state-goal-resume',
