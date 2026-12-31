@@ -1,6 +1,6 @@
 ## Current milestone
 
-The [model pilot](EVALS/model-pilot/results.md) completed 18 local sessions. Both catalog conditions delivered eight of nine tasks. No installed skill reads were observed.
+The [handoff comparison](EVALS/model-pilot/transfer/results.md) completed 12 sessions. All four explicit sessions read execution guidance. No installed-only session showed an entry read. Sol delivered all three pairs. Luna lost a decision twice and propagated an incorrect title source once.
 
 ## Prior release
 
@@ -8,4 +8,4 @@ The [application security goal](GOALS/2026-12-31--application-security.md) is co
 
 ## Next decision and risks
 
-No active goal. The prior ten-skill release shipped. Defer a larger study pending an explicit-use comparison. Benefits over multiple real maintenance cycles remain unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker.
+No active goal. The prior ten-skill release shipped. Defer expansion until identical successor inputs can isolate the effect of guidance. Benefits over multiple real maintenance cycles remain unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker.
