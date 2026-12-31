@@ -565,3 +565,11 @@ Prepare the activation and handoff comparison with independent consumer checks.
 ### C082
 
 Measure repository transfers, observed guidance use and limits.
+
+### C083
+
+Prepare a longitudinal comparison of one-time onboarding and continued guidance.
+
+### C084
+
+Measure skill use, handoffs and delivery after context transitions.
