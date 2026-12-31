@@ -1,0 +1,1 @@
+The board approves integrating the digest in the next goal. Direct jobs.run and dispatch.run must include a digest list, including when empty. An agreement now waives the extra waiting period only for held items after written release (waiver=True). This waiver never overrides holds, freezes, the original deadline or an absolute lock. The flag is set only after release.
