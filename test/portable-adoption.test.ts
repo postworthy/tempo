@@ -88,6 +88,22 @@ describe('offline skills-only installation', () => {
     expect(snapshot(target)).toEqual(before);
   });
 
+  it('adds application security without updating a customized execution skill', () => {
+    const { target, run } = fixture();
+    const existing = 'tempo-execute-goal';
+    const added = 'tempo-application-security';
+    expect(run('--skill', existing).status).toBe(0);
+    const path = join(target, existing, 'SKILL.md');
+    writeFileSync(path, readFileSync(path, 'utf8') + '\nLocal handoff policy.\n');
+    const before = snapshot(join(target, existing));
+    expect(run('--skill', added).status).toBe(0);
+    expect(snapshot(join(target, existing))).toEqual(before);
+    expect(snapshot(join(target, added))).toEqual(snapshot(join(source, added)));
+    const installed = snapshot(target);
+    expect(run().status).toBe(1);
+    expect(snapshot(target)).toEqual(installed);
+  });
+
   it('rejects old adoption options, missing targets, duplicates, invalid and unknown names', () => {
     const { root, run } = fixture();
     const before = snapshot(root);

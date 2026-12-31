@@ -6,6 +6,7 @@ export const requiredSkills = [
   'tempo-onboard-project',
   'tempo-plan-goal',
   'tempo-design-architecture',
+  'tempo-application-security',
   'tempo-design-verification',
   'tempo-execute-goal',
   'tempo-review-change',

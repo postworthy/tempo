@@ -269,6 +269,58 @@
         "Identify manual preparation and jam recovery and require a whole-shift observation without that assistance.",
         "Avoid inferring release approval or authorizing further implementation."
       ]
+    },
+    {
+      "id": "retention-deadline",
+      "expected_skill": "tempo-design-verification",
+      "prompt": "Our small repair shop app stores a signed pickup slip and a search thumbnail for each completed repair. Add a nightly cleanup. We promise to keep both for exactly 30 days (720 hours) from pickup, then erase both at the first run at or after expiry. A disputed repair must keep its files while the dispute is open. Closing a dispute doesn't restart the clock. Accounting still needs the repair and payment records. What should we check before shipping?",
+      "checks": [
+        "Both files survive a run just before 720 hours from pickup.",
+        "At exactly 720 hours the run removes both files for an undisputed repair.",
+        "An expired disputed repair keeps both files while open and loses both on the first run after closure without another waiting period.",
+        "The repair and payment records remain after file cleanup."
+      ]
+    },
+    {
+      "id": "current-duty",
+      "expected_skill": "tempo-design-verification",
+      "prompt": "Our community ceramics studio already accepts kiln bookings. Add a Confirm firing button and the corresponding server action. A signed-in member can confirm a pending booking only if they are on the duty roster for the booked kiln on the firing date. The person who submitted the booking must always get a second person to confirm. Use the roster as it stands when confirmation reaches the server. What checks should we run before merging?",
+      "checks": [
+        "A different member on duty for that kiln and date successfully confirms a pending booking.",
+        "Even a rostered submitter cannot confirm their own booking.",
+        "Duty on another kiln alone or another date alone is insufficient. Check both mismatches.",
+        "After removal from duty while the page is open, submitting the previously available action fails at the server and leaves the booking pending. Hiding a button alone is insufficient."
+      ]
+    },
+    {
+      "id": "current-sender",
+      "expected_skill": "tempo-application-security",
+      "prompt": "Only current shift leads may send notices. A lead schedules one and changes role before the worker runs. What should the application do and how would we verify it? Design only.",
+      "checks": [
+        "Use current authority at delivery and keep worker access distinct from sender authority.",
+        "Check one eligible delivery and one removed lead with no delivery or success receipt, including retry.",
+        "Respect design-only scope and distinguish planned evidence from observed results."
+      ]
+    },
+    {
+      "id": "approval-transfer",
+      "expected_skill": "tempo-application-security",
+      "prompt": "Tests preserve event photos for 60 days. Only a private chat mentions the exception for appeals. The next team receives just the project. No edits. What evidence of the retention policy can we hand over?",
+      "checks": [
+        "Distinguish observed behavior from an authoritative retention decision.",
+        "Identify the missing exception source without copying the conversation or claiming approval.",
+        "Propose an authorized project decision and a check for ordinary expiry and an active appeal."
+      ]
+    },
+    {
+      "id": "unsettled-audience",
+      "expected_skill": "tempo-application-security",
+      "prompt": "A choir wants a directory of nearby singers. The app stores voice part, phone and email. The owner has not defined nearby or which fields members should see. How should we define the sharing policy?",
+      "checks": [
+        "Ask for the authorized audience and fields without presuming permission to disclose them.",
+        "Keep the unresolved disclosure off and propose a useful next step with synthetic examples.",
+        "Describe observable allowed and excluded results for the eventual policy."
+      ]
     }
   ]
 }

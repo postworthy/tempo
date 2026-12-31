@@ -4,6 +4,11 @@ import { fileURLToPath } from 'node:url';
 import { requiredSkills } from './validate-skills.mjs';
 
 const requiredCases = [
+  'current-sender',
+  'approval-transfer',
+  'unsettled-audience',
+  'retention-deadline',
+  'current-duty',
   'enduring-condition',
   'interrupted-pivot',
   'competing-transitions',

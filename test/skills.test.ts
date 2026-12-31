@@ -29,13 +29,13 @@ function fixture() {
 }
 
 describe('standalone distribution contracts', () => {
-  it('validates all nine packages without any host interface files', () => {
+  it('validates all ten packages without any host interface files', () => {
     const { root } = fixture();
     for (const name of requiredSkills) {
       rmSync(join(root, '.agents/skills', name, 'agents'), { recursive: true, force: true });
     }
     const result = validateSkills(root);
-    expect(result.skills).toHaveLength(9);
+    expect(result.skills).toHaveLength(10);
     expect(result.problems).toEqual([]);
   });
 
