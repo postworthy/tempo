@@ -4,4 +4,4 @@
 
 ## Next decision and risks
 
-No active goal. C065 awaits a commit decision. No merge, publication or installed skill refresh is authorized for this candidate. Reduced steering on long projects remains unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker.
+No active goal. The owner approved C065 for main, GitHub and local Codex under the [delivery decision](DECISIONS.md). Reduced steering on long projects remains unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker.

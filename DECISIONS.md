@@ -355,3 +355,7 @@ After receiving the trial limitations the owner explicitly requested the merge t
 ## 2026-12-31 - Keep enduring rules separate from permission to act
 
 Prepare C065 locally. Planning checks surviving decisions and the full cost of a workflow. Architecture tests competing transitions. Execution replaces stale instructions and proposes wording when shared edits lack approval. Review distinguishes a completed milestone from a wider promise. These changes add 126 words across four entries and no workflow, required artifact or delegation step. The [trial](EVALS/2026-12-31--cross-goal-intent.md) supports a concrete planning clarification and exposed a permission ambiguity. Retain the tied guidance as explicit decision cues, with no claim of better performance. Reconsider the added text if fresh comparisons show extra ceremony or loss of scope control.
+
+## 2026-12-31 - Deliver C065 to GitHub and local Codex
+
+The owner approved committing, pushing upstream and updating local skills after reviewing the wording. This supersedes the preparation boundary for C065 only. Merge the reviewed feature branch into main with --no-ff. Verify main and push only main to postworthy/tempo without force. Back up the four unchanged baseline entries before refreshing them from verified main. Preserve other installed files. No tags or other repositories.
