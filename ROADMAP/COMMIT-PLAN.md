@@ -573,3 +573,11 @@ Prepare a longitudinal comparison of one-time onboarding and continued guidance.
 ### C084
 
 Measure skill use, handoffs and delivery after context transitions.
+
+### C085
+
+Preserve explicit project preferences and distinguish data sources in verification.
+
+### C086
+
+Check authorization, transfer and independent evidence in fresh sessions.
