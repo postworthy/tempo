@@ -25,6 +25,9 @@ and their required timing. Designing a check grants no authority to run it.
    must be exercised. Turn recurring critical checks into reproducible
    acceptance operations when implementation is authorized.
 
+For protected operations, pair an allowed result with the nearest denial.
+Check final effects under the applicable policy, including delayed work.
+
 ## Sequence the evidence
 
 Run focused checks during authorized iteration. Group related changes before

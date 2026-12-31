@@ -44,6 +44,11 @@ project conventions without requiring a particular record format.
    documentation and recovery. For consequential changes consult
    [review-checklist.md](references/review-checklist.md).
 
+When a change affects a protection, trace the approved rule to its
+enforcement and evidence. Can the recipient recover that rule? For
+consequential changes consider an authorized independent review with
+tempo-application-security if available. Never assume delegation rights.
+
 ## Deliver a decision
 
 Lead with blocking findings by severity. Give the location, evidence,

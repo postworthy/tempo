@@ -44,6 +44,16 @@ A useful plan checks another loan type, preserves identity checks and shows how 
 
 > Use tempo-review-change. Local sync passed. The first upload and recovery still require an office assistant. Which milestone can close and what would prove independent field operation?
 
+## Keep a protection through a handoff
+
+> Use tempo-application-security. Only current coordinators may send reminders. A coordinator can queue one and leave before it runs. Define the acceptance evidence for delivery and cancellation. No edits.
+
+> Use tempo-execute-goal. Implement the approved reminder change locally. Only the project folder goes to the next team. Check that they can recover the approved rule and its test. Keep private conversations out of the project.
+
+For a consequential change, give a separately authorized reviewer the policy and candidate evidence first.
+
+> Use tempo-application-security for an independent read-only pass. State the expected effects before considering the author's explanation. Which claims are supported by the supplied results? Which need an owner decision?
+
 ## Assess, improve and review
 
 > Use tempo-assess-codebase. Trace a policy change across two clients. Identify repeated decisions, intentional differences and the best opportunity to simplify. Show supporting locations. Read only.

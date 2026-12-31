@@ -23,6 +23,10 @@ in scope. Match depth to the cost of reversing the decision.
   must survive a retry. Remove redundant state only if no valid distinction
   disappears.
 
+When trust changes, locate the enforcement point and minimize privileges
+and data crossing it. If available, use tempo-application-security for
+unsettled protection requirements.
+
 ## Compare designs
 
 Compare the smallest local extension with its strongest credible rival under

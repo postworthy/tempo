@@ -59,6 +59,11 @@ failures, expensive checks or coordinated work.
    Recheck affected consumers, plans and evidence. Flag work outside
    scope without starting it.
 
+After changing access or data handling, check the allowed and denied
+effects against the approved rule. Use tempo-application-security if
+available for deeper guidance. Confirm the next maintainer can find the
+decision and evidence within the material they will receive.
+
 ## Leave one current handoff
 
 At meaningful changes, blockers and before yielding, update the existing
