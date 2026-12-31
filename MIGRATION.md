@@ -2,6 +2,16 @@
 
 Existing starter projects can keep their application, tooling, instructions, hooks, history and checks. The five original skill names remain available. Architecture design, verification design, codebase assessment and system refactoring are new independent choices.
 
+## Add application security to an existing installation
+
+To keep your existing nine skills unchanged and add only the specialist, run this from the new checkout with an existing skills directory.
+
+```bash
+bash scripts/install-portable.sh --target "/path/to/skills" --skill tempo-application-security
+```
+
+The new guidance inside other skills requires updating those packages separately. The installer stops on differing same-name folders. Compare in an empty directory first and preserve customizations. Removing the specialist from discovery leaves the other skills usable.
+
 ## Adopt incrementally
 
 1. Record the Tempo revision you rely on, local skill customizations and where your agent loads skills. Preserve a recoverable copy of the existing installation in a private location outside skill discovery.

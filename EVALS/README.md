@@ -1,6 +1,6 @@
 # Evaluating Tempo
 
-`pnpm eval` checks the offline scenario inventory, coverage of nine skills,
+`pnpm eval` checks the offline scenario inventory, coverage of ten skills,
 an unrelated request and eight authority cases against maintainer guidance.
 Its `passed` flag measures fixture integrity. It runs zero agent trials and
 cannot establish correct routing, instruction following or software quality.
@@ -90,3 +90,7 @@ Use the [decision selector and matched comparisons](perspectives/README.md#use-t
 The [architecture counterexample results](counterexamples/results.md) show a ceiling on written decisions. For an independent check with actual consumers and hidden failures, see the [paired-probe protocol](paired-probes/README.md).
 
 The [evolving checks comparison](evolving-checks/results.md) separates test maintenance cost from detection of incorrect implementations.
+
+The [application security comparison](application-security/README.md) includes a local report exercise, later maintenance, two decision cases and a research-only specialist prototype.
+
+The [product qualification record](application-security/product.md) separates the ten-skill candidate from the earlier experiments and describes optional follow-up during real maintenance.
