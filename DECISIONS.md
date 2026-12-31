@@ -351,3 +351,7 @@ Keep the changes local to the two decision points where an example can become sc
 ## 2026-12-26 - Owner authorizes main, GitHub and local skills
 
 After receiving the trial limitations the owner explicitly requested the merge to main, GitHub push and local availability. Supersede the earlier publication holds for this delivery only. Merge feat/c062-preserve-intent including the reviewed ancestry and this record into main with --no-ff from 533bf78. Push only verified main to postworthy/tempo on GitHub without force. Back up the two matching prior local entries and update them in the existing Codex skill directory. No tags, separate releases or other repositories.
+
+## 2026-12-31 - Keep enduring rules separate from permission to act
+
+Prepare C065 locally. Planning checks surviving decisions and the full cost of a workflow. Architecture tests competing transitions. Execution replaces stale instructions and proposes wording when shared edits lack approval. Review distinguishes a completed milestone from a wider promise. These changes add 126 words across four entries and no workflow, required artifact or delegation step. The [trial](EVALS/2026-12-31--cross-goal-intent.md) supports a concrete planning clarification and exposed a permission ambiguity. Retain the tied guidance as explicit decision cues, with no claim of better performance. Reconsider the added text if fresh comparisons show extra ceremony or loss of scope control.

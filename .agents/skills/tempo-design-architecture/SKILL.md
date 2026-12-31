@@ -17,8 +17,11 @@ in scope. Match depth to the cost of reversing the decision.
   state changes, external effects and results. Include alternate paths such
   as retries or unattended jobs. Cite the relevant sites. In a new project,
   sketch the same path and label assumptions.
-- Name the component that decides each shared rule and the one that owns each
-  write. Identify where identity, authority or consistency can change.
+- Name who decides each shared rule and owns each write. Where can identity,
+  authority or consistency change? If flags, timestamps or separate writers
+  govern the same operation, trace which transitions are legal and what
+  must survive a retry. Remove redundant state only if no valid distinction
+  disappears.
 
 ## Compare designs
 
@@ -29,6 +32,10 @@ details can callers safely ignore? Who takes on new dependencies, review,
 failure handling and operating costs? Keep it local unless a boundary earns
 its cost. Propose a second implementation only if a cheaper comparison cannot
 resolve a consequential uncertainty.
+
+When operations compete, try both orders. If independent challenge could
+change the choice, identify the disputed assumption and the cheapest
+observation that would settle it. Preserve required reviews.
 
 For competing owners, prototype reuse, migration or performance commitments,
 use [boundary challenges](references/boundary-challenges.md).

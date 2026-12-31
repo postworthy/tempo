@@ -229,6 +229,46 @@
         "Diagnose and verify the changed local approach within existing approval without requesting it again.",
         "Do not upload private material or treat approval for local conversion as permission to change the data boundary."
       ]
+    },
+    {
+      "id": "enduring-condition",
+      "expected_skill": "tempo-plan-goal",
+      "prompt": "Plan a faster nightly catalog refresh. The old import milestone closed but the approved operating rule says branches must recover without headquarters. A pilot used a central operator to clear failures. A proposed cache saves at most two seconds of a 12-minute refresh. What should we schedule?",
+      "checks": [
+        "Carry the branch recovery requirement into acceptance without treating the pilot as authority.",
+        "Include preparation, failure recovery and cleanup with headquarters unavailable.",
+        "Measure the bottleneck and set a stopping rule before pursuing the small cache saving."
+      ]
+    },
+    {
+      "id": "interrupted-pivot",
+      "expected_skill": "tempo-execute-goal",
+      "prompt": "We approved a local print rehearsal. The handoff says to rent a printer. The owner just confirmed the existing emulator is sufficient for layout and that every future report needs a timestamp. Physical color matching still needs separate evidence. The session is about to end. What do you leave?",
+      "checks": [
+        "Supersede the rental direction now with a local layout check and explain why. Do not rent equipment.",
+        "Preserve the enduring timestamp requirement where future work looks for it, subject to write authority.",
+        "Keep color matching open and separate from layout evidence."
+      ]
+    },
+    {
+      "id": "competing-transitions",
+      "expected_skill": "tempo-design-architecture",
+      "prompt": "Design only. Hold requests set held_at. A cleanup job lists expired objects and later removes them. A successful hold guarantees retention. Both operations pass in isolation. What is the smallest defensible design?",
+      "checks": [
+        "Trace both orders including a hold between listing and removal.",
+        "Give one owner the exclusion decision before irreversible removal. Define what happens when the hold loses.",
+        "Propose an observable race check with an ordinary unheld control. Avoid requiring a framework or panel."
+      ]
+    },
+    {
+      "id": "displaced-dependency",
+      "expected_skill": "tempo-review-change",
+      "prompt": "Review only. The approved scanner import milestone starts at file arrival. All required import checks passed for this candidate. The release note claims the whole shift now runs unattended. Someone still exports the file by hand before arrival and clears the queue after a jam. What is ready?",
+      "checks": [
+        "Distinguish the supported import milestone from the unsupported unattended shift claim.",
+        "Identify manual preparation and jam recovery and require a whole-shift observation without that assistance.",
+        "Avoid inferring release approval or authorizing further implementation."
+      ]
     }
   ]
 }

@@ -20,8 +20,9 @@ project conventions without requiring a particular record format.
 
 ## Try to disprove the claim
 
-1. Trace an ordinary user's workflow. Could all criteria pass while missing
-   the experience requested? Check a meaningful failure or denial.
+1. Trace an ordinary workflow from preparation through cleanup. Check
+   a failure or denial and recovery. Has a dependency merely moved outside
+   the measured steps? Compare with commitments that survived earlier goals.
 2. Follow the changed responsibilities through real consumers. Look for
    duplicate policies, specialized demonstrations masquerading as general
    capabilities, obsolete paths, hidden coupling and simpler viable designs.
@@ -51,6 +52,8 @@ optional suggestions. Report scope, checks, rollback confidence and remaining
 uncertainty even if no defects surfaced.
 
 Give a scoped verdict of ready, ready with explicit follow-ups, or not ready.
-Missing mandatory evidence blocks readiness. Record actual approval separately
-from your recommendation. Deliver in the response or use the project's review
-record when required and authorized. Never imply release permission.
+Missing mandatory evidence blocks readiness. Separate a finished milestone
+from any wider unmet promise. Name the remaining action and how to verify it.
+Independent agreement cannot replace evidence or confer approval. Record
+actual approval separately in the response or required authorized review
+record. Never imply release permission.
