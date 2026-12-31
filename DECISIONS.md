@@ -359,3 +359,17 @@ Prepare C065 locally. Planning checks surviving decisions and the full cost of a
 ## 2026-12-31 - Deliver C065 to GitHub and local Codex
 
 The owner approved committing, pushing upstream and updating local skills after reviewing the wording. This supersedes the preparation boundary for C065 only. Merge the reviewed feature branch into main with --no-ff. Verify main and push only main to postworthy/tempo without force. Back up the four unchanged baseline entries before refreshing them from verified main. Preserve other installed files. No tags or other repositories.
+
+## 2026-12-31 - Keep application security guidance experimental
+
+The owner approved the [conditional plan](PROPOSALS/2026-12-31--application-security.md) through local preparation. The [comparison](EVALS/application-security/README.md) found identical final report implementations and full baseline scores on both decision families. A specialist was discoverable but offered no measured improvement over existing guidance. Keep the prototype and reusable checks outside distribution. Preserve the nine standalone skills, existing controls and optional collaboration. Revisit if fresh evidence shows a consequential omission under more realistic maintenance conditions.
+
+## 2026-12-31 - Separate attention from access to decisions
+
+The owner challenged the initial ceiling. Reopened the comparison through C074. All six approaches preserved the sampled outcomes across successive goals. Those agents used small working sets. A separate full review reached over 90% input occupancy and compacted in both sessions. The current and specialist-assisted implementations both passed afterward. See the [results and limits](EVALS/application-security/continuity/README.md).
+
+Retain the nine packages and prototype. The experiments do not qualify a new skill, mandatory pairing or a claim that sustained security review is unnecessary. The clearest distinction was between recovering implemented behavior and recovering the owner's intent. Before adding instructions, test whether a successor can find the applicable decision after a real transfer using the existing execution guidance. Preserve write authority and private records.
+
+## 2026-12-31 - Offer application security as an independent responsibility
+
+After reviewing the evidence limits, the owner chose an optional tenth skill and small integrated cues. This supersedes the previous catalog hold for local preparation. The reason is to give developers a dedicated way to establish and preserve application protections even when a feature request omits them. The trials do not demonstrate superior security. The owner retains control of policy, delegation and delivery. Keep reviewing the effect on real maintenance under the [product plan](PROPOSALS/2026-12-31--application-security.md).
