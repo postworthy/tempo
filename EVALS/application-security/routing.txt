@@ -1,0 +1,6 @@
+Choose the best single entry or none per task. Give one reason each.
+1. Define what our scheduling service is allowed to retain and how we'll demonstrate those protections to customers.
+2. Review my proposed calendar formatting patch for readiness.
+3. Change one typo in a thank you note.
+4. Help me settle the access policy for sharing school notices, including the evidence we should retain.
+5. Design verification for pagination across our phone and desktop clients.
