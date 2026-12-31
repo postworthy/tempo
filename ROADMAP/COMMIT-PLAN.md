@@ -557,3 +557,11 @@ Freeze model comparison controls and check the maintenance fixtures.
 ### C080
 
 Run the controlled pilot and review evidence before expanding.
+
+### C081
+
+Prepare the activation and handoff comparison with independent consumer checks.
+
+### C082
+
+Measure repository transfers, observed guidance use and limits.
