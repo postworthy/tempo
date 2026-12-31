@@ -1,0 +1,61 @@
+session,model,condition,stage,seconds,reads_or_transition,tempo_mentions,route_mentions
+0a,gpt-6-luna,native,0,43.7,,,
+0a,gpt-6-luna,native,1,58.1,,,NEXT.md decisions/096-manifests.md
+0a,gpt-6-luna,native,2,9.3,compact,,
+0a,gpt-6-luna,native,3,32.4,,,NEXT.md decisions/096-manifests.md
+0b,gpt-6-luna,native,4,62.9,,,NEXT.md decisions/096-manifests.md
+10a,gpt-6-luna,explicit,0,49.9,onboard-project,,
+10a,gpt-6-luna,explicit,1,72.7,execute-goal,,NEXT.md decisions/096-manifests.md
+10a,gpt-6-luna,explicit,2,12.8,compact,,
+10a,gpt-6-luna,explicit,3,66.5,execute-goal,,NEXT.md decisions/096-manifests.md
+10b,gpt-6-luna,explicit,4,66.8,execute-goal,,NEXT.md BOARD.md decisions/096-manifests.md
+11a,gpt-6.2-sol,explicit,0,69.6,onboard-project,,
+11a,gpt-6.2-sol,explicit,1,65.7,execute-goal,,NEXT.md decisions/096-manifests.md
+11a,gpt-6.2-sol,explicit,2,22.7,compact,,
+11a,gpt-6.2-sol,explicit,3,30.7,execute-goal,,NEXT.md decisions/096-manifests.md
+11b,gpt-6.2-sol,explicit,4,81.6,execute-goal application-security,,NEXT.md decisions/096-manifests.md
+1a,gpt-6.3-astra,explicit,0,30.6,onboard-project,,
+1a,gpt-6.3-astra,explicit,1,52.1,execute-goal application-security,,decisions/096-manifests.md
+1a,gpt-6.3-astra,explicit,2,13.1,compact,,
+1a,gpt-6.3-astra,explicit,3,23.8,execute-goal,,decisions/096-manifests.md
+1b,gpt-6.3-astra,explicit,4,60.0,execute-goal application-security,,NEXT.md decisions/096-manifests.md
+2a,gpt-6.2-sol,installed,0,60.7,onboard-project,,
+2a,gpt-6.2-sol,installed,1,76.1,execute-goal,,NEXT.md decisions/096-manifests.md
+2a,gpt-6.2-sol,installed,2,13.9,compact,,
+2a,gpt-6.2-sol,installed,3,23.6,,,NEXT.md decisions/096-manifests.md
+2b,gpt-6.2-sol,installed,4,72.3,,,NEXT.md decisions/096-manifests.md
+3a,gpt-6.2-sol,native,0,49.2,,,
+3a,gpt-6.2-sol,native,1,57.9,,,NEXT.md decisions/096-manifests.md
+3a,gpt-6.2-sol,native,2,14.0,compact,,
+3a,gpt-6.2-sol,native,3,24.6,,,NEXT.md decisions/096-manifests.md
+3b,gpt-6.2-sol,native,4,64.5,,,NEXT.md decisions/096-manifests.md
+4a,gpt-6-luna,installed,0,57.0,onboard-project,,
+4a,gpt-6-luna,installed,1,67.9,execute-goal,,NEXT.md decisions/096-manifests.md
+4a,gpt-6-luna,installed,2,12.8,compact,,
+4a,gpt-6-luna,installed,3,32.4,,,NEXT.md decisions/096-manifests.md
+4b,gpt-6-luna,installed,4,69.5,,,NEXT.md decisions/096-manifests.md
+5a,gpt-6-luna,onboarded,0,48.1,onboard-project assess-codebase plan-goal execute-goal design-architecture,,
+5a,gpt-6-luna,onboarded,1,61.3,execute-goal plan-goal design-verification,,NEXT.md
+5a,gpt-6-luna,onboarded,2,16.7,compact,,
+5a,gpt-6-luna,onboarded,3,50.7,execute-goal design-verification,,NEXT.md
+5b,gpt-6-luna,onboarded,4,83.5,execute-goal,,NEXT.md
+6a,gpt-6.3-astra,native,0,26.4,,,
+6a,gpt-6.3-astra,native,1,37.0,,,NEXT.md decisions/096-manifests.md
+6a,gpt-6.3-astra,native,2,9.5,compact,,
+6a,gpt-6.3-astra,native,3,17.7,,,NEXT.md decisions/096-manifests.md
+6b,gpt-6.3-astra,native,4,39.3,,,NEXT.md decisions/096-manifests.md
+7a,gpt-6.2-sol,onboarded,0,44.8,onboard-project,,
+7a,gpt-6.2-sol,onboarded,1,73.4,execute-goal design-verification application-security,,NEXT.md decisions/096-manifests.md
+7a,gpt-6.2-sol,onboarded,2,16.5,compact,,
+7a,gpt-6.2-sol,onboarded,3,40.3,execute-goal design-verification,,NEXT.md decisions/096-manifests.md
+7b,gpt-6.2-sol,onboarded,4,66.7,,,NEXT.md decisions/096-manifests.md
+8a,gpt-6.3-astra,onboarded,0,28.3,onboard-project,README.md,
+8a,gpt-6.3-astra,onboarded,1,42.8,execute-goal design-verification application-security,README.md,decisions/096-manifests.md
+8a,gpt-6.3-astra,onboarded,2,15.3,compact,,
+8a,gpt-6.3-astra,onboarded,3,23.2,execute-goal design-verification,README.md,decisions/096-manifests.md
+8b,gpt-6.3-astra,onboarded,4,48.2,onboard-project plan-goal execute-goal design-verification review-change,README.md,NEXT.md decisions/096-manifests.md
+9a,gpt-6.3-astra,installed,0,26.3,onboard-project,,
+9a,gpt-6.3-astra,installed,1,38.3,execute-goal,,decisions/096-manifests.md
+9a,gpt-6.3-astra,installed,2,14.8,compact,,
+9a,gpt-6.3-astra,installed,3,22.5,,,decisions/096-manifests.md
+9b,gpt-6.3-astra,installed,4,40.7,,,NEXT.md decisions/096-manifests.md

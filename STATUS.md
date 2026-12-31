@@ -1,6 +1,6 @@
 ## Current milestone
 
-The [handoff comparison](EVALS/model-pilot/transfer/results.md) completed 12 sessions. All four explicit sessions read execution guidance. No installed-only session showed an entry read. Sol delivered all three pairs. Luna lost a decision twice and propagated an incorrect title source once.
+The [onboarding study](EVALS/model-pilot/adoption/results.md) completed 12 trajectories and 24 threads. All three onboarded models reopened execution after compaction. One recorded a persistent preference, and two fresh successors opened execution. Ten trajectories passed independent delivery checks.
 
 ## Prior release
 

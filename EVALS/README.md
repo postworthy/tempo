@@ -1,5 +1,7 @@
 # Evaluating Tempo
 
+See the [onboarding study](model-pilot/adoption/results.md) for a one-time instruction across compaction and transfer.
+
 See the [pilot results](model-pilot/results.md) for matched maintenance runs across three models.
 See the [handoff comparison](model-pilot/transfer/results.md) for natural selection and explicit invocation across fresh sessions.
 
