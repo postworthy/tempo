@@ -549,3 +549,11 @@ Integrate security decisions into existing skills without requiring siblings.
 ### C078
 
 Qualify the ten-package candidate and record limits and recovery.
+
+### C079
+
+Freeze model comparison controls and check the maintenance fixtures.
+
+### C080
+
+Run the controlled pilot and review evidence before expanding.
