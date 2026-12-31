@@ -1,6 +1,6 @@
 ## Current milestone
 
-The [onboarding study](EVALS/model-pilot/adoption/results.md) completed 12 trajectories and 24 threads. All three onboarded models reopened execution after compaction. One recorded a persistent preference, and two fresh successors opened execution. Ten trajectories passed independent delivery checks.
+The [preference and evidence trials](EVALS/model-pilot/preferences.md) cover onboarding and verification changes. Both models preserved scoped preferences. Only one of two fresh readers recovered the Tempo preference when guide edits were optional. The earlier [onboarding study](EVALS/model-pilot/adoption/results.md) measured skill use after compaction.
 
 ## Prior release
 

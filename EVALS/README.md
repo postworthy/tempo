@@ -1,5 +1,7 @@
 # Evaluating Tempo
 
+See the [preference and evidence trials](model-pilot/preferences.md) for the two guidance revisions.
+
 See the [onboarding study](model-pilot/adoption/results.md) for a one-time instruction across compaction and transfer.
 
 See the [pilot results](model-pilot/results.md) for matched maintenance runs across three models.
