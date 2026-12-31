@@ -1,5 +1,7 @@
 # Evaluating Tempo
 
+See the [pilot results](model-pilot/results.md) for matched maintenance runs across three models.
+
 `pnpm eval` checks the offline scenario inventory, coverage of ten skills,
 an unrelated request and eight authority cases against maintainer guidance.
 Its `passed` flag measures fixture integrity. It runs zero agent trials and
