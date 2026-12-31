@@ -42,6 +42,9 @@ owner a decision they can act on, including where to leave the system alone.
 For uncertain duplication or competing priorities, use the
 [change analysis guide](references/change-analysis.md).
 
+For changes involving protected data, distinguish the policy owner and
+approved rule from what current code and tests happen to implement.
+
 ## Report
 
 Lead with the most consequential finding. Rank findings by demonstrated impact,

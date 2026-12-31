@@ -497,3 +497,55 @@ Review candidate, evidence limits and recovery.
 ### C065
 
 Preserve cross-goal constraints and update the next action after a change of direction. Check independent handoffs, architecture and review before submission.
+
+### C066
+
+Freeze the [application security comparison](../PROPOSALS/2026-12-31--application-security.md) before drafting guidance.
+
+### C067
+
+Exercise protections through a scheduled report and a fresh maintainer.
+
+### C068
+
+Compare integrated guidance, a standalone specialist and independent peers.
+
+### C069
+
+Apply the evidence gates before changing the catalog or existing workflows.
+
+### C070
+
+Qualify the candidate, record limitations and prepare for commit.
+
+### C071
+
+Reopen the application security comparison for distributed requirements and context limits.
+
+### C072
+
+Compare successive ordinary development goals with independent and solo attention.
+
+### C073
+
+Measure protection and functionality after a new maintainer takes over.
+
+### C074
+
+Review the evidence, costs and limits before preparing the local candidate.
+
+### C075
+
+Record the owner-directed T2 decision and product contract.
+
+### C076
+
+Package application security with selection, migration and acceptance tests.
+
+### C077
+
+Integrate security decisions into existing skills without requiring siblings.
+
+### C078
+
+Qualify the ten-package candidate and record limits and recovery.

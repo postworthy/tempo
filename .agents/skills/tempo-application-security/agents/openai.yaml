@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Tempo Application Security'
+  short_description: 'Define protections and verify their effects'
+  default_prompt: 'Use $tempo-application-security to identify the approved protection, its owner, and how to demonstrate both permitted and denied outcomes.'

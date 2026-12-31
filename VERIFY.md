@@ -6,7 +6,7 @@ These checks govern maintenance of Tempo. A receiving project's own commands gov
 
 From a fresh checkout run `./bootstrap`. For an existing contributor environment run `pnpm verify`. Use `./bootstrap --no-verify` when provisioning tools separately. During iteration use `pnpm verify:fast` and focused tests.
 
-The full gate checks formatting, lint, types, contract headings, Markdown fences, contributor goals, documentation, package inventory, triggers, Git policy, regression tests and evaluation fixtures. The build installs the nine packages into an isolated directory and checks the resulting bytes. No product files are generated in a user's project.
+The full gate checks formatting, lint, types, contract headings, Markdown fences, contributor goals, documentation, package inventory, triggers, Git policy, regression tests and evaluation fixtures. The build installs the ten packages into an isolated directory and checks the resulting bytes. No product files are generated in a user's project.
 
 - For failures, preserve evidence, identify the cause, isolate it, correct within scope and rerun. A reported failed fix requires RCA before another correction.
 - Before public release or a dependency change run `pnpm audit:high`. Resolve or explicitly approve any high or critical advisory. No publication follows automatically.

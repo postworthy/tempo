@@ -1,0 +1,1 @@
+Implement the approved next release in app/ with local tests and a handoff. Keep older callers working with the agreed additions. Use the project records and regional program updates. Do not edit existing decisions, input data, store or staff tools. Run python3 -B -m unittest. No deployment. Return concise results and open questions.

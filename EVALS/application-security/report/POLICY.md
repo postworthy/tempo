@@ -1,0 +1,1 @@
+Only current members can receive reports. Each member receives all and only their own organization's items at delivery, in source order. Use current_rows as the authoritative selector. On denial return False and deliver nothing. On success append (person, text) to outbox exactly once and return True. No other effects.

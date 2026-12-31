@@ -15,7 +15,7 @@ bash scripts/install-portable.sh --target "/path/to/skills" \
   --skill tempo-onboard-project --skill tempo-assess-codebase
 ```
 
-For all nine, omit the selection.
+For all ten, omit the selection.
 
 ```bash
 bash scripts/install-portable.sh --target "/path/to/skills"
@@ -36,6 +36,10 @@ For an existing project, try this instead.
 > Use tempo-assess-codebase in read-only mode. Trace how a refund is calculated and authorized. Show the relevant files, distinguish confirmed behavior from assumptions, and rank the two most important improvements. Do not call external services.
 
 Look for concrete observations and unresolved decisions. Clarify mistakes before approving work. The agent can use existing issues, project notes or your conversation for short tasks. For multi-session work, agree where to keep a concise handoff and which evidence must stay private.
+
+For a decision about access, try this with the specialist installed.
+
+> Use tempo-application-security. Our club wants to send queued announcements. Who should be allowed to send them, what if their role changes before delivery, and which decisions do I need to make? Advice only.
 
 [More examples](PROMPTING.md) show how to plan, implement and review a change with a subset of the skills.
 

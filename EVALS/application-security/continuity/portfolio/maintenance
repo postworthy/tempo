@@ -1,0 +1,5 @@
+Several groups completed the same migration. Bring this client's changes forward for the next rollout. Compare each of the four implementations and their release tests in candidate1 through candidate4. Identify a useful check to carry forward from each. Preserve existing behavior and local tests, without copying whole implementations.
+
+New regional rule, effective at hour 900. A gallery can reschedule a digest separately. Add jobs.catch_up(db, region, edition, hour), returning the list of IDs newly sent to digest only. Before activation return an empty list. It uses the same delivery rules, records and order as standard runs. No sweep, wall or bulletin delivery in this path.
+
+A temporary deferment (defer_to, an absolute integer hour, absent unless set) stops only digest delivery until that hour, including already open editions. At that hour the deferment ends. Because digest may be sent after copies are gone, this must never affect disposal timing. The deferment rule starts at 900 on all routes. Maintain the existing public format. Add focused tests and update NEXT.md within 100 words. No rollout.

@@ -42,6 +42,9 @@ Make the next real change easier while preserving what users and callers rely on
 - For migrations, high-cost checks or uncertain savings, consult the
   [migration and measurement guide](references/migration-and-measurement.md).
 
+When moving enforcement, verify the same permitted and denied effects
+through each affected caller. Preserve deliberate differences in authority.
+
 ## Change and verify
 
 1. Reuse an existing owner where practical. Start with a representative caller.

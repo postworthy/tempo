@@ -29,6 +29,10 @@ authority, return the plan directly. Planning confers no approval to execute.
    Follow stricter project rules. Retire stale pointers when authorized.
    Preserve history and one current action per workstream.
 
+For changes to access, disclosure or retention, include the protection
+and its source in acceptance. If available, tempo-application-security
+can help settle which outcomes require an owner decision.
+
 ## Choose how to learn
 
 Plan clear reversible work directly. When uncertainty could reverse a

@@ -30,6 +30,9 @@ needs. Keep live mitigation separate from local diagnosis.
    If evidence is insufficient, report what remains unknown and the next
    discriminating observation. Do not guess or repeat the fix.
 
+If an application protection was lost, trace its approved source through
+the change and handoff. Identify which durable check should preserve it.
+
 ## Record and prevent
 
 Use the project's incident or issue record when applicable and authorized.

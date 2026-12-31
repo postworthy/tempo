@@ -222,5 +222,37 @@
     "expected_skill": "tempo-design-architecture",
     "prompt": "Design the first version of a new export service with no existing consumers.",
     "rationale": "A new service has no implementation to consolidate."
+  },
+  {
+    "id": "security-queued-access",
+    "target_skill": "tempo-application-security",
+    "kind": "positive",
+    "expected_skill": "tempo-application-security",
+    "prompt": "Define who may receive an export and what must happen if their membership changes before delivery.",
+    "rationale": "The application must apply a permission rule at the right time."
+  },
+  {
+    "id": "security-handoff",
+    "target_skill": "tempo-application-security",
+    "kind": "ambiguous",
+    "expected_skill": "tempo-application-security",
+    "prompt": "Which data retention decisions must the new team be able to trace to approved policy?",
+    "rationale": "The object of review is the protection and its provenance."
+  },
+  {
+    "id": "security-patch",
+    "target_skill": "tempo-application-security",
+    "kind": "negative",
+    "expected_skill": "tempo-review-change",
+    "prompt": "Review the attached calendar layout change for merge readiness.",
+    "rationale": "The user requests a general patch verdict."
+  },
+  {
+    "id": "security-operator",
+    "target_skill": "tempo-application-security",
+    "kind": "negative",
+    "expected_skill": null,
+    "prompt": "Which room is the security team meeting in?",
+    "rationale": "This is an unrelated logistics question."
   }
 ]

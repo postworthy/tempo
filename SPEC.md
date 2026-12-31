@@ -1,7 +1,7 @@
 # SPEC - Tempo engineering skills
 
 Status: Approved
-Updated: 2026-12-23
+Updated: 2026-12-31
 
 ## Product Objective
 
@@ -13,8 +13,8 @@ A novice describes an outcome, approves a useful first slice and sees observable
 
 ## Functional Requirements
 
-- FR1. Distribute nine open-format packages under `.agents/skills`. Each has a concise entry point, specific triggers, local references and no runtime dependency on siblings, host metadata or Tempo repository files.
-- FR2. Preserve the onboarding, planning, execution, review and RCA skill names. Add architecture design, verification design, assessment and refactoring. Compose by need, with no compulsory pipeline.
+- FR1. Distribute ten open-format packages under `.agents/skills`. Each has a concise entry point, specific triggers, local references and no runtime dependency on siblings, host metadata or Tempo repository files.
+- FR2. Preserve the onboarding, planning, execution, review and RCA skill names. Add architecture design, verification design, assessment, refactoring and application security. Compose by need, with no compulsory pipeline.
 - FR3. Discover product intent and material unknowns, applicable instructions, setup and checks. Reuse suitable project artifacts. For new work establish the smallest sufficient contract, including observable outcomes, exclusions and authority.
 - FR4. Challenge a plausible but disappointing implementation. Separate feasibility, functional delivery, qualification and release. Establish the earliest useful demonstration and explicit deferrals.
 - FR5. Trace consumers and state ownership. Challenge specialized paths with an ordinary second use case. Compare alternatives, deliberate differences, obsolete paths and recovery before integration.
@@ -23,6 +23,7 @@ A novice describes an outcome, approves a useful first slice and sees observable
 - FR8. Distinguish read-only assessment from authorized changes. Measure safe refactoring against a baseline and disclose shortfalls. Review real results, compatibility and rollback. Diagnose reported failed fixes before further correction.
 - FR9. Support local selective installation, safe repetition and refusal of unsafe conflicts. Document transition from the old initializer without altering projects.
 - FR10. Evaluate packaging, triggers, behavioral decisions and safety with offline fixtures and separate fresh-context trials. Report uncertainty and adverse results.
+- FR11. When a change affects access, data handling or consequential actions, identify the protection, its owner and observable evidence. Distinguish approved policy from inferred behavior. Make the decision recoverable by the next authorized maintainer. Offer independent review when warranted and allowed. No automatic delegation.
 
 ## Constraints
 

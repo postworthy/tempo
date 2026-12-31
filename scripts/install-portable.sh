@@ -15,7 +15,7 @@ fail() {
 usage='Usage: bash scripts/install-portable.sh --target EXISTING_SKILLS_DIR [--skill NAME]...'
 # Release inventory. A partial checkout must never look like a full install.
 catalog=(
-  tempo-assess-codebase tempo-design-architecture tempo-design-verification
+  tempo-application-security tempo-assess-codebase tempo-design-architecture tempo-design-verification
   tempo-execute-goal tempo-onboard-project tempo-perform-rca
   tempo-plan-goal tempo-refactor-system tempo-review-change
 )

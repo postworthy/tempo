@@ -1,7 +1,7 @@
 ## Current milestone
 
-[Cross-goal intent](GOALS/2026-12-31--cross-goal-intent.md) is complete through local review. The [comparison](EVALS/2026-12-31--cross-goal-intent.md) found a planning gain and a shared-write omission in the first draft. The revised handoff proposed wording pending approval. Both versions recovered a standing requirement across sessions.
+The [application security goal](GOALS/2026-12-31--application-security.md) is complete through local review. The owner chose a tenth standalone skill and optional integration after the [continuity study](EVALS/application-security/continuity/README.md). The [product checks](EVALS/application-security/product.md) document the candidate and its limits.
 
 ## Next decision and risks
 
-No active goal. The owner approved C065 for main, GitHub and local Codex under the [delivery decision](DECISIONS.md). Reduced steering on long projects remains unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker.
+No active goal. The owner approved the merge to main, GitHub push and local refresh of all ten skills. Benefits over multiple real maintenance cycles remain unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker.
