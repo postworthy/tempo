@@ -493,3 +493,7 @@ Revise planning and execution guidance and compare decisions against the existin
 ### C064
 
 Review candidate, evidence limits and recovery.
+
+### C065
+
+Preserve cross-goal constraints and update the next action after a change of direction. Check independent handoffs, architecture and review before submission.

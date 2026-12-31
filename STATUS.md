@@ -1,7 +1,7 @@
 ## Current milestone
 
-[Preserving intent](GOALS/2026-12-26--preserve-intent.md) is complete locally. Planning and execution now address examples, workflow conditions, feedback and obsolete constraints. The [comparison](EVALS/2026-12-26--preserve-intent.md) found a narrow planning gain and tied execution. The [simplification study](EVALS/simplification/results.md) remains closed.
+[Cross-goal intent](GOALS/2026-12-31--cross-goal-intent.md) is complete through local review. The [comparison](EVALS/2026-12-31--cross-goal-intent.md) found a planning gain and a shared-write omission in the first draft. The revised handoff proposed wording pending approval. Both versions recovered a standing requirement across sessions.
 
 ## Next decision and risks
 
-No active work. Codex discovered all nine packages in isolation. Reduced steering over long projects remains unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker. The owner authorized this merge, GitHub push and local refresh under [the delivery decision](DECISIONS.md).
+No active goal. The owner approved C065 for main, GitHub and local Codex under the [delivery decision](DECISIONS.md). Reduced steering on long projects remains unproven. The [verification investigation](GOALS/2026-12-23--evolving-checks.md) retains its original blocker.

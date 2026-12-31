@@ -13,14 +13,16 @@ authority, return the plan directly. Planning confers no approval to execute.
 ## Define success
 
 1. State who must finish what, through which interface and under what
-   conditions. Check the user's example against prior commitments. Does it
-   limit scope or demonstrate a broader promise? For a shared promise,
-   plan a check with a second ordinary case. Keep explicit exceptions narrow.
+   conditions. Check earlier decisions, even in closed goals. Which rules
+   still apply? Which exceptions expired? Does the example limit scope or
+   illustrate a shared promise? Check a second ordinary case if shared.
 2. Define the smallest useful milestone, baseline and exclusions. Give each
    outcome a stable label, observable check and evidence source. Even in a
-   short plan, show how to reject a plausible shortcut. Could the user
-   finish without special setup, extra privileges or a different client?
-   For optimization, specify meaningful improvement and when to reassess.
+   short plan, rule out a plausible shortcut. Trace preparation through
+   recovery and cleanup. Where would the user still need special setup,
+   extra privileges, another person or a different client?
+   For optimization, plan to measure the bottleneck and bound potential gains.
+   Define a worthwhile gain and when to stop. Mark proposals as tentative.
 3. Separate feasibility, functional delivery, qualification and release.
    Keep unmet obligations visible. Say which goals this extends or replaces,
    which evidence still applies and why, and what reopens deferred work.

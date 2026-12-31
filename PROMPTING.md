@@ -34,6 +34,16 @@ A useful plan checks another loan type, preserves identity checks and shows how 
 
 > Correction to the last handoff. Every import must keep the source date, including the scheduled job. Only the manual importer is approved for edits. Check what this changes about earlier results and leave the next maintainer the rule and the remaining gap.
 
+## Carry a requirement into the next goal
+
+> Use tempo-plan-goal. Our old field pilot allowed an office assistant to upload a route before each trip. Dispatchers must now finish even when the office is closed. Plan a faster sync. Include recovery from a lost connection and a reason to stop optimizing.
+
+> Use tempo-design-architecture. A dispatcher can withdraw a route while a driver reconnects. Trace both orders. Which record settles whether the driver may start? What evidence would change the design?
+
+> Use tempo-execute-goal. The office pilot ended. We can now replay a saved trip locally instead of booking another field test. Update the current direction before continuing. Keep the office-closed rule where the next team can find it. No live dispatch.
+
+> Use tempo-review-change. Local sync passed. The first upload and recovery still require an office assistant. Which milestone can close and what would prove independent field operation?
+
 ## Assess, improve and review
 
 > Use tempo-assess-codebase. Trace a policy change across two clients. Identify repeated decisions, intentional differences and the best opportunity to simplify. Show supporting locations. Read only.
