@@ -373,3 +373,7 @@ Retain the nine packages and prototype. The experiments do not qualify a new ski
 ## 2026-12-31 - Offer application security as an independent responsibility
 
 After reviewing the evidence limits, the owner chose an optional tenth skill and small integrated cues. This supersedes the previous catalog hold for local preparation. The reason is to give developers a dedicated way to establish and preserve application protections even when a feature request omits them. The trials do not demonstrate superior security. The owner retains control of policy, delegation and delivery. Keep reviewing the effect on real maintenance under the [product plan](PROPOSALS/2026-12-31--application-security.md).
+
+## 2026-12-31 - Deliver the application security skill
+
+The owner authorized committing and pushing the application security work and updating local skills. Include the supporting C066–C074 studies and C075–C078 product changes in one reviewed merge from feat/c066-application-security. Push only verified main to postworthy/tempo without force. Preserve the nine original local packages in a backup, refresh them and install tempo-application-security. Defer model comparisons.

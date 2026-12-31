@@ -38,3 +38,19 @@ The specialist defines who decides, which control owns the effect and how a succ
 A frozen 7fa9091 nine-package installation accepted the specialist by itself without changing an existing file. The isolated full installation matched the candidate and Codex identified all ten enabled packages. Focused tests covering installation, customizations, conflict refusal, links, setup, package checks and fixtures passed 32 tests. Clean main bootstrap and repeat setup passed. The feature branch passed pnpm verify with 49 tests, 32 offline scenarios, eight authority cases and a ten-package build. The dependency audit reported one low and two moderate advisories, none high or critical.
 
 Group C075 authority and contract, C076 interdependent package, installer, inventory, docs and tests, C077 workflow integration and prompts, then C078 qualification and closure. The history replay now accepts an explicit catalog snapshot so the new entries do not contaminate the baseline. To withdraw the product after approval, reverse these groups in order from C078 back to C075, compare the nine entries with 7fa9091 and rerun verification. No installed copies need restoration at this boundary.
+
+## T2 delivery approval
+
+The owner approved delivery of the reviewed candidate against 7fa9091. Each snapshot below passed pnpm verify in isolation. The combined tree matches the reviewed index. Only this record, STATUS.md and DECISIONS.md change in the final approval commit.
+
+- accd3d447779bb75cfbdd5ddd4b03aa7a8637c08 docs(plan): scope application security trials and delivery
+- 659ab683a21bbf75c87e3e904aba1c15abb9d2f8 test(security): preserve the specialist prototype and report exercise
+- d58cd91cb41a2afce1b98182e898227f807a5dc1 test(continuity): generate multi-goal gallery projects and decisions
+- fbf3bce9e8358c8f52d8f20fa4dc92e55c41a88e test(continuity): check observable delivery and retention across goals
+- 3535c2e6c636cffa35441a5872f9f4f9fc948cae test(continuity): exercise portfolio review and transfer under context pressure
+- 123d71b294269be25d821e134d720b2dc0561b6e feat(skills): distribute standalone application security guidance
+- f45add7e98745a895685b970d4e44320a38dd119 feat(skills): carry security decisions through engineering workflows
+- 2ebfe3b660109f46f8e98f94b07239936591d8f9 docs(security): document adoption and qualification evidence
+- 4e4c8dea927fb0e789dec0ce886252a2c7bd00e9 docs(review): record application security decisions and local qualification
+
+Verify the branch and the no-fast-forward merge before pushing main to origin. The nine installed packages matched the baseline and were backed up outside skill discovery. Compare all ten installed packages with the merged tree. If recovery is approved, revert the merge on a feature branch, restore the nine backups and move the new package out of discovery after checking for local edits.
