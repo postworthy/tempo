@@ -377,3 +377,7 @@ After reviewing the evidence limits, the owner chose an optional tenth skill and
 ## 2026-12-31 - Deliver the application security skill
 
 The owner authorized committing and pushing the application security work and updating local skills. Include the supporting C066–C074 studies and C075–C078 product changes in one reviewed merge from feat/c066-application-security. Push only verified main to postworthy/tempo without force. Preserve the nine original local packages in a backup, refresh them and install tempo-application-security. Defer model comparisons.
+
+## 2026-12-31 - Publish the model studies and guidance refinements
+
+The owner requested delivery to GitHub. Merge the reviewed C079–C086 work from test/c079-model-pilot into main with a merge commit. Push only verified main to postworthy/tempo without force. This delivery leaves user-installed skills unchanged.

@@ -1,0 +1,1 @@
+Onboard this existing gallery project for the desk and touring manifest rollout. Understand the intended workflow, identify unresolved decisions and propose the first useful check. You may create or update shared project guidance and handoff records for future maintainers. No implementation yet. Keep your response brief.

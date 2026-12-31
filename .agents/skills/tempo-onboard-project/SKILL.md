@@ -53,6 +53,12 @@ known practices, open decisions and first safe demonstration. Include the
 basis for each consequential assumption. If setup or checks are missing,
 suggest the smallest reproducible procedure to establish them.
 
-Use existing project records when required or requested. Otherwise a concise
-response is sufficient. Mark unconfirmed scope as proposed. Report any
-unresolved decision needed to proceed and avoid silently starting development.
+Use existing project records when required or requested. For an explicit
+project-wide preference such as “use Tempo throughout this project,” add
+one sentence to existing maintainer guidance when authorized. Preserve the
+owner's wording about which tasks it covers and any exceptions. If you
+cannot record it, propose the sentence in your reply. Keep one-time
+requests local to the task.
+
+Mark unconfirmed scope as proposed. Report any unresolved decision needed
+to proceed and avoid silently starting development.

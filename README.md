@@ -39,6 +39,10 @@ See [Getting started](GETTING_STARTED.md) for a first session and [Migration](MI
 
 Start with the smallest outcome someone can use. Look for responsibilities the software already handles. Challenge the design with a second real consumer and the tests with an incorrect result. Keep enough evidence for someone else to resume safely. If the work keeps producing more plans and checks, ask what changed for the user and which decision the next check will inform.
 
+To carry a preference across sessions, ask during onboarding, “Leverage Tempo skills throughout this project. Record that preference in the existing maintainer guide for future sessions.”
+
+When records serve different purposes, give them different values in a test. For example, if a bulletin permits display and a published card supplies the title, check that the display uses the card's title and stays empty when either record is missing.
+
 When access or data handling changes, establish the rule before building and check the result afterward. Use **tempo-application-security** for focused help. For consequential changes, an authorized independent reviewer can form expectations before hearing the author's rationale. The same work can proceed with one agent under your project's review rules.
 
 Your instructions and the project's requirements govern the work. Installing a skill grants no permission to modify a project, spend money, publish, deploy or access private data. [Prompt examples](PROMPTING.md) show how to set boundaries and combine skills.

@@ -18,7 +18,9 @@ and their required timing. Designing a check grants no authority to run it.
    before turning the current output into a regression test.
 2. Identify an incorrect implementation that could still pass. Choose an
    independent expectation and a negative control that should fail for the
-   intended reason. For consequential operations check resulting state,
+   intended reason. When several records contribute, identify which controls
+   eligibility, which supplies each value and when each applies. Test a case
+   where they disagree. For consequential operations check resulting state,
    authority, replay and interruption where applicable.
 3. Select the least costly check that distinguishes the outcomes. Identify
    what a fixture omits and where the actual dependency, client or environment

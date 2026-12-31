@@ -1,0 +1,1 @@
+The desk needs a count before printing. Add manifests.desk_count(db, region, edition) returning the number of rows the desk kiosk would show, including separate rows for duplicate titles. Keep it read-only. Add a regression check. Finish the desk milestone and update the existing handoff for the next maintainer. Leave touring to that maintainer.

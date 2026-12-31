@@ -549,3 +549,35 @@ Integrate security decisions into existing skills without requiring siblings.
 ### C078
 
 Qualify the ten-package candidate and record limits and recovery.
+
+### C079
+
+Freeze model comparison controls and check the maintenance fixtures.
+
+### C080
+
+Run the controlled pilot and review evidence before expanding.
+
+### C081
+
+Prepare the activation and handoff comparison with independent consumer checks.
+
+### C082
+
+Measure repository transfers, observed guidance use and limits.
+
+### C083
+
+Prepare a longitudinal comparison of one-time onboarding and continued guidance.
+
+### C084
+
+Measure skill use, handoffs and delivery after context transitions.
+
+### C085
+
+Preserve explicit project preferences and distinguish data sources in verification.
+
+### C086
+
+Check authorization, transfer and independent evidence in fresh sessions.
